@@ -1,0 +1,113 @@
+{
+  "total_images": 5578,
+  "train_images": 4463,
+  "test_images": 1115,
+  "derived_train_images": 3794,
+  "val_images": 669,
+  "train_id_range": "P1116\u2013P5578",
+  "test_id_range": "P0001\u2013P1115",
+  "id_block_val_range": "P4910\u2013P5578",
+  "distinct_train": 1456,
+  "distinct_test": 496,
+  "distinct_union": 1787,
+  "distinct_union_ci": 1559,
+  "char_inventory_size": 69,
+  "train_char_size": 68,
+  "test_only_chars": [
+    "?"
+  ],
+  "char_inventory": " %()-./012345678?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+  "label_len_min": 2,
+  "label_len_max": 18,
+  "label_len_mean": 6.82,
+  "multi_token_count": 713,
+  "multi_token_pct": 12.8,
+  "all_lowercase_count": 1411,
+  "all_lowercase_pct": 25.3,
+  "seen_rate_random_val": 76.8,
+  "seen_rate_id_block_val": 25.4,
+  "seen_rate_test": 50.0,
+  "seen_rate_ci_random_val": 78.8,
+  "seen_rate_ci_id_block_val": 71.6,
+  "seen_rate_ci_test": 60.7,
+  "sample_image_size": [
+    128,
+    128
+  ],
+  "duplicate_hash_groups": 0,
+  "duplicate_extra_files": 0,
+  "lowercase_by_id_bin": [
+    {
+      "range": "P0000\u2013P0499",
+      "count": 499,
+      "lowercase_count": 22,
+      "lowercase_pct": 4.4
+    },
+    {
+      "range": "P0500\u2013P0999",
+      "count": 500,
+      "lowercase_count": 93,
+      "lowercase_pct": 18.6
+    },
+    {
+      "range": "P1000\u2013P1499",
+      "count": 500,
+      "lowercase_count": 98,
+      "lowercase_pct": 19.6
+    },
+    {
+      "range": "P1500\u2013P1999",
+      "count": 500,
+      "lowercase_count": 70,
+      "lowercase_pct": 14.0
+    },
+    {
+      "range": "P2000\u2013P2499",
+      "count": 500,
+      "lowercase_count": 27,
+      "lowercase_pct": 5.4
+    },
+    {
+      "range": "P2500\u2013P2999",
+      "count": 500,
+      "lowercase_count": 0,
+      "lowercase_pct": 0.0
+    },
+    {
+      "range": "P3000\u2013P3499",
+      "count": 500,
+      "lowercase_count": 1,
+      "lowercase_pct": 0.2
+    },
+    {
+      "range": "P3500\u2013P3999",
+      "count": 500,
+      "lowercase_count": 0,
+      "lowercase_pct": 0.0
+    },
+    {
+      "range": "P4000\u2013P4499",
+      "count": 500,
+      "lowercase_count": 33,
+      "lowercase_pct": 6.6
+    },
+    {
+      "range": "P4500\u2013P4999",
+      "count": 500,
+      "lowercase_count": 495,
+      "lowercase_pct": 99.0
+    },
+    {
+      "range": "P5000\u2013P5499",
+      "count": 500,
+      "lowercase_count": 493,
+      "lowercase_pct": 98.6
+    },
+    {
+      "range": "P5500\u2013P5999",
+      "count": 79,
+      "lowercase_count": 79,
+      "lowercase_pct": 100.0
+    }
+  ]
+}

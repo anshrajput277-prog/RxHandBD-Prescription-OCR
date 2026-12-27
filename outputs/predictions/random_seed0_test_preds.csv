@@ -1,0 +1,1116 @@
+id,label,seen,train_freq,greedy_pred,greedy_conf,greedy_logp,forced_train_pred,forced_train_logp,hybrid_train_pred,hybrid_train_logp,hybrid_train_replaced,forced_formulary_pred,forced_formulary_logp,hybrid_formulary_pred
+P0001,Nexcital,False,0,Nexcis,0.89665,-1.5496,Dexcin,-15.0821,Dexcin,-15.0821,True,Nexcital,-12.5866,Nexcital
+P0002,Inderen,False,0,Hidre,0.76768,-2.3534,Indo,-18.6827,Indo,-18.6827,True,Indo,-18.6827,Indo
+P0003,Indever,True,3,Hiderer,0.8518,-0.8253,Indever,-17.7725,Indever,-17.7725,True,Inderen,-11.3873,Inderen
+P0004,Losita,False,0,Losita,0.98957,-0.0714,Rozita,-20.8505,Rozita,-20.8505,True,Losita,-0.0714,Losita
+P0005,Rivotril,True,9,Rvotril,0.9763,-0.4965,Rivotril,-1.5859,Rivotril,-1.5859,True,Rivotril,-1.5859,Rivotril
+P0006,Asynta,True,1,Alsynta,0.90411,-0.7716,Asynta,-1.2101,Asynta,-1.2101,True,Asynta,-1.2101,Asynta
+P0007,Napa,True,97,Napa,0.96322,-0.1038,Napa,-0.1038,Napa,-0.1038,False,Napa,-0.1038,Napa
+P0008,Econate,False,0,Esorate,0.83613,-1.0319,Esoral,-18.1396,Esoral,-18.1396,True,Econate,-5.5188,Econate
+P0009,Exeptim,False,0,Esxeptitm,0.72467,-2.3901,Emep,-23.3188,Emep,-23.3188,True,Exeptim,-3.2516,Exeptim
+P0010,Napa,True,97,Napa,0.98067,-0.0213,Napa,-0.0213,Napa,-0.0213,False,Napa,-0.0213,Napa
+P0011,Kacin,True,5,Kacin,0.8683,-0.217,Kacin,-0.217,Kacin,-0.217,False,Kacin,-0.217,Kacin
+P0012,Lubilay,False,0,Luntilax,0.76126,-2.1291,lnfilax,-5.3489,lnfilax,-5.3489,True,lnfilax,-5.3489,lnfilax
+P0013,T-Cef,False,0,Ticef,0.70556,-1.7229,Alcef,-11.4862,Alcef,-11.4862,True,Alcef,-11.4862,Alcef
+P0014,Algin,True,57,Algin,0.99485,-0.0202,Algin,-0.0202,Algin,-0.0202,False,Algin,-0.0202,Algin
+P0015,Dexter,True,62,Dexter,0.93015,-0.0123,Dexter,-0.0123,Dexter,-0.0123,False,Dexter,-0.0123,Dexter
+P0016,Escilex,True,2,Eslilex,0.94045,-0.2055,Eslilex,-0.2055,Eslilex,-0.2055,False,Eslilex,-0.2055,Eslilex
+P0017,Traxy 500,False,0,Teaxyxlzoo,0.59493,-6.3669,Maxpro,-23.305,Maxpro,-23.305,True,Maxpro,-23.305,Maxpro
+P0018,Setra,False,0,Setra,0.93801,-0.4444,Sefra,-11.8142,Sefra,-11.8142,True,Setra,-0.4444,Setra
+P0019,HPR DS,True,1,Al Ds,0.69185,-2.0394,Es,-17.3532,Es,-17.3532,True,Es,-17.3532,Es
+P0020,palpitation,False,0,Palpioton,0.97478,-0.552,Triolon,-35.0444,Triolon,-35.0444,True,palpitation,-25.9901,palpitation
+P0021,Napa,True,97,Colactoroia,0.78108,-3.8135,Cotrim,-32.2421,Cotrim,-32.2421,True,Costan,-31.6382,Costan
+P0022,Kacin,True,5,prolactin,0.87145,-0.8997,rolac,-31.0998,rolac,-31.0998,True,rolac,-31.0998,rolac
+P0023,Zimax,True,5,Xi-B,0.92697,-1.5149,Xinc-B,-6.6802,Xinc-B,-6.6802,True,Xinc-B,-6.6802,Xinc-B
+P0024,Dexter,True,62,Eimax,0.6686,-2.0295,Zimax,-2.788,Zimax,-2.788,True,Zimax,-2.788,Zimax
+P0025,Panied,False,0,Flarex,0.86042,-0.9837,Flamex,-12.75,Flamex,-12.75,True,Flamex,-12.75,Flamex
+P0026,Nimens,False,0,Poicel,0.77071,-1.768,oricef,-15.5219,oricef,-15.5219,True,Panied,-13.2132,Panied
+P0027,Elija,False,0,Nomend,0.91186,-0.4375,Normens,-14.2249,Normens,-14.2249,True,Nimens,-10.2104,Nimens
+P0028,Comet,True,1,Eisa,0.84357,-1.1419,Es,-17.231,Es,-17.231,True,Elija,-8.9576,Elija
+P0029,bengel,False,0,cmrmef,0.76332,-1.7125,Comet,-11.5914,Comet,-11.5914,True,Comet,-11.5914,Comet
+P0030,Relvis,False,0,Sengcel,0.74771,-1.8742,Sergel,-10.9294,Sergel,-10.9294,True,Sergel,-10.9294,Sergel
+P0031,Medroxy,False,0,Relvn S,0.63581,-2.9611,Rex,-15.7059,Rex,-15.7059,True,Relvis,-5.9492,Relvis
+P0032,myosit,False,0,Melrox,0.79634,-2.5447,Metro,-8.3187,Metro,-8.3187,True,Metro,-8.3187,Metro
+P0033,Furocef,True,3,Muosit,0.76607,-1.6291,toxit,-16.5335,toxit,-16.5335,True,myosit,-4.9127,myosit
+P0034,Torat,False,0,Furocet,0.83294,-0.9288,Furocef,-2.0635,Furocef,-2.0635,True,Furocef,-2.0635,Furocef
+P0035,Dextal,False,0,Tormat,0.694,-2.2521,Torax,-9.8535,Torax,-9.8535,True,Torat,-2.0817,Torat
+P0036,Thyrox,True,8,Dexal,0.89413,-1.6055,Dexa,-6.2638,Dexa,-6.2638,True,Dextal,-1.2503,Dextal
+P0037,Voligel,False,0,Neuen,0.77659,-2.4812,Nexe,-11.6586,Nexe,-11.6586,True,Neuro,-10.2723,Neuro
+P0038,Sandin,False,0,Flul,0.50387,-3.7278,Flv,-7.6717,Flv,-7.6717,True,Alc,-7.3761,Alc
+P0039,Paloxi,True,9,Sandin,0.97338,-0.1285,Sanbin,-10.1984,Sanbin,-10.1984,True,Sandin,-0.1285,Sandin
+P0040,Domin,True,1,Falox,0.76139,-1.3891,alix,-8.5063,alix,-8.5063,True,alix,-8.5063,alix
+P0041,Sergel,True,7,Demin,0.86105,-0.3756,Domin,-1.3815,Domin,-1.3815,True,Domin,-1.3815,Domin
+P0042,HPR DS,True,1,Seryd,0.77876,-1.5343,Scryel,-16.7216,Scryel,-16.7216,True,Scryel,-16.7216,Scryel
+P0043,Nitrofur,False,0,miiax,0.70983,-1.9228,Xiva,-13.408,Xiva,-13.408,True,Bilax,-11.9796,Bilax
+P0044,Doxycap,True,1,Kilofan,0.67705,-2.7743,Filofer,-13.6371,Filofer,-13.6371,True,Filofer,-13.6371,Filofer
+P0045,???,False,0,Doxcap,0.73177,-1.3674,Doxycap,-2.2267,Doxycap,-2.2267,True,Doxycap,-2.2267,Doxycap
+P0046,Omep,True,10,Nypa,0.77377,-1.2404,Napa,-6.6209,Napa,-6.6209,True,Napa,-6.6209,Napa
+P0047,Doxycap,True,1,Orp,0.52963,-2.0307,cap,-6.4559,cap,-6.4559,True,cap,-6.4559,cap
+P0048,Robac,False,0,Dorgf,0.80982,-2.3256,Doxycap,-9.2904,Doxycap,-9.2904,True,Doxycap,-9.2904,Doxycap
+P0049,Omep,True,10,Rolac,0.90319,-0.0206,Rolac,-0.0206,Rolac,-0.0206,False,Rolac,-0.0206,Rolac
+P0050,CORTAN,False,0,Omp,0.96771,-0.318,Omep,-2.5197,Omep,-2.5197,True,Omep,-2.5197,Omep
+P0051,VASCO,False,0,Coel,0.75046,-4.6367,coral,-11.7451,coral,-11.7451,True,coral,-11.7451,coral
+P0052,Losectil,False,0,Nasco,0.81925,-0.9661,Vasco,-2.5749,Vasco,-2.5749,True,Vasco,-2.5749,Vasco
+P0053,Paloxi,True,9,Lscru,0.72057,-2.6456,Cosec,-19.3494,Cosec,-19.3494,True,Cosec,-19.3494,Cosec
+P0054,Precabil,False,0,Monalas,0.74195,-1.3452,rotalac,-19.4972,rotalac,-19.4972,True,rotalac,-19.4972,rotalac
+P0055,Fougest,False,0,Praclil,0.80092,-2.9078,Proliv,-24.2652,Proliv,-24.2652,True,Precabil,-21.2256,Precabil
+P0056,Omep,True,10,Frugut,0.8677,-1.7988,Flugat,-14.6131,Flugat,-14.6131,True,Fougest,-13.6422,Fougest
+P0057,RUPIN,False,0,Sltrlin,0.95107,-1.1979,Callin,-23.5083,Callin,-23.5083,True,Callin,-23.5083,Callin
+P0058,FEXO,False,0,Reupin,0.78033,-1.4832,Rupa,-14.1827,Rupa,-14.1827,True,Rupa,-14.1827,Rupa
+P0059,Omep,True,10,flu,0.51444,-2.0315,flux,-5.3195,flux,-5.3195,True,flux,-5.3195,flux
+P0060,Maxpro,True,9,Viss ratow,0.54032,-7.2436,Max Pro,-32.238,Max Pro,-32.238,True,Max Pro,-32.238,Max Pro
+P0061,Sergel,True,7,Nexpro,0.97895,-0.1195,Mexpro,-5.8531,Mexpro,-5.8531,True,Nexpro,-0.1195,Nexpro
+P0062,Disopan,False,0,Sobx Bos,0.5765,-4.9746,Delfroz,-25.526,Delfroz,-25.526,True,Delfroz,-25.526,Delfroz
+P0063,Indever,True,3,Doopa-n,0.76377,-2.3156,Drop,-16.2221,Drop,-16.2221,True,Disopan,-13.0692,Disopan
+P0064,N-MAX SO,False,0,Hibevaf 10,0.7977,-2.294,Kibac,-38.4078,Kibac,-38.4078,True,Indever 10,-29.1423,Indever 10
+P0065,Sergel,True,7,Neuaxsd,0.79618,-3.7676,N-max,-21.8981,N-max,-21.8981,True,N-max,-21.8981,N-max
+P0066,Domin,True,1,Sexeflzo,0.81413,-1.934,Seclo,-19.6121,Seclo,-19.6121,True,Seclo,-19.6121,Seclo
+P0067,Profenid Gel,False,0,Biclbel,0.8136,-1.3134,Bicozin,-23.2076,Bicozin,-23.2076,True,Bicozin,-23.2076,Bicozin
+P0068,Rudi 120,False,0,Pofewad e,0.81768,-5.3521,Profenid Gell,-31.8556,Profenid Gell,-31.8556,True,Profenid Gel,-22.0605,Profenid Gel
+P0069,Sergel,True,7,Tauliti 20,0.74945,-3.5009,Pli 50,-30.2268,Pli 50,-30.2268,True,Pli 50,-30.2268,Pli 50
+P0070,Indever 10,False,0,Sesefw,0.81976,-2.0503,Sefr,-17.2961,Sefr,-17.2961,True,Sefr,-17.2961,Sefr
+P0071,Etorix,True,11,Idirrllon,0.78684,-4.2205,Gerlon,-22.6321,Gerlon,-22.6321,True,Gerlon,-22.6321,Gerlon
+P0072,Traxyl,True,5,Nexcilulilil,0.76838,-3.3369,Dexilend,-36.7174,Dexilend,-36.7174,True,Nexcital,-29.1335,Nexcital
+P0073,Apeelo,False,0,Traxl,0.83684,-1.8642,Traxyl,-1.9146,Traxyl,-1.9146,True,Traxyl,-1.9146,Traxyl
+P0074,myolax,True,3,Cinawaw pllus,0.65065,-5.9889,linax plus,-19.5487,linax plus,-19.5487,True,linax plus,-19.5487,linax plus
+P0075,Tenocab,False,0,Meronil S,0.77476,-3.1599,menoril,-31.3786,menoril,-31.3786,True,menoril,-31.3786,menoril
+P0076,Mixit,False,0,Tenocab,0.84562,-1.2364,Yonocab,-15.3421,Yonocab,-15.3421,True,Tenocab,-1.2364,Tenocab
+P0077,Radifil,False,0,Biccotrrpld,0.72485,-3.0117,Biscor,-21.6653,Biscor,-21.6653,True,Biscor,-21.6653,Biscor
+P0078,Nervion,True,2,lecalD,0.70091,-2.8637,nacl,-12.866,nacl,-12.866,True,nacl,-12.866,nacl
+P0079,Povital,True,3,Relumc D0,0.68481,-3.6183,Rosu 10,-26.7882,Rosu 10,-26.7882,True,Rosu 10,-26.7882,Rosu 10
+P0080,Napa,True,97,Napzs,0.77863,-1.5418,Napa,-10.1133,Napa,-10.1133,True,Napa,-10.1133,Napa
+P0081,Voligel,False,0,Volisel,0.91521,-0.4822,viset,-25.0419,viset,-25.0419,True,Voligel,-10.4055,Voligel
+P0082,Apeelo,False,0,Apeclo,0.99254,-0.0338,Apeclo,-0.0338,Apeclo,-0.0338,False,Apeclo,-0.0338,Apeclo
+P0083,Radifil,False,0,Roditil,0.90689,-0.5719,Raditil,-1.6988,Raditil,-1.6988,True,Raditil,-1.6988,Raditil
+P0084,Vonocab,True,1,Vonocal,0.96104,-0.6926,Vonocab,-4.8344,Vonocab,-4.8344,True,Vonocab,-4.8344,Vonocab
+P0085,Thyrox,True,8,Tprox,0.95825,-1.6043,Thyrox,-6.4879,Thyrox,-6.4879,True,Thyrox,-6.4879,Thyrox
+P0086,Voligel,False,0,Voligal,0.8162,-1.937,Volinac,-22.1722,Volinac,-22.1722,True,Voligel,-2.8955,Voligel
+P0087,Etorix,True,11,Etorix,0.89523,-0.0381,Etorix,-0.0381,Etorix,-0.0381,False,Etorix,-0.0381,Etorix
+P0088,Apeelo,False,0,Apeclo,0.96657,-0.1021,Apeclo,-0.1021,Apeclo,-0.1021,False,Apeclo,-0.1021,Apeclo
+P0089,myolax,True,3,Emyolax,0.73383,-1.6915,myolax,-3.821,myolax,-3.821,True,myolax,-3.821,myolax
+P0090,Nervion,True,2,Nervion,0.97237,-0.0236,Nervion,-0.0236,Nervion,-0.0236,False,Nervion,-0.0236,Nervion
+P0091,Esahil,False,0,Esotil,0.92652,-0.375,Esotil,-0.375,Esotil,-0.375,False,Esotil,-0.375,Esotil
+P0092,Kinate,True,1,Kinete,0.87828,-0.5002,Kinate,-12.4288,Kinate,-12.4288,True,Kinate,-12.4288,Kinate
+P0093,Frulae,False,0,Frulac,0.99022,-0.0655,Frulac,-0.0655,Frulac,-0.0655,False,Frulac,-0.0655,Frulac
+P0094,Mixit,False,0,Mixit,0.8219,-0.2001,Texit,-12.3528,Texit,-12.3528,True,Mixit,-0.2001,Mixit
+P0095,Radifil,False,0,Roditil,0.9013,-0.4813,Raditil,-1.3788,Raditil,-1.3788,True,Raditil,-1.3788,Raditil
+P0096,Nervion,True,2,Nerrion,0.92798,-0.542,nerrion,-9.8369,nerrion,-9.8369,True,nerrion,-9.8369,nerrion
+P0097,Povital,True,3,Povital,0.96854,-0.06,Povital,-0.06,Povital,-0.06,False,Povital,-0.06,Povital
+P0098,Fylox,True,1,Frylox,0.81188,-1.2471,Fylox,-2.1848,Fylox,-2.1848,True,Fylox,-2.1848,Fylox
+P0099,Vonocab,True,1,Vonocab,0.98295,-0.1668,Vonocab,-0.1668,Vonocab,-0.1668,False,Vonocab,-0.1668,Vonocab
+P0100,Etorix,True,11,Etorix,0.90039,-0.0282,Etorix,-0.0282,Etorix,-0.0282,False,Etorix,-0.0282,Etorix
+P0101,Telmacal,False,0,Telmacal,0.84424,-0.4972,telmacal,-5.7271,telmacal,-5.7271,True,Telmacal,-0.4972,Telmacal
+P0102,Rosu,True,5,Rosu,0.84682,-0.6962,Rosu,-0.6962,Rosu,-0.6962,False,Rosu,-0.6962,Rosu
+P0103,Apeelo,False,0,Apeclo,0.93891,-0.1855,Apeclo,-0.1855,Apeclo,-0.1855,False,Apeclo,-0.1855,Apeclo
+P0104,Myolax,True,4,Oyyolax,0.69591,-1.9717,Myolax,-4.229,Myolax,-4.229,True,Myolax,-4.229,Myolax
+P0105,Cora DX,False,0,CoraDx,0.93198,-0.4185,torax,-15.1398,torax,-15.1398,True,Cora DX,-8.774,Cora DX
+P0106,Vonocab,True,1,Dexnaf,0.99074,-0.4776,Dexnaof,-7.3721,Dexnaof,-7.3721,True,Dexnaaf,-1.2401,Dexnaaf
+P0107,Duloxen,False,0,Duloxen,0.8866,-0.8229,Biloxe,-19.4733,Biloxe,-19.4733,True,Duloxen,-0.8229,Duloxen
+P0108,Fixocard,False,0,Fixocard,0.99114,-0.0632,fixocard,-3.9954,fixocard,-3.9954,True,Fixocard,-0.0632,Fixocard
+P0109,Pregan,False,0,Rrcgan,0.82641,-0.7583,Algin,-22.4123,Algin,-22.4123,True,Pregan,-6.7303,Pregan
+P0110,Emep,True,9,Emip,0.77293,-1.1492,Emep,-1.1356,Emep,-1.1356,True,Emep,-1.1356,Emep
+P0111,myotax,False,0,Myolax,0.94226,-0.3865,Myolax,-0.3865,Myolax,-0.3865,False,Myolax,-0.3865,Myolax
+P0112,Napronex,True,1,Nepronex,0.89579,-1.0371,Napronex,-1.6779,Napronex,-1.6779,True,Napronex,-1.6779,Napronex
+P0113,Avloclav,True,1,Avloclav,0.91626,-0.0891,Avloclav,-0.0891,Avloclav,-0.0891,False,Avloclav,-0.0891,Avloclav
+P0114,Klobid,False,0,Klabid,0.85847,-0.8658,Kacin,-25.0306,Kacin,-25.0306,True,Klabid,-0.8658,Klabid
+P0115,Montelon,False,0,Montalon,0.87639,-0.7557,montelon,-7.1041,montelon,-7.1041,True,Montelon,-6.7501,Montelon
+P0116,Vonocab,True,1,Vonocalb,0.92332,-0.6205,Vonocab,-1.3859,Vonocab,-1.3859,True,Vonocab,-1.3859,Vonocab
+P0117,Napa,True,97,napa,0.73017,-0.5872,napa,-0.5872,napa,-0.5872,False,napa,-0.5872,napa
+P0118,Esohil,False,0,Esotil,0.88705,-0.3802,Esotil,-0.3802,Esotil,-0.3802,False,Esotil,-0.3802,Esotil
+P0119,Vonocab,True,1,Vonocab,0.97823,-0.1529,Vonocab,-0.1529,Vonocab,-0.1529,False,Vonocab,-0.1529,Vonocab
+P0120,Kinate,True,1,Kinate,0.88298,-0.6751,Kinate,-0.6751,Kinate,-0.6751,False,Kinate,-0.6751,Kinate
+P0121,Ulfix,False,0,Lilfix,0.81218,-0.8201,Afix,-18.3745,Afix,-18.3745,True,Ulfix,-3.2724,Ulfix
+P0122,Montelon,False,0,Montalen,0.86055,-1.0265,montelon,-7.8502,montelon,-7.8502,True,Montelon,-4.3968,Montelon
+P0123,Ezylife,False,0,Esylifr,0.70372,-2.3032,Eslilex,-18.8116,Eslilex,-18.8116,True,Ezylife,-7.3124,Ezylife
+P0124,TRD Couture,False,0,Anotat ss,0.85043,-5.224,anustat,-32.0721,anustat,-32.0721,True,Anustat,-25.443,Anustat
+P0125,Turboclav,False,0,Trsboclav,0.77878,-2.6985,turboclav,-15.3105,turboclav,-15.3105,True,Turboclav,-5.4734,Turboclav
+P0126,Esotid,True,3,Esotiid,0.92673,-0.5221,Esotid,-1.0777,Esotid,-1.0777,True,Esotid,-1.0777,Esotid
+P0127,Nortum,False,0,Nornum,0.85058,-1.0748,Nonum,-2.0328,Nonum,-2.0328,True,Nonum,-2.0328,Nonum
+P0128,Rupa,True,2,Rupa,0.94767,-0.7125,Rupa,-0.7125,Rupa,-0.7125,False,Rupa,-0.7125,Rupa
+P0129,Montelon,False,0,Morteln,0.96494,-1.259,Montelm,-11.434,Montelm,-11.434,True,Montelon,-7.7343,Montelon
+P0130,Napa one,True,5,Napa orne,0.8119,-1.899,Napa one,-1.6087,Napa one,-1.6087,True,Napa one,-1.6087,Napa one
+P0131,Apeelo,False,0,Apeclo,0.95456,-0.1168,Apeclo,-0.1168,Apeclo,-0.1168,False,Apeclo,-0.1168,Apeclo
+P0132,Prestal,False,0,Frestal,0.92739,-0.4854,Histal,-22.6675,Histal,-22.6675,True,Prestal,-3.8987,Prestal
+P0133,Cidex,False,0,Cidex,0.85819,-0.204,Wiflex,-21.0781,Wiflex,-21.0781,True,Cidex,-0.204,Cidex
+P0134,Etorix,True,11,Etorix,0.89296,-0.584,Etorix,-0.584,Etorix,-0.584,False,Etorix,-0.584,Etorix
+P0135,Esohil,False,0,Esoil,0.98673,-0.9113,Esotil,-3.3463,Esotil,-3.3463,True,Esohil,-1.7256,Esohil
+P0136,Napa one,True,5,Rorvix -SR,0.80819,-2.665,Rexrisx-SR,-25.2921,Rexrisx-SR,-25.2921,True,Rexrisx-SR,-25.2921,Rexrisx-SR
+P0137,Nexe,True,35,Nexe,0.81765,-0.0325,Nexe,-0.0325,Nexe,-0.0325,False,Nexe,-0.0325,Nexe
+P0138,Montelon,False,0,Beunax 0org,0.72777,-3.8502,Bex 10,-34.5634,Bex 10,-34.5634,True,Bex 10,-34.5634,Bex 10
+P0139,Scluprud,False,0,Seuprad,0.85114,-1.5971,Solupred,-10.1531,Solupred,-10.1531,True,Scluprud,-8.0732,Scluprud
+P0140,Synogen,True,3,Omggon,0.75048,-2.3599,Eggcot,-18.7008,Eggcot,-18.7008,True,Eggcot,-18.7008,Eggcot
+P0141,Indever,True,3,Inndevcin,0.82783,-1.9806,Indever,-17.409,Indever,-17.409,True,Indever,-17.409,Indever
+P0142,Xyflo,True,2,Xyyflo,0.85044,-1.2149,Xyflo,-4.1476,Xyflo,-4.1476,True,Xyflo,-4.1476,Xyflo
+P0143,Bilaxe,True,1,Bolaxe,0.95459,-0.2037,Bilaxe,-2.0825,Bilaxe,-2.0825,True,Bilaxe,-2.0825,Bilaxe
+P0144,Dexnaaf,False,0,Zeexnaof,0.77208,-1.9113,Dexnaof,-3.0641,Dexnaof,-3.0641,True,Dexnaof,-3.0641,Dexnaof
+P0145,Xiva,True,2,Xiva,0.92784,-0.3032,Xiva,-0.3032,Xiva,-0.3032,False,Xiva,-0.3032,Xiva
+P0146,Tuspel,False,0,Tropal,0.75626,-1.7586,Top,-18.4302,Top,-18.4302,True,Tuspel,-8.7511,Tuspel
+P0147,Clavutil,True,13,Clavutil,0.95282,-0.0722,Clavutil,-0.0722,Clavutil,-0.0722,False,Clavutil,-0.0722,Clavutil
+P0148,TRD Couture,False,0,Tedcovtine,0.77313,-2.3042,Rohie,-29.9219,Rohie,-29.9219,True,TRD Coutine,-24.2895,TRD Coutine
+P0149,Merthomol,False,0,Metaomol,0.83813,-0.4867,Metaomol,-0.4867,Metaomol,-0.4867,False,Metaomol,-0.4867,Metaomol
+P0150,Synogen,True,3,Cafalcal,0.89614,-0.8352,coral cal,-24.5161,coral cal,-24.5161,True,Coralcal,-10.3614,Coralcal
+P0151,Neurou,False,0,Neural,0.96314,-0.0406,Nurnal,-21.3958,Nurnal,-21.3958,True,Neuro,-15.4856,Neuro
+P0152,Trypt,False,0,Oryptin,0.66107,-3.0227,Tryptin,-4.93,Tryptin,-4.93,True,Tryptin,-4.93,Tryptin
+P0153,Tuspel,False,0,Zo -maps,0.75834,-2.4508,Zo-mups,-3.0271,Zo-mups,-3.0271,True,Zo-mups,-3.0271,Zo-mups
+P0154,Methox,False,0,Metrhox,0.79688,-1.5958,Metro,-12.2976,Metro,-12.2976,True,Methox,-1.7219,Methox
+P0155,Follison,True,1,Follisos,0.94357,-0.7352,Follison,-3.3783,Follison,-3.3783,True,Follison,-3.3783,Follison
+P0156,Bilaxe,True,1,Phifiluro,0.75462,-3.4853,Pair,-24.4729,Pair,-24.4729,True,Pair,-24.4729,Pair
+P0157,Trilock 10,False,0,Friloex 20,0.79608,-2.1802,Filofer,-32.0054,Filofer,-32.0054,True,Trilock 10,-12.1183,Trilock 10
+P0158,Rifagut,True,1,Bexibol nap,0.8251,-3.464,Bexitrol,-31.5966,Bexitrol,-31.5966,True,Bilon,-30.1151,Bilon
+P0159,Costan,False,0,Costran,0.90197,-0.74,Cortan,-8.9104,Cortan,-8.9104,True,Costan,-1.429,Costan
+P0160,Levox,False,0,Tevox,0.9202,-0.2575,Trevox,-19.6102,Trevox,-19.6102,True,Levox,-3.5421,Levox
+P0161,Cortan,True,2,Nexe ups,0.84326,-0.8564,Nexe Mups,-1.4324,Nexe Mups,-1.4324,True,Nexe Mups,-1.4324,Nexe Mups
+P0162,Limbix,False,0,Limbix,0.83708,-1.0754,Zimax,-10.8175,Zimax,-10.8175,True,Limbix,-1.0754,Limbix
+P0163,Indever,True,3,Indeweis,0.70185,-4.2441,Indever,-12.8683,Indever,-12.8683,True,Inderal,-12.6908,Inderal
+P0164,Xyflo,True,2,Zemups,0.78878,-1.0644,Zo-mups,-5.7874,Zo-mups,-5.7874,True,Zo-mups,-5.7874,Zo-mups
+P0165,Bilaxe,True,1,Merbu,0.81976,-1.4282,Metro,-16.1085,Metro,-16.1085,True,Metro,-16.1085,Metro
+P0166,Beklo,True,3,Bekelo,0.80938,-1.0683,Beklo,-3.9816,Beklo,-3.9816,True,Beklo,-3.9816,Beklo
+P0167,Coragen-D,False,0,Coraigen-D,0.96267,-0.449,Coragu-D,-13.5238,Coragu-D,-13.5238,True,Coragen-D,-3.3088,Coragen-D
+P0168,TRD Coutine,False,0,TeDcutiwe,0.69985,-3.8307,Terbia,-30.4714,Terbia,-30.4714,True,TRD Coutine,-21.7681,TRD Coutine
+P0169,prelics CR,False,0,Prrelio SR,0.81335,-2.0999,Pli 50,-36.4762,Pli 50,-36.4762,True,prelics CR,-20.2619,prelics CR
+P0170,Cortan,True,2,Cootaan,0.92968,-0.5406,Cortan,-6.7443,Cortan,-6.7443,True,Cortan,-6.7443,Cortan
+P0171,Trilock 10,False,0,Triloce o,0.73653,-3.1697,Triolon,-19.9766,Triolon,-19.9766,True,Trilock 10,-10.8663,Trilock 10
+P0172,Brezofil,False,0,Borezofil,0.74751,-2.0375,Esotil,-27.7181,Esotil,-27.7181,True,Brezofil,-2.9832,Brezofil
+P0173,Dinovo,False,0,Nexe mupps,0.90846,-1.134,Nexe mups,-1.5196,Nexe mups,-1.5196,True,Nexe mups,-1.5196,Nexe mups
+P0174,Nexemig,False,0,Sypra ttmin,0.75218,-4.9283,Syp xyril,-37.204,Syp xyril,-37.204,True,Syp xyril,-37.204,Syp xyril
+P0175,Elodep 5,True,1,Elodep 5,0.8674,-1.1401,Elodep 5,-1.1401,Elodep 5,-1.1401,False,Elodep 5,-1.1401,Elodep 5
+P0176,Rifagut,True,1,Ritt,0.73558,-3.1544,Rifagut,-16.3036,Rifagut,-16.3036,True,Rifagut,-16.3036,Rifagut
+P0177,Itoklav 50,False,0,Ftokine 50,0.86863,-1.5234,Itokine 50,-7.9555,Itokine 50,-7.9555,True,Itokine 50,-7.9555,Itokine 50
+P0178,Coragen-D,False,0,Ursodiil  10,0.77724,-3.8049,Cridip 10,-41.099,Cridip 10,-41.099,True,Rudi 120,-36.3857,Rudi 120
+P0179,Clavutil,True,13,Nexe muptro,0.80103,-1.19,Nexe mups,-18.086,Nexe mups,-18.086,True,Nexe mups,-18.086,Nexe mups
+P0180,ALOS,False,0,Acb,0.88418,-0.8044,Ace,-7.8107,Ace,-7.8107,True,Ace,-7.8107,Ace
+P0181,Cortan,True,2,Cootas,0.80337,-1.1415,Cortan,-12.4856,Cortan,-12.4856,True,Costan,-11.7041,Costan
+P0182,Bilax,False,0,Blaa,0.88702,-2.0991,Bilan,-5.7756,Bilan,-5.7756,True,Bilan,-5.7756,Bilan
+P0183,Trilock,False,0,Trlocx,0.8351,-2.0032,Fylox,-20.7418,Fylox,-20.7418,True,Trilock,-3.3229,Trilock
+P0184,Nexum Mups 20,False,0,Nexe mups,0.79262,-1.6115,Nexe mups,-1.6115,Nexe mups,-1.6115,False,Nexe mups,-1.6115,Nexe mups
+P0185,ocof,False,0,cet,0.58003,-2.3017,Ocef,-9.7374,Ocef,-9.7374,True,Ocef,-9.7374,Ocef
+P0186,Dinovo,False,0,Dinovo,0.87964,-0.3055,Renova,-25.336,Renova,-25.336,True,Dinovo,-0.3055,Dinovo
+P0187,Nexemig,False,0,Neum R,0.76553,-2.281,Neumig,-10.203,Neumig,-10.203,True,Neumig,-10.203,Neumig
+P0188,Coragen-D,False,0,Coragu-D,0.9456,-0.8287,Coragu-D,-0.8287,Coragu-D,-0.8287,False,Coragu-D,-0.8287,Coragu-D
+P0189,Neuroxen,True,29,Neuroxen,0.86394,-1.4227,Neuroxen,-1.4227,Neuroxen,-1.4227,False,Neuroxen,-1.4227,Neuroxen
+P0190,Rosuva 5,False,0,Z-mupe 5,0.5954,-4.4006,Zo-mups,-18.1859,Zo-mups,-18.1859,True,Zo-mups,-18.1859,Zo-mups
+P0191,Termitan,False,0,Lmtakw ops,0.49863,-10.0742,Indo,-29.6054,Indo,-29.6054,True,Indo,-29.6054,Indo
+P0192,Limtab,False,0,Dooliolk s,0.62715,-5.3193,Dueblock 5,-24.0221,Dueblock 5,-24.0221,True,Dueblock 5,-24.0221,Dueblock 5
+P0193,Nexum Mups 20,False,0,Cillip 5,0.86136,-1.314,Cildip 5,-9.218,Cildip 5,-9.218,True,Cildip 5,-9.218,Cildip 5
+P0194,Limbix,False,0,Limbix,0.73868,-1.2731,Zimax,-14.8716,Zimax,-14.8716,True,Limbix,-1.2731,Limbix
+P0195,Indever 20,False,0,Innderelod0,0.60357,-7.2947,Indo,-21.2373,Indo,-21.2373,True,Inderal,-20.4106,Inderal
+P0196,Zo.mups 20,False,0,Zemupz20,0.72545,-3.3531,Zo-mups,-19.1893,Zo-mups,-19.1893,True,Zo-mups,-19.1893,Zo-mups
+P0197,Mervax,False,0,Meru ,0.67564,-2.9605,Mervan,-6.0502,Mervan,-6.0502,True,Mervan,-6.0502,Mervan
+P0198,Beklo,True,3,Beleo,0.76314,-2.6458,Beklo,-6.4083,Beklo,-6.4083,True,Beklo,-6.4083,Beklo
+P0199,Coragen-D,False,0,Coragl-D,0.74924,-2.4304,Coragu-D,-3.1755,Coragu-D,-3.1755,True,Coragu-D,-3.1755,Coragu-D
+P0200,Clavutil,True,13,Clautil,0.99427,-0.0965,Clavutil,-3.2705,Clavutil,-3.2705,True,Clavutil,-3.2705,Clavutil
+P0201,Trilock 10,False,0,Tiiloe ,0.76626,-4.1989,Fylox,-19.2379,Fylox,-19.2379,True,Trilock,-14.8535,Trilock
+P0202,Brezofil 200,False,0,Soeeofl 60,0.74041,-3.2827,Seclo,-33.7466,Seclo,-33.7466,True,Brezofil 200,-22.326,Brezofil 200
+P0203,Beklo,True,3,Beklo,0.91207,-0.7818,Beklo,-0.7818,Beklo,-0.7818,False,Beklo,-0.7818,Beklo
+P0204,Rifagut,True,1,Riguggut,0.80027,-1.7234,Rifagut,-8.1404,Rifagut,-8.1404,True,Rifagut,-8.1404,Rifagut
+P0205,Zo.mups 20,False,0,Zeromapfp,0.77598,-1.7094,Zo-mups,-22.621,Zo-mups,-22.621,True,Zo-mups,-22.621,Zo-mups
+P0206,Ecosprin Plus,True,2,Easpriu plo,0.75653,-3.7617,Ecosprin Plus,-28.3102,Ecosprin Plus,-28.3102,True,Ecosprin Plus,-28.3102,Ecosprin Plus
+P0207,Rosuva 5,False,0,Resula 5,0.83529,-2.6407,Rosuva,-20.9801,Rosuva,-20.9801,True,Rosuva 5,-7.2137,Rosuva 5
+P0208,Termitan,False,0,Tetmitas,0.73291,-2.0506,Texit,-17.7161,Texit,-17.7161,True,Termitan,-9.721,Termitan
+P0209,Limtab,False,0,Lnata b,0.86955,-1.9149,linatab,-9.5512,linatab,-9.5512,True,Limtab,-8.9675,Limtab
+P0210,Nexum Mups 20,False,0,Noxe mupo,0.80026,-0.8244,Nexe mups,-4.8803,Nexe mups,-4.8803,True,Nexe mups,-4.8803,Nexe mups
+P0211,Clavutil,True,13,Clavutil,0.99576,-0.0521,Clavutil,-0.0521,Clavutil,-0.0521,False,Clavutil,-0.0521,Clavutil
+P0212,Zolfin,True,1,Zolfia,0.83954,-0.9814,Zolfin,-5.9261,Zolfin,-5.9261,True,Zolfin,-5.9261,Zolfin
+P0213,Beklo,True,3,Retelo,0.90649,-0.5406,Beklo,-10.7909,Beklo,-10.7909,True,Beklo,-10.7909,Beklo
+P0214,Zo.mups 20,False,0,Zo-mups,0.88881,-0.8294,Zo-mups,-0.8294,Zo-mups,-0.8294,False,Zo-mups,-0.8294,Zo-mups
+P0215,Neuroxen,True,29,Neuroxen,0.88929,-0.9265,Neuroxen,-0.9265,Neuroxen,-0.9265,False,Neuroxen,-0.9265,Neuroxen
+P0216,TRD Coutine,False,0,TeDceutie,0.64451,-4.2518,Gestin,-26.7808,Gestin,-26.7808,True,Fenix,-24.1966,Fenix
+P0217,Methomol,False,0,Metaomol,0.85282,-0.6092,Metaomol,-0.6092,Metaomol,-0.6092,False,Metaomol,-0.6092,Metaomol
+P0218,Neuroxen,True,29,Neuroxen,0.94238,-0.4155,Neuroxen,-0.4155,Neuroxen,-0.4155,False,Neuroxen,-0.4155,Neuroxen
+P0219,Cor algen-D,False,0,Corlgu-D,0.7368,-3.3012,Coragu-D,-8.9522,Coragu-D,-8.9522,True,Coragu-D,-8.9522,Coragu-D
+P0220,DDR 30,True,1,DR 30,0.85472,-2.0014,DDR 30,-2.7762,DDR 30,-2.7762,True,DDR 30,-2.7762,DDR 30
+P0221,Elodep 5,True,1,Elodep 5,0.94872,-0.4562,Elodep 5,-0.4562,Elodep 5,-0.4562,False,Elodep 5,-0.4562,Elodep 5
+P0222,Itokine,True,1,Itokine,0.79113,-1.6583,Itokine,-1.6583,Itokine,-1.6583,False,Itokine,-1.6583,Itokine
+P0223,Neuming,False,0,Neum-g,0.81932,-1.3545,Neumig,-5.9516,Neumig,-5.9516,True,Neumig,-5.9516,Neumig
+P0224,Rivotril,True,9,Rivotril,0.87313,-0.4532,Rivotril,-0.4532,Rivotril,-0.4532,False,Rivotril,-0.4532,Rivotril
+P0225,Duoblock,False,0,Dublocx,0.81468,-3.1587,Dueblock 5,-21.6847,Dueblock 5,-21.6847,True,Duoblock,-4.8169,Duoblock
+P0226,Nexum Mups 20,False,0,Nexe mups,0.97326,-0.3499,Nexe mups,-0.3499,Nexe mups,-0.3499,False,Nexe mups,-0.3499,Nexe mups
+P0227,Clavutil,True,13,Clavutil,0.92841,-0.6344,Clavutil,-0.6344,Clavutil,-0.6344,False,Clavutil,-0.6344,Clavutil
+P0228,Itokine,True,1,Ttokine,0.90133,-0.9405,Itokine,-3.2159,Itokine,-3.2159,True,Itokine,-3.2159,Itokine
+P0229,Cinaron,False,0,Cirasen,0.65556,-3.5686,nasal,-16.7762,nasal,-16.7762,True,Cinaron,-8.8199,Cinaron
+P0230,Zo.mups 20,False,0,Z-mups,0.70534,-2.2998,Zo-mups,-8.9589,Zo-mups,-8.9589,True,Zo-mups,-8.9589,Zo-mups
+P0231,Atoz,False,0,Atrcporiew,0.65262,-3.8002,Aropen,-23.2945,Aropen,-23.2945,True,Aropen,-23.2945,Aropen
+P0232,Sup. Apelz,False,0,Syp Mpetie,0.69824,-4.1714,Syp xyril,-34.0886,Syp xyril,-34.0886,True,Sup. Apelz,-15.6823,Sup. Apelz
+P0233,TRD Coutine,False,0,TeDcovtie,0.88014,-2.2391,Reconil,-34.0052,Reconil,-34.0052,True,TRD Coutine,-27.5781,TRD Coutine
+P0234,Beklo,True,3,Beklo,0.88742,-0.539,Beklo,-0.539,Beklo,-0.539,False,Beklo,-0.539,Beklo
+P0235,Coralgue D,False,0,Cofagu-D,0.89926,-2.6355,Coragu-D,-4.7407,Coragu-D,-4.7407,True,Coragu-D,-4.7407,Coragu-D
+P0236,Zo.mups 20,False,0,Zo-Mupr 60,0.61615,-6.3203,Zo-mups,-26.5033,Zo-mups,-26.5033,True,Zo.mups 20,-16.6627,Zo.mups 20
+P0237,Ancor 5,False,0,Ancor 5,0.88621,-0.2756,Biscor 5,-34.5488,Biscor 5,-34.5488,True,Ancor 5,-0.2756,Ancor 5
+P0238,Itolcive 80,False,0,Ftoleine 50,0.66999,-3.8685,Itokine 50,-11.6918,Itokine 50,-11.6918,True,Itokine 50,-11.6918,Itokine 50
+P0239,Zolfin,True,1,Zolfis,0.70425,-1.4691,Zolfin,-4.8464,Zolfin,-4.8464,True,Zolfin,-4.8464,Zolfin
+P0240,Coralgue D,False,0,Caralgu-D,0.94646,-0.7853,Coragu-D,-10.941,Coragu-D,-10.941,True,Coragu-D,-10.941,Coragu-D
+P0241,Trilock 10,False,0,Tilbaco,0.69101,-2.9692,rolac,-18.5761,rolac,-18.5761,True,Trilock,-15.9595,Trilock
+P0242,Zo.mups 20,False,0,Zomupro,0.79479,-2.5766,Zo-mups,-12.697,Zo-mups,-12.697,True,Zo-mups,-12.697,Zo-mups
+P0243,Levox,False,0,Levox,0.79782,-1.2506,Trevox,-26.0201,Trevox,-26.0201,True,Levox,-1.2506,Levox
+P0244,Bilan,True,3,Bilaas,0.81802,-1.0748,Bilan,-3.566,Bilan,-3.566,True,Bilan,-3.566,Bilan
+P0245,Trilock,False,0,Tilacll,0.71154,-2.5468,rolac,-15.2597,rolac,-15.2597,True,Trilock,-8.9412,Trilock
+P0246,Ambrox,True,4,Ambrox,0.9693,-0.1745,Ambrox,-0.1745,Ambrox,-0.1745,False,Ambrox,-0.1745,Ambrox
+P0247,Nexum Mups 20,False,0,Nexe upos,0.86902,-2.3006,Nexe mups,-6.2044,Nexe mups,-6.2044,True,Nexe mups,-6.2044,Nexe mups
+P0248,Texit,True,6,Fexit,0.8073,-0.3832,Fexit,-0.3832,Fexit,-0.3832,False,Fexit,-0.3832,Fexit
+P0249,Esomand,False,0,Esomax,0.89239,-0.5834,Esomax,-0.5834,Esomax,-0.5834,False,Esomax,-0.5834,Esomax
+P0250,Rolac,True,40,Rolac,0.9492,-0.1365,Rolac,-0.1365,Rolac,-0.1365,False,Rolac,-0.1365,Rolac
+P0251,Max dol,False,0,Mexdof,0.95515,-0.4342,maxdol,-12.6862,maxdol,-12.6862,True,maxdol,-12.6862,maxdol
+P0252,Bromen,False,0,Blomax,0.89432,-0.7726,blomen,-12.1317,blomen,-12.1317,True,Bromen,-10.7147,Bromen
+P0253,Nexum Mups 20,False,0,Nexe mups,0.94297,-0.6149,Nexe mups,-0.6149,Nexe mups,-0.6149,False,Nexe mups,-0.6149,Nexe mups
+P0254,Macrobac,True,3,Maroba ,0.74269,-2.712,Macrobac,-4.6875,Macrobac,-4.6875,True,Macrobac,-4.6875,Macrobac
+P0255,Periodontitis,False,0,Pereadantin,0.83764,-1.5675,Peridon,-31.4975,Peridon,-31.4975,True,Peridon,-31.4975,Peridon
+P0256,clavutil,True,3,Clavutil,0.93335,-0.6531,Clavutil,-0.6531,Clavutil,-0.6531,False,Clavutil,-0.6531,Clavutil
+P0257,Esover,False,0,Esoor,0.79447,-2.0762,Es,-10.3829,Es,-10.3829,True,Esover,-7.0714,Esover
+P0258,Rolac,True,40,Methiol,0.65714,-2.9629,Metro,-11.4001,Metro,-11.4001,True,Metro,-11.4001,Metro
+P0259,Lestarin,False,0,Lestarin,0.89726,-0.5382,Gestin,-21.0608,Gestin,-21.0608,True,Lestarin,-0.5382,Lestarin
+P0260,clavutil,True,3,Ceavutl,0.86269,-1.6894,Clavutil,-7.6178,Clavutil,-7.6178,True,Clavutil,-7.6178,Clavutil
+P0261,Esmax,True,3,Esmax,0.94765,-0.2795,Esmax,-0.2795,Esmax,-0.2795,False,Esmax,-0.2795,Esmax
+P0262,Renova,True,2,Renvvo,0.74604,-2.3967,Renova,-10.4559,Renova,-10.4559,True,Renova,-10.4559,Renova
+P0263,Maxsulin,True,1,Tovctr Cran,0.5889,-7.1825,Montrlon,-26.0402,Montrlon,-26.0402,True,Torat,-26.0208,Torat
+P0264,Brezofil,False,0,Boezofil,0.83096,-1.512,Zolfin,-24.8898,Zolfin,-24.8898,True,Brezofil,-4.2786,Brezofil
+P0265,Adovas,False,0,Adcorvas,0.65849,-3.2426,Avolac,-20.9332,Avolac,-20.9332,True,Adovas,-4.033,Adovas
+P0266,Monfast,False,0,Monlsp,0.69752,-3.0158,Monas,-9.1847,Monas,-9.1847,True,Monas,-9.1847,Monas
+P0267,Texit,True,6,Zexit,0.76577,-0.896,Texit,-1.0507,Texit,-1.0507,True,Texit,-1.0507,Texit
+P0268,Esover,False,0,Essovler,0.84437,-0.8566,Es,-25.5728,Es,-25.5728,True,Esover,-2.6729,Esover
+P0269,Fixcef Plus,False,0,Fixcaf pls,0.77317,-2.5911,Fixal,-13.5565,Fixal,-13.5565,True,Fixal,-13.5565,Fixal
+P0270,Nexum Mups 20,False,0,Nexexuus,0.73105,-2.6448,Nexe Mups,-8.9524,Nexe Mups,-8.9524,True,Nexe Mups,-8.9524,Nexe Mups
+P0271,Texit,True,6,Texit,0.82249,-0.763,Texit,-0.763,Texit,-0.763,False,Texit,-0.763,Texit
+P0272,Alfix,False,0,Aafix,0.98553,-1.2226,alafix,-8.9096,alafix,-8.9096,True,alafix,-8.9096,alafix
+P0273,Monfast,False,0,Monfast,0.88526,-1.3941,monfast,-7.7896,monfast,-7.7896,True,Monfast,-1.3941,Monfast
+P0274,Neopenem,False,0,Neopenem,0.96285,-0.4801,Meropenem,-14.5098,Meropenem,-14.5098,True,Neopenem,-0.4801,Neopenem
+P0275,Dexter,True,62,Dextal,0.99395,-0.1525,Dexter,-13.2373,Dexter,-13.2373,True,Dextal,-0.1525,Dextal
+P0276,Emprelina,False,0,Empaline,0.79666,-2.5346,matima,-29.8409,matima,-29.8409,True,Emprelina,-13.1439,Emprelina
+P0277,Maxsulin,True,1,Meulim,0.81008,-2.1189,Nexum,-12.3667,Nexum,-12.3667,True,Nexum,-12.3667,Nexum
+P0278,Rolip,False,0,Feolp,0.77318,-1.2716,Flv,-20.8963,Flv,-20.8963,True,Rolip,-17.5895,Rolip
+P0279,Clonapex,True,6,Clonapex,0.85653,-1.4501,Clonapex,-1.4501,Clonapex,-1.4501,False,Clonapex,-1.4501,Clonapex
+P0280,Denvar,False,0,Denval,0.85927,-0.808,denvar,-8.3926,denvar,-8.3926,True,Denvar,-1.5488,Denvar
+P0281,Nexe,True,35,Nexe,0.94975,-0.2006,Nexe,-0.2006,Nexe,-0.2006,False,Nexe,-0.2006,Nexe
+P0282,Flux,True,10,Flux,0.9278,-0.4427,Flux,-0.4427,Flux,-0.4427,False,Flux,-0.4427,Flux
+P0283,Filmet,True,6,filmet,0.95269,-0.3062,filmet,-0.3062,filmet,-0.3062,False,filmet,-0.3062,filmet
+P0284,??r??,False,0,Torax,0.94666,-0.2705,Torax,-0.2705,Torax,-0.2705,False,Torax,-0.2705,Torax
+P0285,??r??,False,0,Torax,0.98267,-0.0871,Torax,-0.0871,Torax,-0.0871,False,Torax,-0.0871,Torax
+P0286,Fixgut,True,4,fixut,0.97356,-0.4949,fixgut,-2.0058,fixgut,-2.0058,True,fixgut,-2.0058,fixgut
+P0287,Clonapex,True,6,Clonapex,0.98405,-0.5063,Clonapex,-0.5063,Clonapex,-0.5063,False,Clonapex,-0.5063,Clonapex
+P0288,Ceevit,True,20,Ceevit,0.84276,-0.6456,Ceevit,-0.6456,Ceevit,-0.6456,False,Ceevit,-0.6456,Ceevit
+P0289,Rafino Forte,False,0,Refinol onte,0.81948,-2.1167,Ratinol Forte,-12.5607,Ratinol Forte,-12.5607,True,Ratinol Forte,-12.5607,Ratinol Forte
+P0290,Voltalin,True,45,Voltalin,0.91531,-0.6842,Voltalin,-0.6842,Voltalin,-0.6842,False,Voltalin,-0.6842,Voltalin
+P0291,BONID,False,0,Boll D,0.83976,-2.1414,Don A,-20.3853,Don A,-20.3853,True,Ben A,-18.9224,Ben A
+P0292,Avolac,True,7,Feroilsr,0.73799,-3.3139,Fexit,-26.4903,Fexit,-26.4903,True,Fexit,-26.4903,Fexit
+P0293,Xinc B,True,11,Xinco,0.73413,-2.1202,Xinc-B,-3.0335,Xinc-B,-3.0335,True,Xinc-B,-3.0335,Xinc-B
+P0294,Nexum Mups 20,False,0,Nexe us,0.97314,-1.1524,Nexe mups,-4.9778,Nexe mups,-4.9778,True,Nexe mups,-4.9778,Nexe mups
+P0295,Texit,True,6,Texit,0.91953,-0.1058,Texit,-0.1058,Texit,-0.1058,False,Texit,-0.1058,Texit
+P0296,Fixgut,True,4,Ceinoo,0.75941,-1.4743,Calnor,-16.7173,Calnor,-16.7173,True,Calnor,-16.7173,Calnor
+P0297,Nexe,True,35,Nexe,0.87252,-0.022,Nexe,-0.022,Nexe,-0.022,False,Nexe,-0.022,Nexe
+P0298,Alc,False,0,Ac,0.94627,-0.7755,Ace,-6.7428,Ace,-6.7428,True,Alc,-1.5005,Alc
+P0299,Indo,True,2,Inco,0.74007,-2.7299,Indo,-3.7413,Indo,-3.7413,True,Indo,-3.7413,Indo
+P0300,Nexe,True,35,Nexe,0.92348,-0.0097,Nexe,-0.0097,Nexe,-0.0097,False,Nexe,-0.0097,Nexe
+P0301,Seko,False,0,S-fro,0.62674,-2.1019,Sefr,-14.2809,Sefr,-14.2809,True,Seko,-12.7588,Seko
+P0302,Nexe,True,35,nee,0.76004,-0.7853,nexe,-4.4418,nexe,-4.4418,True,nexe,-4.4418,nexe
+P0303,Zolivox,False,0,Xalivax,0.6664,-2.5442,alix,-14.3477,alix,-14.3477,True,alix,-14.3477,alix
+P0304,Renova,True,2,Aenova,0.91929,-0.6544,Renova,-4.0171,Renova,-4.0171,True,Renova,-4.0171,Renova
+P0305,Fixgut,True,4,Fixgut,0.91888,-0.5408,Fixgut,-0.5408,Fixgut,-0.5408,False,Fixgut,-0.5408,Fixgut
+P0306,Alcet,True,10,Alcet,0.82427,-1.3102,Alcet,-1.3102,Alcet,-1.3102,False,Alcet,-1.3102,Alcet
+P0307,Spilac,True,3,Silac,0.88704,-0.7111,Spilac,-1.0972,Spilac,-1.0972,True,Spilac,-1.0972,Spilac
+P0308,Avolac,True,7,Avolac,0.92114,-0.0513,Avolac,-0.0513,Avolac,-0.0513,False,Avolac,-0.0513,Avolac
+P0309,Abicon,False,0,Aicor,0.85139,-0.9915,Ace,-13.6084,Ace,-13.6084,True,Abicon,-11.9037,Abicon
+P0310,Xyflo,True,2,xyvc,0.62316,-2.7459,Xiva,-10.6841,Xiva,-10.6841,True,Xiva,-10.6841,Xiva
+P0311,Kindial-D,False,0,Kindial,0.77623,-1.7362,Lindac,-18.1389,Lindac,-18.1389,True,Lindac,-18.1389,Lindac
+P0312,Hemofir FZ,False,0,nenvA,0.44641,-4.7172,nexe,-17.5642,nexe,-17.5642,True,nexe,-17.5642,nexe
+P0313,Brodin,False,0,mup,0.52967,-2.466,rupa,-6.0312,rupa,-6.0312,True,rupa,-6.0312,rupa
+P0314,Gestrenol,False,0,Ootrenol,0.7435,-1.7754,Geotrenol,-7.5165,Geotrenol,-7.5165,True,Geotrenol,-7.5165,Geotrenol
+P0315,Feup,False,0,Feuup,0.90917,-0.4662,Zesup,-17.9967,Zesup,-17.9967,True,Feup,-1.5914,Feup
+P0316,Ossica,False,0,ossica,0.91815,-0.1464,ossica,-0.1464,ossica,-0.1464,False,ossica,-0.1464,ossica
+P0317,Esohil,False,0,Esotil,0.95667,-0.6483,Esotil,-0.6483,Esotil,-0.6483,False,Esotil,-0.6483,Esotil
+P0318,Bilaxe,True,1,Bilaxe,0.98485,-0.0127,Bilaxe,-0.0127,Bilaxe,-0.0127,False,Bilaxe,-0.0127,Bilaxe
+P0319,mixit,False,0,mixit,0.76295,-0.3196,Texit,-13.8288,Texit,-13.8288,True,mixit,-0.3196,mixit
+P0320,Vonocab,True,1,Vonocal,0.79108,-1.6586,Vonocab,-2.7732,Vonocab,-2.7732,True,Vonocab,-2.7732,Vonocab
+P0321,Itogut,False,0,Tntogut,0.78018,-1.5503,progut,-20.7777,progut,-20.7777,True,Itogut,-5.1618,Itogut
+P0322,Syrup,True,33,Cf-d,0.59056,-4.4927,Cef-3,-11.4948,Cef-3,-11.4948,True,Cef-3,-11.4948,Cef-3
+P0323,Etorix,True,11,Eorix,0.97911,-0.2385,Etorix,-3.0025,Etorix,-3.0025,True,Etorix,-3.0025,Etorix
+P0324,Ezytake,False,0,Sytaal,0.70478,-3.7247,tal,-16.6646,tal,-16.6646,True,tal,-16.6646,tal
+P0325,Bilaxe,True,1,Bilaxe,0.97632,-0.0406,Bilaxe,-0.0406,Bilaxe,-0.0406,False,Bilaxe,-0.0406,Bilaxe
+P0326,Palonron,False,0,Poloron,0.80437,-0.8275,Solon,-21.9791,Solon,-21.9791,True,Palonron,-13.669,Palonron
+P0327,Vonocab,True,1,Vonocab,0.88865,-0.1963,Vonocab,-0.1963,Vonocab,-0.1963,False,Vonocab,-0.1963,Vonocab
+P0328,kinate,True,1,Kinte,0.97827,-0.1926,Kinate,-4.112,Kinate,-4.112,True,Kinate,-4.112,Kinate
+P0329,Gintabac,False,0,Oeentabne,0.80242,-2.5479,Ginoba,-35.8176,Ginoba,-35.8176,True,Gintabac,-20.19,Gintabac
+P0330,Tuspel,False,0,Tuopel,0.80929,-1.959,Top,-17.5537,Top,-17.5537,True,Tuspel,-3.187,Tuspel
+P0331,Telmocal,False,0,Telmocal,0.97485,-0.4283,telmacal,-17.6339,telmacal,-17.6339,True,Telmocal,-0.4283,Telmocal
+P0332,mixit,False,0,Mixit,0.93005,-0.3033,Texit,-14.2464,Texit,-14.2464,True,Mixit,-0.3033,Mixit
+P0333,Rodiflex,False,0,Radioflax,0.83817,-1.4973,Rasiflex,-24.7115,Rasiflex,-24.7115,True,Rodiflex,-7.2281,Rodiflex
+P0334,Napxon,False,0,Napxon,0.96695,-0.0594,Naprox,-17.8659,Naprox,-17.8659,True,Napxon,-0.0594,Napxon
+P0335,Dexnaaf,False,0,Dexnaf,0.9898,-0.4246,dexnaaf,-5.296,dexnaaf,-5.296,True,Dexnaaf,-1.9146,Dexnaaf
+P0336,Bilaxe,True,1,Bilaxe,0.92336,-0.3216,Bilaxe,-0.3216,Bilaxe,-0.3216,False,Bilaxe,-0.3216,Bilaxe
+P0337,Esohil,False,0,Esolil,0.96185,-0.2266,Esotil,-2.0862,Esotil,-2.0862,True,Esotil,-2.0862,Esotil
+P0338,Vonocab,True,1,Vonocab,0.89746,-0.7778,Vonocab,-0.7778,Vonocab,-0.7778,False,Vonocab,-0.7778,Vonocab
+P0339,Ruchigold,True,1,Flusugold,0.86368,-3.0383,Ruchigold,-17.214,Ruchigold,-17.214,True,Ruchigold,-17.214,Ruchigold
+P0340,Ciponaal,False,0,Cipronaf,0.94122,-1.4082,ciprox,-27.5734,ciprox,-27.5734,True,Ciponaal,-17.5814,Ciponaal
+P0341,Azibact,False,0,Agibaet,0.86646,-0.9718,Kibac,-24.8596,Kibac,-24.8596,True,Azibact,-4.2873,Azibact
+P0342,Vonocab,True,1,Vonocab,0.96881,-0.2276,Vonocab,-0.2276,Vonocab,-0.2276,False,Vonocab,-0.2276,Vonocab
+P0343,Eylox,False,0,E-lox,0.87526,-0.8653,Fylox,-11.6164,Fylox,-11.6164,True,Eylox,-3.2994,Eylox
+P0344,Montelon,False,0,Montalon,0.89378,-0.8829,Montrlon,-4.6171,Montrlon,-4.6171,True,Montelon,-1.095,Montelon
+P0345,Napa,True,97,Nepa,0.89488,-0.4503,Napa,-1.118,Napa,-1.118,True,Napa,-1.118,Napa
+P0346,Neopem,False,0,Neopem,0.8159,-1.2027,Meropen,-15.5569,Meropen,-15.5569,True,Neopem,-1.2027,Neopem
+P0347,Napxon,False,0,Napxon,0.98595,-0.0917,Naprox,-17.5944,Naprox,-17.5944,True,Napxon,-0.0917,Napxon
+P0348,Xiva,True,2,Xiva,0.88019,-0.0754,Xiva,-0.0754,Xiva,-0.0754,False,Xiva,-0.0754,Xiva
+P0349,xyflo,True,1,Dyflo,0.77968,-1.1553,xyflo,-2.0419,xyflo,-2.0419,True,xyflo,-2.0419,xyflo
+P0350,Esohil,False,0,Esotil,0.9328,-0.6678,Esotil,-0.6678,Esotil,-0.6678,False,Esotil,-0.6678,Esotil
+P0351,Kinate,True,1,Kinata,0.92899,-0.1566,Kinate,-5.837,Kinate,-5.837,True,Kinate,-5.837,Kinate
+P0352,Alben,False,0,Allben,0.84412,-0.8979,Ace,-27.6114,Ace,-27.6114,True,Alben,-0.7387,Alben
+P0353,Bilaxe,True,1,Bilaxe,0.93972,-0.3789,Bilaxe,-0.3789,Bilaxe,-0.3789,False,Bilaxe,-0.3789,Bilaxe
+P0354,Vonocab,True,1,Vonocab,0.94858,-0.1731,Vonocab,-0.1731,Vonocab,-0.1731,False,Vonocab,-0.1731,Vonocab
+P0355,Sponocid,False,0,Sopinocid,0.79486,-1.886,Caficid,-32.2764,Caficid,-32.2764,True,Sponocid,-11.0843,Sponocid
+P0356,Texit,True,6,Texit,0.94042,-0.2173,Texit,-0.2173,Texit,-0.2173,False,Texit,-0.2173,Texit
+P0357,Katomor,False,0,Ketomor,0.75885,-1.7299,Lactomore,-23.5946,Lactomore,-23.5946,True,Katomor,-3.8279,Katomor
+P0358,Purtisol,False,0,Prrisol,0.73554,-2.8045,Purisal,-2.9367,Purisal,-2.9367,True,Purisal,-2.9367,Purisal
+P0359,Monas,True,12,Mona s,0.79938,-1.3501,Monas,-1.1793,Monas,-1.1793,True,Monas,-1.1793,Monas
+P0360,Normant,False,0,Notmanil,0.80874,-1.8839,normanal,-15.0295,normanal,-15.0295,True,normanal,-15.0295,normanal
+P0361,Loxodol,True,1,Loxodol,0.94196,-0.4273,Loxodol,-0.4273,Loxodol,-0.4273,False,Loxodol,-0.4273,Loxodol
+P0362,Nexe,True,35,Nexe,0.9906,-0.0518,Nexe,-0.0518,Nexe,-0.0518,False,Nexe,-0.0518,Nexe
+P0363,Vonocab,True,1,Erde ual,0.65903,-4.2336,Esoral,-21.0118,Esoral,-21.0118,True,Esoral,-21.0118,Esoral
+P0364,Avolac,True,7,Avolac,0.91229,-0.0687,Avolac,-0.0687,Avolac,-0.0687,False,Avolac,-0.0687,Avolac
+P0365,Apeclo,True,2,Madinssutm,0.7702,-5.1983,Vineet,-30.9551,Vineet,-30.9551,True,Vineet,-30.9551,Vineet
+P0366,Prestel,False,0,Prestet,0.66036,-2.4991,reset,-14.9064,reset,-14.9064,True,Prestel,-2.7323,Prestel
+P0367,Cinamycin,False,0,Cinaraycin,0.80903,-2.2139,clarin,-30.0189,clarin,-30.0189,True,Cinamycin,-17.1679,Cinamycin
+P0368,Flamex,True,6,Flamex,0.94058,-0.1894,Flamex,-0.1894,Flamex,-0.1894,False,Flamex,-0.1894,Flamex
+P0369,Nexpro,False,0,Nexpro,0.91701,-0.0355,nexpro,-4.5971,nexpro,-4.5971,True,Nexpro,-0.0355,Nexpro
+P0370,Ezytake,False,0,Seytalac,0.7278,-2.6004,Rotalac,-17.62,Rotalac,-17.62,True,Rotalac,-17.62,Rotalac
+P0371,Anustat,False,0,Anustat,0.9883,-0.085,anustat,-5.8342,anustat,-5.8342,True,Anustat,-0.085,Anustat
+P0372,Telmacal,False,0,Temacal,0.96823,-0.5232,telmacal,-7.0826,telmacal,-7.0826,True,Telmacal,-1.8344,Telmacal
+P0373,Coralcal,False,0,Coralcal,0.91388,-0.0561,coral cal,-15.3357,coral cal,-15.3357,True,Coralcal,-0.0561,Coralcal
+P0374,Apeclo,True,2,Apeclo,0.79166,-0.7769,Apeclo,-0.7769,Apeclo,-0.7769,False,Apeclo,-0.7769,Apeclo
+P0375,Myolax,True,4,myyolax,0.87,-0.9417,myolax,-1.336,myolax,-1.336,True,myolax,-1.336,myolax
+P0376,Dexnaaf,False,0,Dexnaaf,0.96568,-0.3126,Dexnaof,-6.0597,Dexnaof,-6.0597,True,Dexnaaf,-0.3126,Dexnaaf
+P0377,Raditil,True,1,Roditil,0.9565,-0.3728,Raditil,-2.8966,Raditil,-2.8966,True,Raditil,-2.8966,Raditil
+P0378,Apeclo,True,2,Apeco,0.99416,-0.3384,Apeclo,-1.9106,Apeclo,-1.9106,True,Apeclo,-1.9106,Apeclo
+P0379,Myolax,True,4,Syolax,0.96706,-0.175,myolax,-8.9055,myolax,-8.9055,True,myolax,-8.9055,myolax
+P0380,Decoral,False,0,Decoral,0.99861,-0.0091,coral,-20.0845,coral,-20.0845,True,Decoral,-0.0091,Decoral
+P0381,Vonocab,True,1,Vonocab,0.96387,-0.2656,Vonocab,-0.2656,Vonocab,-0.2656,False,Vonocab,-0.2656,Vonocab
+P0382,Fylox,True,1,Eylox,0.89457,-0.5624,Fylox,-6.4646,Fylox,-6.4646,True,Eylox,-0.5624,Eylox
+P0383,Montelon,False,0,Montalon,0.90012,-0.8319,montelon,-3.2084,montelon,-3.2084,True,Montelon,-1.2784,Montelon
+P0384,Bilaxe,True,1,Bilaxe,0.90716,-0.3639,Bilaxe,-0.3639,Bilaxe,-0.3639,False,Bilaxe,-0.3639,Bilaxe
+P0385,Dexila,False,0,dexila,0.99032,-0.0551,doxiva,-22.7069,doxiva,-22.7069,True,Dexila,-4.62,Dexila
+P0386,Dexnaaf,False,0,Dexnaaf,0.8487,-1.305,dexnaaf,-2.4177,dexnaaf,-2.4177,True,Dexnaaf,-1.305,Dexnaaf
+P0387,Napxon,False,0,Napxon,0.88241,-0.2158,axon,-19.2301,axon,-19.2301,True,Napxon,-0.2158,Napxon
+P0388,Apeclo,True,2,Apeclo,0.86988,-0.8304,Apeclo,-0.8304,Apeclo,-0.8304,False,Apeclo,-0.8304,Apeclo
+P0389,Nexpro,False,0,Nexpro,0.99824,-0.0048,nexpro,-6.2283,nexpro,-6.2283,True,Nexpro,-0.0048,Nexpro
+P0390,Bilaxe,True,1,Bilaxe,0.99087,-0.0187,Bilaxe,-0.0187,Bilaxe,-0.0187,False,Bilaxe,-0.0187,Bilaxe
+P0391,Rostil,False,0,Rostil,0.85578,-0.7686,Roseton,-23.6949,Roseton,-23.6949,True,Rostil,-0.7686,Rostil
+P0392,Bionic,False,0,Bionc,0.86426,-0.8606,xinc,-20.044,xinc,-20.044,True,Bionic,-2.8769,Bionic
+P0393,Napa,True,97,Nepa,0.87688,-0.2397,Napa,-1.8375,Napa,-1.8375,True,Napa,-1.8375,Napa
+P0394,Prestel,False,0,prestel,0.88243,-0.8979,reset,-15.7254,reset,-15.7254,True,Prestel,-1.7102,Prestel
+P0395,Tajenta,False,0,Taenta,0.96929,-1.1312,tajenta,-10.0196,tajenta,-10.0196,True,Tajenta,-4.9698,Tajenta
+P0396,Ecosprin,True,6,ceosprin,0.76552,-1.4351,Ecosprin,-2.7319,Ecosprin,-2.7319,True,Ecosprin,-2.7319,Ecosprin
+P0397,Mixit,False,0,Mexit,0.77365,-0.8664,Texit,-9.5876,Texit,-9.5876,True,Mixit,-4.0234,Mixit
+P0398,Medragust,False,0,mebapt,0.83436,-3.1199,megaba,-21.0143,megaba,-21.0143,True,Medragust,-20.1669,Medragust
+P0399,Dexnaat,False,0,Dexnaef,0.86424,-1.1222,Dexnaof,-6.7504,Dexnaof,-6.7504,True,Dexnaaf,-2.629,Dexnaaf
+P0400,Tojenta,False,0,Ceenta,0.87041,-2.3011,tajenta,-11.8024,tajenta,-11.8024,True,tajenta,-11.8024,tajenta
+P0401,Diaryl,False,0,Diacyl,0.72669,-2.1205,diaryl,-6.5685,diaryl,-6.5685,True,Diaryl,-5.9039,Diaryl
+P0402,Tarlica,False,0,Tarlica,0.88642,-0.3405,tarlica,-4.9745,tarlica,-4.9745,True,Tarlica,-0.3405,Tarlica
+P0403,Raditil,True,1,Fdilil,0.94534,-1.3227,Raditil,-6.4697,Raditil,-6.4697,True,Raditil,-6.4697,Raditil
+P0404,Fylox,True,1,Flox,0.91279,-1.6298,Fylox,-2.0262,Fylox,-2.0262,True,Fylox,-2.0262,Fylox
+P0405,Bilaxe,True,1,Bilaxe,0.98875,-0.0087,Bilaxe,-0.0087,Bilaxe,-0.0087,False,Bilaxe,-0.0087,Bilaxe
+P0406,Dexnaaf,False,0,Dexnaaf,0.87052,-0.4881,Dexnaof,-7.6755,Dexnaof,-7.6755,True,Dexnaaf,-0.4881,Dexnaaf
+P0407,myolax,True,3,Myolax,0.94704,-0.5933,Myolax,-0.5933,Myolax,-0.5933,False,Myolax,-0.5933,Myolax
+P0408,Raditil,True,1,Roditil,0.85597,-0.5639,Raditil,-2.0448,Raditil,-2.0448,True,Raditil,-2.0448,Raditil
+P0409,Montelon,False,0,Montelon,0.93681,-0.2363,montelon,-3.2666,montelon,-3.2666,True,Montelon,-0.2363,Montelon
+P0410,Dexnaaf,False,0,Dexnaat,0.90288,-0.3741,dexnaaf,-5.5995,dexnaaf,-5.5995,True,Dexnaat,-0.3741,Dexnaat
+P0411,Apeclo,True,2,Apeclo,0.91279,-0.0342,Apeclo,-0.0342,Apeclo,-0.0342,False,Apeclo,-0.0342,Apeclo
+P0412,Nebanol,False,0,Nobanol,0.87323,-0.9039,Nasal,-32.0383,Nasal,-32.0383,True,Nebanol,-5.7682,Nebanol
+P0413,Prestel,False,0,Prostel,0.92437,-0.3899,reset,-22.3826,reset,-22.3826,True,Prestel,-8.065,Prestel
+P0414,Gestirenol,False,0,Cestrenol,0.87887,-1.2871,Geotrenol,-4.3291,Geotrenol,-4.3291,True,Gestrenol,-3.0224,Gestrenol
+P0415,Coraleal,False,0,Coralcal,0.87189,-0.4341,coral cal,-15.6848,coral cal,-15.6848,True,Coralcal,-0.4341,Coralcal
+P0416,Orofer,False,0,Omofer,0.89265,-0.6854,Profen,-19.248,Profen,-19.248,True,Orofer,-3.065,Orofer
+P0417,Dexnaaf,False,0,Dexnaaf,0.96652,-0.2413,dexnaaf,-7.4703,dexnaaf,-7.4703,True,Dexnaaf,-0.2413,Dexnaaf
+P0418,Xyflo,True,2,Xyyflo,0.69493,-2.5771,Xyflo,-3.3211,Xyflo,-3.3211,True,Xyflo,-3.3211,Xyflo
+P0419,Bilaxe,True,1,Bilaxe,0.9931,-0.0534,Bilaxe,-0.0534,Bilaxe,-0.0534,False,Bilaxe,-0.0534,Bilaxe
+P0420,Utifos,False,0,Ctilz,0.77676,-2.1763,Qtof,-19.8108,Qtof,-19.8108,True,Utifos,-14.9055,Utifos
+P0421,Elodep,False,0,Elodop,0.86978,-0.3489,Zodep,-20.6813,Zodep,-20.6813,True,Elodep,-8.1057,Elodep
+P0422,Tryptin,True,6,Troptin,0.92764,-0.1095,Triptin,-16.3027,Triptin,-16.3027,True,Triptin,-16.3027,Triptin
+P0423,Itokine,True,1,Itoine,0.81381,-1.0687,Itokine,-1.8949,Itokine,-1.8949,True,Itokine,-1.8949,Itokine
+P0424,Atoz,False,0,Nah praxiel,0.60207,-5.4096,Nabu pain,-21.9241,Nabu pain,-21.9241,True,Nabu pain,-21.9241,Nabu pain
+P0425,Nexum Mups 20,False,0,Nexe mupps,0.889,-0.6918,Nexe mups,-0.8821,Nexe mups,-0.8821,True,Nexe mups,-0.8821,Nexe mups
+P0426,Clavutil,True,13,Clavutil,0.95969,-0.0514,Clavutil,-0.0514,Clavutil,-0.0514,False,Clavutil,-0.0514,Clavutil
+P0427,Bilau,False,0,Bilaas,0.89509,-1.0257,Bilan,-9.6429,Bilan,-9.6429,True,Bilan,-9.6429,Bilan
+P0428,Trilock,False,0,Triloc,0.93649,-2.1867,rolac,-24.1467,rolac,-24.1467,True,Trilock,-5.3459,Trilock
+P0429,ocof,False,0,ccot,0.71144,-1.7435,Ocef,-8.1555,Ocef,-8.1555,True,ocof,-7.1287,ocof
+P0430,Cortan,True,2,Cootaas,0.93438,-0.4884,Cortan,-10.7358,Cortan,-10.7358,True,Cortan,-10.7358,Cortan
+P0431,Ecosprin,True,6,coapote,0.60245,-4.3242,Ecosprin,-16.5017,Ecosprin,-16.5017,True,Ecosprin,-16.5017,Ecosprin
+P0432,Rosuva,True,3,Reeuva,0.85046,-1.1883,Rosuva,-9.9051,Rosuva,-9.9051,True,Rosuva,-9.9051,Rosuva
+P0433,Telmidip,True,1,Tevmidip,0.68233,-1.9227,Telmidip,-6.2906,Telmidip,-6.2906,True,Telmidip,-6.2906,Telmidip
+P0434,Zo.mups 20,False,0,Zomups,0.90247,-0.7712,Zo-mups,-2.4168,Zo-mups,-2.4168,True,Zo-mups,-2.4168,Zo-mups
+P0435,Levox,False,0,Levox,0.99248,-0.0387,Lelox,-24.6035,Lelox,-24.6035,True,Levox,-0.0387,Levox
+P0436,Bilau,False,0,Rolac,0.828,-1.5525,Rolac,-1.5525,Rolac,-1.5525,False,Rolac,-1.5525,Rolac
+P0437,Trilock,False,0,Trrilocd,0.94489,-0.8365,Triject,-28.8121,Triject,-28.8121,True,Trilock,-8.3464,Trilock
+P0438,Brezofil,False,0,Boezoil,0.78732,-2.2688,Todol,-23.6731,Todol,-23.6731,True,Brezofil,-4.7717,Brezofil
+P0439,Ambrox,True,4,Ambrox,0.99328,-0.02,Ambrox,-0.02,Ambrox,-0.02,False,Ambrox,-0.02,Ambrox
+P0440,Telmidip,True,1,Telvuidip,0.82458,-1.2687,Telmidip,-7.1787,Telmidip,-7.1787,True,Telmidip,-7.1787,Telmidip
+P0441,Nexe,True,35,Nexe,0.95035,-0.0227,Nexe,-0.0227,Nexe,-0.0227,False,Nexe,-0.0227,Nexe
+P0442,Bilau,False,0,Hacitix,0.83179,-2.2058,afix,-21.5919,afix,-21.5919,True,afix,-21.5919,afix
+P0443,Itokine,True,1,Itoleine,0.90797,-0.5286,Itokine,-9.7106,Itokine,-9.7106,True,Itokine,-9.7106,Itokine
+P0444,Nexum Mups 20,False,0,nexe ups,0.85126,-0.8612,nexe mups,-4.1961,nexe mups,-4.1961,True,nexe mups,-4.1961,nexe mups
+P0445,Brodil,False,0,Brodil,0.92242,-0.5019,Todol,-18.8948,Todol,-18.8948,True,Brodil,-0.5019,Brodil
+P0446,Bilaxe,True,1,Bilaxe,0.80931,-0.6403,Bilaxe,-0.6403,Bilaxe,-0.6403,False,Bilaxe,-0.6403,Bilaxe
+P0447,pantonix,False,0,Poniooox,0.77881,-2.7715,Pantonix,-15.0427,Pantonix,-15.0427,True,Pantonix,-15.0427,Pantonix
+P0448,Bilaxe,True,1,Bos-D,0.85273,-1.6102,Blood,-22.4283,Blood,-22.4283,True,Blood,-22.4283,Blood
+P0449,Tigover,False,0,Tigovar,0.88845,-0.6619,Torax,-26.3996,Torax,-26.3996,True,Tigover,-2.4137,Tigover
+P0450,Raditril,False,0,Roditril,0.89894,-0.3825,Raditil,-7.641,Raditil,-7.641,True,Raditril,-1.6602,Raditril
+P0451,melpred,False,0,Melprd,0.84687,-0.4815,Melpred,-4.5261,Melpred,-4.5261,True,Melpred,-4.5261,Melpred
+P0452,Esohil,False,0,Esoil,0.88864,-0.5743,Esotil,-3.7265,Esotil,-3.7265,True,Esohil,-1.8609,Esohil
+P0453,Apeelo,False,0,Apeclo,0.97163,-0.0644,Apeclo,-0.0644,Apeclo,-0.0644,False,Apeclo,-0.0644,Apeclo
+P0454,Telmiaip,False,0,Telmidip,0.95223,-0.3036,Telmidip,-0.3036,Telmidip,-0.3036,False,Telmidip,-0.3036,Telmidip
+P0455,Rivo,True,1,Ardan CR,0.78957,-1.8738,Arth  ,-29.0912,Arth  ,-29.0912,True,Adora,-28.9212,Adora
+P0456,Bilaxe,True,1,Bilaxe,0.93269,-0.0853,Bilaxe,-0.0853,Bilaxe,-0.0853,False,Bilaxe,-0.0853,Bilaxe
+P0457,Napa,True,97,Napa,0.98251,-0.0117,Napa,-0.0117,Napa,-0.0117,False,Napa,-0.0117,Napa
+P0458,xyflo,True,1,Zyflo,0.89874,-0.7886,Xyflo,-6.3172,Xyflo,-6.3172,True,Xyflo,-6.3172,Xyflo
+P0459,Tuspel,False,0,Trspel,0.85777,-1.2865,Top,-23.7448,Top,-23.7448,True,Tuspel,-4.6277,Tuspel
+P0460,Esohil,False,0,Esotal,0.92403,-0.6148,Esotil,-3.1306,Esotil,-3.1306,True,Esotil,-3.1306,Esotil
+P0461,Rivo,True,1,Riuo,0.55415,-2.642,Rivo,-3.0776,Rivo,-3.0776,True,Rivo,-3.0776,Rivo
+P0462,Adora,False,0,xlnet,0.4376,-4.2976,Ace,-12.6213,Ace,-12.6213,True,Ace,-12.6213,Ace
+P0463,Nexe,True,35,mexl,0.55781,-2.4413,Rex,-6.7011,Rex,-6.7011,True,Rex,-6.7011,Rex
+P0464,Ligazid,True,1,Lig-d,0.75251,-2.1161,mig,-17.3557,mig,-17.3557,True,mig,-17.3557,mig
+P0465,Telmiva,False,0,Telmiiva,0.90833,-1.1958,Telmivas,-5.7025,Telmivas,-5.7025,True,Telmiva,-0.9788,Telmiva
+P0466,Furotil,False,0,Frotin,0.85681,-1.5046,Proliv,-14.9107,Proliv,-14.9107,True,Furotil,-5.5718,Furotil
+P0467,Alatol,False,0,Alatnal,0.75736,-1.4882,Alatrol,-7.3094,Alatrol,-7.3094,True,Alatol,-5.7623,Alatol
+P0468,Coralcal,False,0,Cewizet,0.67043,-4.6401,Comet,-11.207,Comet,-11.207,True,Comet,-11.207,Comet
+P0469,Nexe,True,35,Nex,0.87652,-0.8827,Nexe,-1.6981,Nexe,-1.6981,True,Nexe,-1.6981,Nexe
+P0470,Itokine,True,1,Itolkine,0.90347,-0.8153,Itokine,-8.3715,Itokine,-8.3715,True,Itokine,-8.3715,Itokine
+P0471,Tryptin,True,6,Troptin,0.87334,-0.9609,Triptin,-18.4651,Triptin,-18.4651,True,Triptin,-18.4651,Triptin
+P0472,Nexe mups,True,6,Nexe mups,0.93761,-0.1183,Nexe mups,-0.1183,Nexe mups,-0.1183,False,Nexe mups,-0.1183,Nexe mups
+P0473,Duoblock,False,0,Dobloclk,0.80409,-3.207,Deslor,-25.6554,Deslor,-25.6554,True,Duoblock,-6.1991,Duoblock
+P0474,Inderal,False,0,Indoa b,0.88867,-1.7582,Indo,-19.4904,Indo,-19.4904,True,Indo,-19.4904,Indo
+P0475,Coralcal,False,0,Coralcal,0.95527,-0.3454,coral cal,-16.3366,coral cal,-16.3366,True,Coralcal,-0.3454,Coralcal
+P0476,Bilaxe,True,1,Bilaxe,0.99517,-0.0532,Bilaxe,-0.0532,Bilaxe,-0.0532,False,Bilaxe,-0.0532,Bilaxe
+P0477,Vonocab,True,1,Vonocab,0.97745,-0.1281,Vonocab,-0.1281,Vonocab,-0.1281,False,Vonocab,-0.1281,Vonocab
+P0478,Gavinaaf,False,0,Gvinaa 5,0.83349,-3.7703,Glarine,-26.9634,Glarine,-26.9634,True,Gavinaaf,-8.5692,Gavinaaf
+P0479,Rhinomist,False,0,Rihinomst,0.84339,-1.7535,Rivo,-34.2419,Rivo,-34.2419,True,Rhinomist,-3.8759,Rhinomist
+P0480,Nopxon,False,0,Napxon,0.91519,-0.5478,Nexe,-17.9136,Nexe,-17.9136,True,Napxon,-0.5478,Napxon
+P0481,Carticare,False,0,Caiticare,0.84241,-1.442,artica,-30.6344,artica,-30.6344,True,Carticare,-1.9509,Carticare
+P0482,Vonocab,True,1,Vonocab,0.92872,-0.2664,Vonocab,-0.2664,Vonocab,-0.2664,False,Vonocab,-0.2664,Vonocab
+P0483,Bilaxe,True,1,Bilaxe,0.90294,-0.0542,Bilaxe,-0.0542,Bilaxe,-0.0542,False,Bilaxe,-0.0542,Bilaxe
+P0484,Raditil,True,1,Raditil,0.83847,-0.7662,Raditil,-0.7662,Raditil,-0.7662,False,Raditil,-0.7662,Raditil
+P0485,Ralee,False,0,Fule,0.69642,-2.2603,Flv,-8.8018,Flv,-8.8018,True,Ralee,-7.0509,Ralee
+P0486,Prestel,False,0,prestel,0.75381,-1.3023,reset,-17.0674,reset,-17.0674,True,Prestel,-3.6598,Prestel
+P0487,Rofixim,False,0,Rofixm,0.87793,-1.3984,Cefixim,-21.6837,Cefixim,-21.6837,True,Rofixim,-1.7351,Rofixim
+P0488,Nexpro,False,0,Nexpro,0.96913,-0.0452,nexpro,-3.85,nexpro,-3.85,True,Nexpro,-0.0452,Nexpro
+P0489,Vonorab,False,0,Vonocab,0.96419,-0.272,Vonocab,-0.272,Vonocab,-0.272,False,Vonocab,-0.272,Vonocab
+P0490,kinate,True,1,Kinate,0.91696,-0.6219,Kinate,-0.6219,Kinate,-0.6219,False,Kinate,-0.6219,Kinate
+P0491,Algin,True,57,Algin,0.95523,-0.0637,Algin,-0.0637,Algin,-0.0637,False,Algin,-0.0637,Algin
+P0492,ucrafate,False,0,licrafate,0.85988,-0.779,mirata,-31.8597,mirata,-31.8597,True,ucrafate,-11.6382,ucrafate
+P0493,Gavinaaf,False,0,Cavinaaf,0.77244,-1.2563,Maxima,-27.8503,Maxima,-27.8503,True,Gavinaaf,-2.671,Gavinaaf
+P0494,Duracef,True,3,Doracef,0.827,-0.7042,Duracef,-2.374,Duracef,-2.374,True,Duracef,-2.374,Duracef
+P0495,Nexe,True,35,Nexe,0.93875,-0.0247,Nexe,-0.0247,Nexe,-0.0247,False,Nexe,-0.0247,Nexe
+P0496,Fixgul,False,0,Fixgul,0.94116,-0.7876,Fixgut,-6.019,Fixgut,-6.019,True,Fixgul,-0.7876,Fixgul
+P0497,Rolac,True,40,Rolac,0.99174,-0.0101,Rolac,-0.0101,Rolac,-0.0101,False,Rolac,-0.0101,Rolac
+P0498,Napa,True,97,Napa,0.99584,-0.0068,Napa,-0.0068,Napa,-0.0068,False,Napa,-0.0068,Napa
+P0499,Alcet,True,10,Acet,0.83254,-1.2709,Alcet,-2.028,Alcet,-2.028,True,Alcet,-2.028,Alcet
+P0500,Arlin,True,5,Arlin,0.98053,-0.6642,Arlin,-0.6642,Arlin,-0.6642,False,Arlin,-0.6642,Arlin
+P0501,Spilac,True,3,Spilac,0.84318,-0.4005,Spilac,-0.4005,Spilac,-0.4005,False,Spilac,-0.4005,Spilac
+P0502,Lactu,False,0,Lacto,0.89065,-0.5838,Lacto,-0.5838,Lacto,-0.5838,False,Lacto,-0.5838,Lacto
+P0503,Nexe mups,True,6,Nexemp,0.84634,-1.5869,Nexe mups,-4.7042,Nexe mups,-4.7042,True,Nexe mups,-4.7042,Nexe mups
+P0504,Algin,True,57,Algin,0.99361,-0.0395,Algin,-0.0395,Algin,-0.0395,False,Algin,-0.0395,Algin
+P0505,Nexpro,False,0,Nepro,0.90892,-0.6489,nexpro,-9.4473,nexpro,-9.4473,True,Nexpro,-1.1236,Nexpro
+P0506,Kinate,True,1,Kinote,0.76787,-1.0144,Kinate,-2.5306,Kinate,-2.5306,True,Kinate,-2.5306,Kinate
+P0507,Amilin,True,1,Amilon,0.95025,-0.3187,Amilin,-3.6063,Amilin,-3.6063,True,Amilin,-3.6063,Amilin
+P0508,Utromeg,True,1,Utromf,0.71629,-3.2202,Utromeg,-4.5741,Utromeg,-4.5741,True,Utromeg,-4.5741,Utromeg
+P0509,Apeelo,False,0,Apeclo,0.95007,-0.0316,Apeclo,-0.0316,Apeclo,-0.0316,False,Apeclo,-0.0316,Apeclo
+P0510,Prestel,False,0,prestel,0.79694,-0.6174,reset,-15.839,reset,-15.839,True,Prestel,-3.4878,Prestel
+P0511,Fylox,True,1,Elax,0.8683,-1.0809,flux,-8.4665,flux,-8.4665,True,Eylox,-5.2851,Eylox
+P0512,Avloclav,True,1,Avloclav,0.90892,-0.2221,Avloclav,-0.2221,Avloclav,-0.2221,False,Avloclav,-0.2221,Avloclav
+P0513,Klabid,False,0,kalabid,0.75569,-1.7832,vitabin,-23.8768,vitabin,-23.8768,True,Klabid,-5.3436,Klabid
+P0514,Dexila,False,0,Dexila,0.99177,-0.0149,Dexa,-17.0082,Dexa,-17.0082,True,Dexila,-0.0149,Dexila
+P0515,Atozen,False,0,Aloen,0.94991,-1.5486,Alrin,-16.096,Alrin,-16.096,True,Atozen,-4.2409,Atozen
+P0516,Napa,True,97,Napa,0.85013,-0.0473,Napa,-0.0473,Napa,-0.0473,False,Napa,-0.0473,Napa
+P0517,Mixit,False,0,mixit,0.86868,-0.0208,Texit,-16.006,Texit,-16.006,True,mixit,-0.0208,mixit
+P0518,Normens,True,3,normens,0.80992,-0.6803,normens,-0.6803,normens,-0.6803,False,normens,-0.6803,normens
+P0519,Raditil,True,1,raditil,0.79684,-1.4592,raditil,-1.4592,raditil,-1.4592,False,raditil,-1.4592,raditil
+P0520,Vonocab,True,1,vonocab,0.92887,-0.4459,vonocab,-0.4459,vonocab,-0.4459,False,vonocab,-0.4459,vonocab
+P0521,Furotil Plus,True,1,Froathills,0.70755,-5.2566,Furotil Plus,-14.6158,Furotil Plus,-14.6158,True,Furotil,-12.9921,Furotil
+P0522,Algin,True,57,Alglin,0.53922,-3.4414,Algin,-3.4657,Algin,-3.4657,True,Algin,-3.4657,Algin
+P0523,hemofix,False,0,Hevmofex,0.556,-4.5298,Hemofix,-11.592,Hemofix,-11.592,True,Hemofix,-11.592,Hemofix
+P0524,kindical D,False,0,Kindoial-D,0.7483,-2.9983,Lindac,-28.116,Lindac,-28.116,True,Kindial-D,-2.7227,Kindial-D
+P0525,Gestrenol,False,0,Cestrenol,0.82538,-1.7464,Geotrenol,-3.8611,Geotrenol,-3.8611,True,Gestrenol,-3.0715,Gestrenol
+P0526,Feup,False,0,Feup,0.71323,-0.49,Flux,-16.4055,Flux,-16.4055,True,Feup,-0.49,Feup
+P0527,Cidex,False,0,Cdex,0.78415,-1.4041,Rex,-10.7387,Rex,-10.7387,True,Cidex,-2.48,Cidex
+P0528,Nexpro,False,0,Nexpro,0.99706,-0.0196,Mexpro,-8.854,Mexpro,-8.854,True,Nexpro,-0.0196,Nexpro
+P0529,Bilaxe,True,1,Bilaxe,0.91317,-0.8206,Bilaxe,-0.8206,Bilaxe,-0.8206,False,Bilaxe,-0.8206,Bilaxe
+P0530,Airmont,False,0,Armot,0.87064,-1.0055,Ayim,-24.7785,Ayim,-24.7785,True,Airmont,-5.6711,Airmont
+P0531,Sardopa,False,0,Sardopa,0.89555,-0.715,Syndopa,-17.3818,Syndopa,-17.3818,True,Sardopa,-0.715,Sardopa
+P0532,Adovas,False,0,Adovas,0.9185,-0.8293,torax,-26.7346,torax,-26.7346,True,Adovas,-0.8293,Adovas
+P0533,Normens,True,3,Noraces,0.75855,-2.3103,Normens,-9.5504,Normens,-9.5504,True,Normens,-9.5504,Normens
+P0534,Loxodol,True,1,Lexodol,0.78795,-1.6052,Loxodol,-1.9989,Loxodol,-1.9989,True,Loxodol,-1.9989,Loxodol
+P0535,Nexe,True,35,Nexe,0.95226,-0.0727,Nexe,-0.0727,Nexe,-0.0727,False,Nexe,-0.0727,Nexe
+P0536,Seko,False,0,Seto,0.91067,-1.1706,Reto,-12.0699,Reto,-12.0699,True,Seko,-6.5182,Seko
+P0537,Nexe,True,35,Nexe,0.79085,-0.2925,Nexe,-0.2925,Nexe,-0.2925,False,Nexe,-0.2925,Nexe
+P0538,Indo,True,2,Indo,0.91621,-0.2868,Indo,-0.2868,Indo,-0.2868,False,Indo,-0.2868,Indo
+P0539,Seko,False,0,Setr B,0.65298,-2.5926,Sefr,-15.4506,Sefr,-15.4506,True,Setra,-13.3466,Setra
+P0540,Nexe,True,35,Nexe,0.99563,-0.0113,Nexe,-0.0113,Nexe,-0.0113,False,Nexe,-0.0113,Nexe
+P0541,Texit,True,6,Texit,0.92751,-0.3769,Texit,-0.3769,Texit,-0.3769,False,Texit,-0.3769,Texit
+P0542,Finix,True,1,Finix,0.76364,-1.7395,Finix,-1.7395,Finix,-1.7395,False,Finix,-1.7395,Finix
+P0543,Nexe,True,35,Nexe,0.98388,-0.007,Nexe,-0.007,Nexe,-0.007,False,Nexe,-0.007,Nexe
+P0544,Seko,False,0,Seco,0.90183,-1.562,Seclo,-9.2497,Seclo,-9.2497,True,Seko,-5.5715,Seko
+P0545,Seko,False,0,Sehro,0.51931,-3.3306,Seclo,-11.8163,Seclo,-11.8163,True,Seko,-6.135,Seko
+P0546,Esonix,False,0,Boomax,0.80342,-1.3293,Esomax,-4.8387,Esomax,-4.8387,True,Esomax,-4.8387,Esomax
+P0547,K-flex,False,0,X-flan,0.63791,-2.4047,K-flam,-6.9753,K-flam,-6.9753,True,K-flam,-6.9753,K-flam
+P0548,herpex,False,0,Wevpex,0.63678,-3.6798,nexe,-18.8893,nexe,-18.8893,True,herpex,-10.4157,herpex
+P0549,Indo,True,2,mne,0.56379,-3.015,Ace,-9.7212,Ace,-9.7212,True,Ace,-9.7212,Ace
+P0550,Nexe,True,35,Nexe,0.85823,-0.0064,Nexe,-0.0064,Nexe,-0.0064,False,Nexe,-0.0064,Nexe
+P0551,Seko,False,0,Seteer,0.63285,-2.6223,Sefr,-5.0449,Sefr,-5.0449,True,Sefr,-5.0449,Sefr
+P0552,Seko,False,0,Deter,0.69275,-1.8891,Dexter,-6.8439,Dexter,-6.8439,True,Dexter,-6.8439,Dexter
+P0553,Nexe,True,35,Nexe,0.98366,-0.0506,Nexe,-0.0506,Nexe,-0.0506,False,Nexe,-0.0506,Nexe
+P0554,Nexe,True,35,Nexe,0.99595,-0.176,Nexe,-0.176,Nexe,-0.176,False,Nexe,-0.176,Nexe
+P0555,Seko,False,0,Seko,0.88853,-0.6824,Dexa,-13.9141,Dexa,-13.9141,True,Seko,-0.6824,Seko
+P0556,Indo,True,2,Indo,0.83323,-1.4994,Indo,-1.4994,Indo,-1.4994,False,Indo,-1.4994,Indo
+P0557,Nexe,True,35,Nexe,0.88553,-0.4605,Nexe,-0.4605,Nexe,-0.4605,False,Nexe,-0.4605,Nexe
+P0558,Arlin,True,5,Arolin,0.95442,-0.2078,Arlin,-1.891,Arlin,-1.891,True,Arlin,-1.891,Arlin
+P0559,Ceevit,True,20,Coevit,0.89506,-0.6599,Ceevit,-0.813,Ceevit,-0.813,True,Ceevit,-0.813,Ceevit
+P0560,Dexnaaf,False,0,Dexnaat,0.97069,-0.2169,dexnaaf,-8.5362,dexnaaf,-8.5362,True,Dexnaat,-0.2169,Dexnaat
+P0561,Bilaxe,True,1,Bilaxe,0.94948,-0.0102,Bilaxe,-0.0102,Bilaxe,-0.0102,False,Bilaxe,-0.0102,Bilaxe
+P0562,Ezytake,False,0,Seltalac,0.78347,-1.9608,Rotalac,-18.89,Rotalac,-18.89,True,Rotalac,-18.89,Rotalac
+P0563,viodin,False,0,Viodin,0.84807,-1.0072,Xylin,-24.854,Xylin,-24.854,True,viodin,-2.5079,viodin
+P0564,Anustat,False,0,Anustat,0.83213,-0.8278,anustat,-7.4195,anustat,-7.4195,True,Anustat,-0.8278,Anustat
+P0565,Tryptin,True,6,viyptin,0.80098,-1.1085,Tryptin,-6.2075,Tryptin,-6.2075,True,Tryptin,-6.2075,Tryptin
+P0566,Montelon,False,0,Montelin,0.77394,-1.6184,Montelm,-4.3554,Montelm,-4.3554,True,Montelm,-4.3554,Montelm
+P0567,Lyric,False,0,Lric,0.73617,-2.5133,xinc,-16.307,xinc,-16.307,True,Lyric,-4.5664,Lyric
+P0568,Dextac,False,0,Dextac,0.98752,-0.0271,dextac,-7.0384,dextac,-7.0384,True,Dextac,-0.0271,Dextac
+P0569,Flexi,False,0,Flexi,0.93473,-0.5583,Fexit,-9.9311,Fexit,-9.9311,True,Flexi,-0.5583,Flexi
+P0570,Beklo,True,3,Relkl60,0.77056,-2.4313,Beklo,-9.2598,Beklo,-9.2598,True,Beklo,-9.2598,Beklo
+P0571,Xiva,True,2,Xiva,0.97605,-0.1273,Xiva,-0.1273,Xiva,-0.1273,False,Xiva,-0.1273,Xiva
+P0572,Xyflo,True,2,Dyflo,0.81849,-0.9103,xyflo,-3.9818,xyflo,-3.9818,True,xyflo,-3.9818,xyflo
+P0573,Bilaxe,True,1,Bilaxe,0.95953,-0.0458,Bilaxe,-0.0458,Bilaxe,-0.0458,False,Bilaxe,-0.0458,Bilaxe
+P0574,Dexnaaf,False,0,dexnaaf,0.83654,-1.5229,dexnaaf,-1.5229,dexnaaf,-1.5229,False,dexnaaf,-1.5229,dexnaaf
+P0575,Frenxit,True,2,Fenxit,0.90814,-0.5098,Frenxit,-1.5419,Frenxit,-1.5419,True,Frenxit,-1.5419,Frenxit
+P0576,Bexitrol,True,1,Bexitol,0.94056,-0.0807,Bexitrol,-6.2613,Bexitrol,-6.2613,True,Bexitrol,-6.2613,Bexitrol
+P0577,Methicap,False,0,Metricp,0.86782,-0.8144,methicap,-11.2805,methicap,-11.2805,True,Methicap,-7.8649,Methicap
+P0578,Cefotil,False,0,Cefotil,0.9713,-0.1775,cefotil,-5.048,cefotil,-5.048,True,Cefotil,-0.1775,Cefotil
+P0579,Nexe,True,35,Nexe,0.93861,-0.2007,Nexe,-0.2007,Nexe,-0.2007,False,Nexe,-0.2007,Nexe
+P0580,HPR DS,True,1,Hpr-DS,0.53209,-4.0133,hpr ds,-14.3272,hpr ds,-14.3272,True,hpr ds,-14.3272,hpr ds
+P0581,Fixocard,False,0,Fixocasrd,0.81003,-1.9225,fixocard,-5.4769,fixocard,-5.4769,True,Fixocard,-1.468,Fixocard
+P0582,Telmacal,False,0,Telmacal,0.91476,-0.4988,telmacal,-4.334,telmacal,-4.334,True,Telmacal,-0.4988,Telmacal
+P0583,Tajenta,False,0,Taenta,0.94253,-0.5374,tajenta,-9.2722,tajenta,-9.2722,True,Tajenta,-4.494,Tajenta
+P0584,Diaryl,False,0,diel,0.90284,-1.863,diet,-6.3039,diet,-6.3039,True,diet,-6.3039,diet
+P0585,mixit,False,0,mixit,0.94067,-0.3045,Texit,-15.108,Texit,-15.108,True,mixit,-0.3045,mixit
+P0586,Dexnaaf,False,0,dexnaaf,0.84692,-0.9366,dexnaaf,-0.9366,dexnaaf,-0.9366,False,dexnaaf,-0.9366,dexnaaf
+P0587,Povital,True,3,povital,0.82565,-1.5979,Povital,-2.2548,Povital,-2.2548,True,Povital,-2.2548,Povital
+P0588,Flamyd,True,1,Flemyd,0.87295,-0.5417,Flamyd,-5.6469,Flamyd,-5.6469,True,Flamyd,-5.6469,Flamyd
+P0589,Delanix,False,0,Delanix,0.9925,-0.1112,esonix,-27.8524,esonix,-27.8524,True,Delanix,-0.1112,Delanix
+P0590,Torax,True,10,Torax,0.95241,-0.0241,Torax,-0.0241,Torax,-0.0241,False,Torax,-0.0241,Torax
+P0591,Fixgut,True,4,Fixgut,0.90132,-0.6549,Fixgut,-0.6549,Fixgut,-0.6549,False,Fixgut,-0.6549,Fixgut
+P0592,Ratinol,False,0,Rotinf,0.86456,-2.1499,Retinol,-10.1817,Retinol,-10.1817,True,Retinol,-10.1817,Retinol
+P0593,Lactomore,True,2,Lactimore,0.92145,-0.9184,Lactomore,-3.1093,Lactomore,-3.1093,True,Lactomore,-3.1093,Lactomore
+P0594,Novotril,False,0,Norotril,0.93244,-0.2941,Novotrif,-8.1119,Novotrif,-8.1119,True,Novotril,-2.1835,Novotril
+P0595,Voltalin,True,45,Voltalin,0.92835,-0.4858,Voltalin,-0.4858,Voltalin,-0.4858,False,Voltalin,-0.4858,Voltalin
+P0596,Telmivas,True,1,Telmivaas,0.81233,-1.1311,Telmivas,-3.0491,Telmivas,-3.0491,True,Telmivas,-3.0491,Telmivas
+P0597,Pantonix,True,3,Pantonix,0.86335,-1.6056,Pantonix,-1.6056,Pantonix,-1.6056,False,Pantonix,-1.6056,Pantonix
+P0598,fusid,False,0,Fsd,0.8453,-1.3345,Fexit,-12.4557,Fexit,-12.4557,True,Fusid,-6.2831,Fusid
+P0599,Anfree,False,0,Anfne,0.95415,-0.2093,Anfuye,-21.2974,Anfuye,-21.2974,True,Anfree,-11.5591,Anfree
+P0600,Disopan,False,0,Dsopan,0.85937,-1.2225,Desolon,-17.8756,Desolon,-17.8756,True,Disopan,-2.7179,Disopan
+P0601,Amlocal,False,0,Ardrcaf,0.78681,-2.3191,amdocal,-20.1631,amdocal,-20.1631,True,amdocal,-20.1631,amdocal
+P0602,escilex,False,0,Eslilexg,0.82988,-1.2338,Eslilex,-2.3764,Eslilex,-2.3764,True,Eslilex,-2.3764,Eslilex
+P0603,Estes 300,False,0,Estas 60,0.82307,-2.6329,Estes,-34.0271,Estes,-34.0271,True,Estes 300,-17.1912,Estes 300
+P0604,escilex,False,0,Ltilox,0.71955,-2.1522,lutilax,-5.2626,lutilax,-5.2626,True,lutilax,-5.2626,lutilax
+P0605,Analac,False,0,Aodac,0.84034,-1.0018,Auolac,-8.146,Auolac,-8.146,True,Auolac,-8.146,Auolac
+P0606,Zimax,True,5,Zimax,0.7922,-1.0594,Zimax,-1.0594,Zimax,-1.0594,False,Zimax,-1.0594,Zimax
+P0607,Dexter,True,62,Dexet,0.87519,-0.7342,Dexter,-3.926,Dexter,-3.926,True,Dexter,-3.926,Dexter
+P0608,Xinc,True,4,xilnc,0.72587,-1.7721,xinc,-3.4987,xinc,-3.4987,True,xinc,-3.4987,xinc
+P0609,Ben A,False,0,Don A,0.8669,-0.8192,Don A,-0.8192,Don A,-0.8192,False,Don A,-0.8192,Don A
+P0610,Dexter,True,62,Dexter,0.99248,-0.05,Dexter,-0.05,Dexter,-0.05,False,Dexter,-0.05,Dexter
+P0611,Vorinox,False,0,vorinox,0.82594,-0.5917,vorirox,-3.4541,vorirox,-3.4541,True,vorinox,-0.5917,vorinox
+P0612,Xyril,True,1,xyril,0.98336,-0.0897,xyril,-0.0897,xyril,-0.0897,False,xyril,-0.0897,xyril
+P0613,Fenadin,True,3,Fenefin,0.92561,-0.5866,Fenafir,-10.7235,Fenafir,-10.7235,True,Fenafir,-10.7235,Fenafir
+P0614,Bilan,True,3,Bilvav,0.82454,-1.168,Bilan,-3.6934,Bilan,-3.6934,True,Bilan,-3.6934,Bilan
+P0615,Dexter,True,62,Dexter,0.95005,-0.0246,Dexter,-0.0246,Dexter,-0.0246,False,Dexter,-0.0246,Dexter
+P0616,Deflacort,False,0,Deffact,0.82866,-1.0863,Detfacf,-4.9061,Detfacf,-4.9061,True,Detfacf,-4.9061,Detfacf
+P0617,Estes 300,False,0,Catilid,0.84789,-1.1121,Caficid,-5.3148,Caficid,-5.3148,True,Cantilid,-4.6425,Cantilid
+P0618,clavusef,True,1,Clavucf,0.70714,-2.6353,clavusef,-9.1098,clavusef,-9.1098,True,clavusef,-9.1098,clavusef
+P0619,DON A,False,0,Don A,0.94858,-0.4533,Don A,-0.4533,Don A,-0.4533,False,Don A,-0.4533,Don A
+P0620,Panaseng,False,0,Pma Eaf,0.69588,-4.3274,Pama Serg,-19.3913,Pama Serg,-19.3913,True,Pama Serg,-19.3913,Pama Serg
+P0621,xinc B,True,6,xinc B,0.81226,-0.4208,xinc B,-0.4208,xinc B,-0.4208,False,xinc B,-0.4208,xinc B
+P0622,M-Kast,True,1,m-lucas,0.89103,-0.308,m-lucas,-0.308,m-lucas,-0.308,False,m-lucas,-0.308,m-lucas
+P0623,Bexter,False,0,Bextm,0.89037,-0.5445,Rex,-14.1683,Rex,-14.1683,True,Bexter,-11.7933,Bexter
+P0624,cildip,False,0,Cildiup,0.8278,-1.2127,Cildip,-1.8531,Cildip,-1.8531,True,Cildip,-1.8531,Cildip
+P0625,Dexter,True,62,Dexter,0.89014,-0.5213,Dexter,-0.5213,Dexter,-0.5213,False,Dexter,-0.5213,Dexter
+P0626,vorinox,False,0,vorinox,0.8019,-1.1167,vorirox,-6.4144,vorirox,-6.4144,True,vorinox,-1.1167,vorinox
+P0627,Xyril,True,1,xyril,0.98904,-0.1006,xyril,-0.1006,xyril,-0.1006,False,xyril,-0.1006,xyril
+P0628,Fenadin,True,3,Fenafin,0.91482,-0.6427,Fenafir,-8.2111,Fenafir,-8.2111,True,Fenafir,-8.2111,Fenafir
+P0629,Bilan,True,3,Bilav,0.92549,-0.5933,Bilan,-1.6299,Bilan,-1.6299,True,Bilan,-1.6299,Bilan
+P0630,Dexter,True,62,Dexter,0.95166,-0.0191,Dexter,-0.0191,Dexter,-0.0191,False,Dexter,-0.0191,Dexter
+P0631,Phenocid,False,0,Phenocid,0.83396,-2.3696,Revocit,-20.8206,Revocit,-20.8206,True,Phenocid,-2.3696,Phenocid
+P0632,viglimet,False,0,Deffacf,0.92718,-0.6729,Detfacf,-3.9172,Detfacf,-3.9172,True,Detfacf,-3.9172,Detfacf
+P0633,Glymed,False,0,vigfimef,0.91545,-0.425,vigfimef,-0.425,vigfimef,-0.425,False,vigfimef,-0.425,vigfimef
+P0634,Dexter,True,62,Giymfa,0.87944,-1.5581,Glymfa,-5.3516,Glymfa,-5.3516,True,Glymfa,-5.3516,Glymfa
+P0635,ropitor,False,0,Dexter,0.99226,-0.021,Dexter,-0.021,Dexter,-0.021,False,Dexter,-0.021,Dexter
+P0636,Neuroxen,True,29,Ropitin,0.81024,-1.463,Cortan,-16.8364,Cortan,-16.8364,True,ropitor,-11.6554,ropitor
+P0637,methomol,False,0,Neuroxen,0.94551,-0.2796,Neuroxen,-0.2796,Neuroxen,-0.2796,False,Neuroxen,-0.2796,Neuroxen
+P0638,Relaxo,True,1,meltho mof,0.70579,-2.4852,mefhomof,-10.805,mefhomof,-10.805,True,mefhomof,-10.805,mefhomof
+P0639,Dexter,True,62,Relaxo,0.93088,-0.1447,Relaxo,-0.1447,Relaxo,-0.1447,False,Relaxo,-0.1447,Relaxo
+P0640,Dexter,True,62,Dexter,0.97783,-0.0204,Dexter,-0.0204,Dexter,-0.0204,False,Dexter,-0.0204,Dexter
+P0641,Emlidus,True,2,Emlidw ,0.71731,-2.6359,Emlidus,-4.5935,Emlidus,-4.5935,True,Emlidus,-4.5935,Emlidus
+P0642,lanolin,False,0,Neurulin,0.95712,-0.2926,Neurolin,-3.4123,Neurolin,-3.4123,True,Neurolin,-3.4123,Neurolin
+P0643,m-lucas 10,True,17,m-lucas 10,0.91864,-0.1185,m-lucas 10,-0.1185,m-lucas 10,-0.1185,False,m-lucas 10,-0.1185,m-lucas 10
+P0644,DON A,False,0,Don A,0.99245,-0.0707,Don A,-0.0707,Don A,-0.0707,False,Don A,-0.0707,Don A
+P0645,Xinc,True,4,X-c,0.84371,-0.516,Xinc,-6.9624,Xinc,-6.9624,True,Xinc,-6.9624,Xinc
+P0646,norium,True,2,Norium,0.97287,-0.3308,Norium,-0.3308,Norium,-0.3308,False,Norium,-0.3308,Norium
+P0647,Nameton,True,1,Nameton,0.99285,-0.0562,Nameton,-0.0562,Nameton,-0.0562,False,Nameton,-0.0562,Nameton
+P0648,voligel,False,0,vofligef,0.82284,-1.6288,viset,-25.7545,viset,-25.7545,True,voligel,-3.3812,voligel
+P0649,Gel,False,0,Sef,0.73612,-1.0659,Ocef,-12.7808,Ocef,-12.7808,True,Ocef,-12.7808,Ocef
+P0650,Combicid,False,0,Centicid,0.80145,-2.1128,Cowficid,-4.4546,Cowficid,-4.4546,True,Cowficid,-4.4546,Cowficid
+P0651,cildip,False,0,Oin,0.6245,-2.0073,uliv,-11.4566,uliv,-11.4566,True,uliv,-11.4566,uliv
+P0652,Naproxen,False,0,Neroxen,0.86411,-0.4963,Neuroxen,-11.0359,Neuroxen,-11.0359,True,Naproxen,-6.3017,Naproxen
+P0653,Salost,True,1,Ssloet,0.77488,-1.5379,Salost,-10.8315,Salost,-10.8315,True,Salost,-10.8315,Salost
+P0654,Dexter,True,62,Dexter,0.86434,-0.6882,Dexter,-0.6882,Dexter,-0.6882,False,Dexter,-0.6882,Dexter
+P0655,m-lucas 10,True,17,m-lucas 10,0.95381,-0.32,m-lucas 10,-0.32,m-lucas 10,-0.32,False,m-lucas 10,-0.32,m-lucas 10
+P0656,propenta,False,0,Prifprmnf,0.75374,-2.7695,Pripmmf,-10.9371,Pripmmf,-10.9371,True,Pripmmf,-10.9371,Pripmmf
+P0657,Ecosprin,True,6,Ecosrin,0.9588,-0.3212,Ecosprin,-5.4135,Ecosprin,-5.4135,True,Ecosprin,-5.4135,Ecosprin
+P0658,Dexter,True,62,Dexter,0.90342,-0.0089,Dexter,-0.0089,Dexter,-0.0089,False,Dexter,-0.0089,Dexter
+P0659,Dexter,True,62,Devixil,0.99489,-0.0114,Devixil,-0.0114,Devixil,-0.0114,False,Devixil,-0.0114,Devixil
+P0660,Gefapix,False,0,Cetafix,0.85939,-1.0557,afix,-17.1401,afix,-17.1401,True,Gefapix,-9.4064,Gefapix
+P0661,Monas 10,False,0,monaso,0.8326,-2.0814,monas,-8.2191,monas,-8.2191,True,monas,-8.2191,monas
+P0662,fexo,True,2,Fexo,0.87745,-0.913,Fexo,-0.913,Fexo,-0.913,False,Fexo,-0.913,Fexo
+P0663,Dexter,True,62,Dextecg,0.85604,-0.5527,Dexter,-8.8022,Dexter,-8.8022,True,Dextac,-7.1777,Dextac
+P0664,Neuroxen,True,29,Natumef,0.87619,-1.1062,Natumef,-1.1062,Natumef,-1.1062,False,Natumef,-1.1062,Natumef
+P0665,m-lucas 10,True,17,Arh,0.95318,-0.7326,Alrin,-12.1208,Alrin,-12.1208,True,arth,-11.4509,arth
+P0666,Naproxen,False,0,Neuroxen,0.84379,-1.0223,Neuroxen,-1.0223,Neuroxen,-1.0223,False,Neuroxen,-1.0223,Neuroxen
+P0667,radiflex,False,0,Ralflex,0.72489,-3.2668,Rasiflex,-5.5524,Rasiflex,-5.5524,True,Rasiflex,-5.5524,Rasiflex
+P0668,DON A,False,0,halonl -Dx,0.8885,-1.6604,halconl Dx,-2.2352,halconl Dx,-2.2352,True,halconl Dx,-2.2352,halconl Dx
+P0669,Dexter 60,True,13,Dexter 60,0.92818,-0.4104,Dexter 60,-0.4104,Dexter 60,-0.4104,False,Dexter 60,-0.4104,Dexter 60
+P0670,Denixil,False,0,Devixil,0.9835,-0.1668,Devixil,-0.1668,Devixil,-0.1668,False,Devixil,-0.1668,Devixil
+P0671,moxilin,False,0,Moxilin,0.90214,-0.7204,Maxrin,-14.4674,Maxrin,-14.4674,True,moxilin,-1.5491,moxilin
+P0672,Montene,True,12,montene,0.87676,-0.1797,montene,-0.1797,montene,-0.1797,False,montene,-0.1797,montene
+P0673,Fenadin,True,3,Fenafin,0.97273,-0.2183,Fenafir,-6.5387,Fenafir,-6.5387,True,Fenafir,-6.5387,Fenafir
+P0674,Napa,True,97,Nepe,0.95069,-0.2055,Nexe,-9.6613,Nexe,-9.6613,True,Nexe,-9.6613,Nexe
+P0675,Dexter,True,62,Dexter,0.98811,-0.3113,Dexter,-0.3113,Dexter,-0.3113,False,Dexter,-0.3113,Dexter
+P0676,probio,False,0,Proio,0.83647,-0.9798,Protio,-4.6454,Protio,-4.6454,True,Protio,-4.6454,Protio
+P0677,DON A,False,0,Don A,0.75069,-1.5469,Don A,-1.5469,Don A,-1.5469,False,Don A,-1.5469,Don A
+P0678,denixil,False,0,Devixil,0.95001,-0.0446,Devixil,-0.0446,Devixil,-0.0446,False,Devixil,-0.0446,Devixil
+P0679,Neuroxen,True,29,Neuroxen,0.8218,-0.9717,Neuroxen,-0.9717,Neuroxen,-0.9717,False,Neuroxen,-0.9717,Neuroxen
+P0680,Asynta,True,1,Asyta,0.8547,-1.3544,Asynta,-4.4955,Asynta,-4.4955,True,Asynta,-4.4955,Asynta
+P0681,Dexter,True,62,Dexter,0.84844,-0.0089,Dexter,-0.0089,Dexter,-0.0089,False,Dexter,-0.0089,Dexter
+P0682,Bislol,True,8,Cavplefa,0.85711,-1.4183,Callin,-23.8116,Callin,-23.8116,True,Calbo,-19.0208,Calbo
+P0683,rosu,False,0,Deef,0.77942,-1.0049,Diet,-7.4307,Diet,-7.4307,True,Diet,-7.4307,Diet
+P0684,Dexter,True,62,Ret,0.6687,-1.7106,Reset,-4.597,Reset,-4.597,True,Reset,-4.597,Reset
+P0685,Alfane,True,3,Bfotorc,0.64146,-4.4841,Geoton,-20.8628,Geoton,-20.8628,True,Geoton,-20.8628,Geoton
+P0686,DON A,False,0,Don A,0.99667,-0.0218,Don A,-0.0218,Don A,-0.0218,False,Don A,-0.0218,Don A
+P0687,Dexter,True,62,Dexter,0.87507,-0.124,Dexter,-0.124,Dexter,-0.124,False,Dexter,-0.124,Dexter
+P0688,Avolac,True,7,Aolac,0.94041,-0.1983,Avolac,-4.5822,Avolac,-4.5822,True,Avolac,-4.5822,Avolac
+P0689,Toramax,False,0,Toramex,0.9952,-0.0258,Toramex,-0.0258,Toramex,-0.0258,False,Toramex,-0.0258,Toramex
+P0690,Relentus,False,0,Telemls,0.61791,-3.9598,relentus,-7.336,relentus,-7.336,True,relentus,-7.336,relentus
+P0691,arth,False,0,Artr g,0.62646,-2.757,Arth  ,-10.8193,Arth  ,-10.8193,True,Arth  ,-10.8193,Arth  
+P0692,Neuroxen,True,29,Neuroxen,0.90412,-0.5818,Neuroxen,-0.5818,Neuroxen,-0.5818,False,Neuroxen,-0.5818,Neuroxen
+P0693,Calbon,False,0,Calbonef,0.91409,-0.9492,Calboral,-11.782,Calboral,-11.782,True,Calbon,-10.6785,Calbon
+P0694,Dexter,True,62,Dexter,0.99482,-0.0285,Dexter,-0.0285,Dexter,-0.0285,False,Dexter,-0.0285,Dexter
+P0695,Flamfix,False,0,Flemtix,0.94646,-0.3316,flemex,-14.9499,flemex,-14.9499,True,Flamfix,-12.3209,Flamfix
+P0696,arth,False,0,Alrn,0.8698,-1.6391,Alrin,-2.2119,Alrin,-2.2119,True,Alrin,-2.2119,Alrin
+P0697,Neuroxen,True,29,Neuroxew,0.91059,-0.5801,Neuroxen,-0.9337,Neuroxen,-0.9337,True,Neuroxen,-0.9337,Neuroxen
+P0698,m-lucas 10,True,17,m-lucas 10,0.90786,-0.4514,m-lucas 10,-0.4514,m-lucas 10,-0.4514,False,m-lucas 10,-0.4514,m-lucas 10
+P0699,m-lucas,True,14,m-lu cas,0.78495,-1.5671,m-lucas,-1.842,m-lucas,-1.842,True,m-lucas,-1.842,m-lucas
+P0700,Fenadin,True,3,Femmfw,0.74548,-2.5661,Feufiv,-15.1833,Feufiv,-15.1833,True,Feufiv,-15.1833,Feufiv
+P0701,Terbikill,False,0,Texbikil,0.70928,-3.7477,Terbia,-16.5115,Terbia,-16.5115,True,Terbikill,-8.3374,Terbikill
+P0702,Xyril,True,1,xyril,0.86583,-0.7386,xyril,-0.7386,xyril,-0.7386,False,xyril,-0.7386,xyril
+P0703,Biscor,True,10,Bislcof,0.79536,-1.6212,Biscor,-2.4003,Biscor,-2.4003,True,Biscor,-2.4003,Biscor
+P0704,Dexter,True,62,Dexter,0.9854,-0.2898,Dexter,-0.2898,Dexter,-0.2898,False,Dexter,-0.2898,Dexter
+P0705,Combicid,False,0,Calicid,0.74214,-1.9067,Caficid,-2.2134,Caficid,-2.2134,True,Caficid,-2.2134,Caficid
+P0706,Gintex,True,2,Glntex,0.98407,-0.1636,Gintex,-6.2545,Gintex,-6.2545,True,Gintex,-6.2545,Gintex
+P0707,Estes,True,7,Estes,0.97179,-0.1373,Estes,-0.1373,Estes,-0.1373,False,Estes,-0.1373,Estes
+P0708,Setra,False,0,Sefre,0.62154,-2.3891,Sefra,-4.8409,Sefra,-4.8409,True,Sefra,-4.8409,Sefra
+P0709,Escilex,True,2,Eslilex,0.95532,-0.0667,Eslilex,-0.0667,Eslilex,-0.0667,False,Eslilex,-0.0667,Eslilex
+P0710,vigorex,True,4,vigorex,0.99054,-0.0259,vigorex,-0.0259,vigorex,-0.0259,False,vigorex,-0.0259,vigorex
+P0711,Dexter,True,62,Dexter,0.89336,-0.0063,Dexter,-0.0063,Dexter,-0.0063,False,Dexter,-0.0063,Dexter
+P0712,E-vit,True,2,E-vit,0.95235,-0.1729,E-vit,-0.1729,E-vit,-0.1729,False,E-vit,-0.1729,E-vit
+P0713,m-lucas 10,True,17,m-lucas 10,0.92728,-0.1492,m-lucas 10,-0.1492,m-lucas 10,-0.1492,False,m-lucas 10,-0.1492,m-lucas 10
+P0714,Ecosprin Plus,True,2,Ecosprin Plus,0.85433,-1.0158,Ecosprin Plus,-1.0158,Ecosprin Plus,-1.0158,False,Ecosprin Plus,-1.0158,Ecosprin Plus
+P0715,Rivarox,True,1,Rivyox,0.97799,-0.1966,Rivyox,-0.1966,Rivyox,-0.1966,False,Rivyox,-0.1966,Rivyox
+P0716,Bislol,True,8,Biscor,0.87017,-0.0939,Biscor,-0.0939,Biscor,-0.0939,False,Biscor,-0.0939,Biscor
+P0717,rosu,False,0,Rosu,0.95471,-0.1922,Rosu,-0.1922,Rosu,-0.1922,False,Rosu,-0.1922,Rosu
+P0718,Dexter,True,62,Dexter,0.92354,-0.0197,Dexter,-0.0197,Dexter,-0.0197,False,Dexter,-0.0197,Dexter
+P0719,Alfane,True,3,Afe,0.97606,-1.4682,Ace,-13.4775,Ace,-13.4775,True,Alc,-12.2968,Alc
+P0720,Neuroxen,True,29,Neuroxen,0.94538,-0.2922,Neuroxen,-0.2922,Neuroxen,-0.2922,False,Neuroxen,-0.2922,Neuroxen
+P0721,m-lucas 10,True,17,m-lucas 10,0.98079,-0.1228,m-lucas 10,-0.1228,m-lucas 10,-0.1228,False,m-lucas 10,-0.1228,m-lucas 10
+P0722,Dexter,True,62,Dexter,0.99262,-0.0106,Dexter,-0.0106,Dexter,-0.0106,False,Dexter,-0.0106,Dexter
+P0723,Calboral dx,False,0,Calborf -Dx,0.87166,-1.6674,Calboral-Dx,-9.8043,Calboral-Dx,-9.8043,True,Calboral-Dx,-9.8043,Calboral-Dx
+P0724,deviry,False,0,Devixil,0.87722,-0.1042,Devixil,-0.1042,Devixil,-0.1042,False,Devixil,-0.1042,Devixil
+P0725,Bislol,True,8,Syerm,0.69539,-1.959,Secrin,-13.6505,Secrin,-13.6505,True,Secrin,-13.6505,Secrin
+P0726,rosu,False,0,Cavre,0.83118,-0.1429,coxe,-21.3905,coxe,-21.3905,True,coxe,-21.3905,coxe
+P0727,vbi care,False,0,Ubicore,0.88033,-0.5609,Ubi Core,-7.8742,Ubi Core,-7.8742,True,Ubi Core,-7.8742,Ubi Core
+P0728,ENQ,False,0,EnS,0.77076,-0.8023,Es,-10.7781,Es,-10.7781,True,Es,-10.7781,Es
+P0729,Setra,False,0,Seta,0.79674,-0.754,Sefra,-5.1984,Sefra,-5.1984,True,Setra,-4.8647,Setra
+P0730,Gintex,True,2,Gntex,0.97967,-0.3952,Gintex,-1.7548,Gintex,-1.7548,True,Gintex,-1.7548,Gintex
+P0731,vigorex,True,4,vigorex,0.98653,-0.1178,vigorex,-0.1178,vigorex,-0.1178,False,vigorex,-0.1178,vigorex
+P0732,Dexter,True,62,Dexter,0.95008,-0.0167,Dexter,-0.0167,Dexter,-0.0167,False,Dexter,-0.0167,Dexter
+P0733,clacef,True,1,Elacef,0.79775,-1.377,clacef,-1.5524,clacef,-1.5524,True,clacef,-1.5524,clacef
+P0734,m-lucas 10,True,17,m-lucas,0.84844,-0.5541,m-lucas,-0.5541,m-lucas,-0.5541,False,m-lucas,-0.5541,m-lucas
+P0735,acliz plus,False,0,Dosfhine,0.80328,-3.29,Dophyllin,-14.1904,Dophyllin,-14.1904,True,Dophylin,-14.1752,Dophylin
+P0736,Dexter,True,62,Detflcaa,0.71044,-2.8325,Detfacavt,-12.4619,Detfacavt,-12.4619,True,Detfacavt,-12.4619,Detfacavt
+P0737,Amlip,False,0,Dexter,0.98209,-0.1079,Dexter,-0.1079,Dexter,-0.1079,False,Dexter,-0.1079,Dexter
+P0738,Cildip,True,9,Cildip,0.97646,-0.0884,Cildip,-0.0884,Cildip,-0.0884,False,Cildip,-0.0884,Cildip
+P0739,denixil,False,0,Devinil,0.89151,-0.9939,Devixil,-3.098,Devixil,-3.098,True,Devixil,-3.098,Devixil
+P0740,folzin,False,0,Polzin,0.89393,-0.838,Arlin,-22.7356,Arlin,-22.7356,True,Folzin,-5.188,Folzin
+P0741,Calboral,True,6,Calborl,0.98455,-0.7542,Calboral,-1.8973,Calboral,-1.8973,True,Calboral,-1.8973,Calboral
+P0742,esprazo,False,0,Brprazo,0.80402,-1.5468,Esprazo,-5.3347,Esprazo,-5.3347,True,Esprazo,-5.3347,Esprazo
+P0743,Neuro,False,0,Neuro,0.99039,-0.006,Neso,-26.7922,Neso,-26.7922,True,Neuro,-0.006,Neuro
+P0744,acliz plus,False,0,Aliz Plns,0.7378,-2.4902,Acliz Plus,-5.2267,Acliz Plus,-5.2267,True,Acliz Plus,-5.2267,Acliz Plus
+P0745,geolan,False,0,Ceoton,0.74015,-2.1179,Geoton,-4.3272,Geoton,-4.3272,True,Geoton,-4.3272,Geoton
+P0746,naprox,False,0,Naprox,0.97988,-0.1117,Naprox,-0.1117,Naprox,-0.1117,False,Naprox,-0.1117,Naprox
+P0747,esprazo,False,0,Esprazo,0.99664,-0.0261,Esprazo,-0.0261,Esprazo,-0.0261,False,Esprazo,-0.0261,Esprazo
+P0748,Napa,True,97,Neupa,0.77324,-0.6762,Napa,-3.9545,Napa,-3.9545,True,Napa,-3.9545,Napa
+P0749,Zimax,True,5,Zimax,0.92964,-0.3097,Zimax,-0.3097,Zimax,-0.3097,False,Zimax,-0.3097,Zimax
+P0750,montene,True,2,Nontee,0.956,-1.0157,Montene,-3.5176,Montene,-3.5176,True,Montene,-3.5176,Montene
+P0751,Neuro B,True,1,Neuro-B,0.93834,-0.0108,Neuro-B,-0.0108,Neuro-B,-0.0108,False,Neuro-B,-0.0108,Neuro-B
+P0752,Calboral,True,6,Calbor le,0.85199,-1.3508,Calboral,-16.6015,Calboral,-16.6015,True,Calboral,-16.6015,Calboral
+P0753,Amlip,False,0,Initrip,0.56911,-3.4202,Anitip,-5.7987,Anitip,-5.7987,True,Anitip,-5.7987,Anitip
+P0754,Calboral,True,6,Calborel,0.96814,-0.2626,Calboral,-5.645,Calboral,-5.645,True,Calboral,-5.645,Calboral
+P0755,folzin,False,0,Foltin,0.87031,-0.3199,Zolfin,-14.4385,Zolfin,-14.4385,True,Folzin,-2.3579,Folzin
+P0756,Esprazo,True,16,Esprado,0.91179,-0.6648,Esprazo,-1.009,Esprazo,-1.009,True,Esprazo,-1.009,Esprazo
+P0757,viset,True,1,visef,0.91979,-0.082,viset,-4.3045,viset,-4.3045,True,viset,-4.3045,viset
+P0758,Neuro-B,True,66,Neuuro-B,0.93898,-0.502,Neuro-B,-1.2255,Neuro-B,-1.2255,True,Neuro-B,-1.2255,Neuro-B
+P0759,Napa,True,97,Geerron,0.77476,-2.3114,Gerfon,-7.5546,Gerfon,-7.5546,True,Gerfon,-7.5546,Gerfon
+P0760,Cap. Foldin,False,0,Cap.fFolzin,0.83041,-2.1349,cap. Folzin,-6.1655,cap. Folzin,-6.1655,True,cap. Folzin,-6.1655,cap. Folzin
+P0761,Calboral,True,6,Calborl,0.9244,-0.1153,Calboral,-4.4942,Calboral,-4.4942,True,Calboral,-4.4942,Calboral
+P0762,Nexum,True,33,Nexuum,0.92255,-0.2528,Nexum,-1.8707,Nexum,-1.8707,True,Nexum,-1.8707,Nexum
+P0763,Neuro,False,0,Neuvo,0.89138,-0.9337,Nexum,-15.8009,Nexum,-15.8009,True,Neuro,-1.4216,Neuro
+P0764,Napa,True,97,Napa,0.97243,-0.0112,Napa,-0.0112,Napa,-0.0112,False,Napa,-0.0112,Napa
+P0765,lecor,True,1,Montenelos,0.87288,-1.7485,Montene,-19.9671,Montene,-19.9671,True,Montene,-19.9671,Montene
+P0766,Revarol,False,0,Fevotrol,0.90012,-0.8611,Rivotril,-19.3897,Rivotril,-19.3897,True,Revatol,-5.7276,Revatol
+P0767,Gerhinal,False,0,Certrenol,0.85998,-1.366,Geotrenol,-3.6004,Geotrenol,-3.6004,True,Geotrenol,-3.6004,Geotrenol
+P0768,folzin,False,0,Fglzdin,0.72026,-2.318,Arlin,-17.9614,Arlin,-17.9614,True,Folzin,-3.1023,Folzin
+P0769,Nexum,True,33,Nexum,0.92449,-0.3624,Nexum,-0.3624,Nexum,-0.3624,False,Nexum,-0.3624,Nexum
+P0770,Neuro B,True,1,Neuro-B,0.98584,-0.129,Neuro-B,-0.129,Neuro-B,-0.129,False,Neuro-B,-0.129,Neuro-B
+P0771,Napa,True,97,Napa,0.8805,-0.0218,Napa,-0.0218,Napa,-0.0218,False,Napa,-0.0218,Napa
+P0772,Calboral,True,6,Zymcx,0.62492,-2.9106,Zimax,-6.0996,Zimax,-6.0996,True,Zimax,-6.0996,Zimax
+P0773,Montene,True,12,Montene,0.98836,-0.0603,Montene,-0.0603,Montene,-0.0603,False,Montene,-0.0603,Montene
+P0774,calboral,True,5,Alyguit,0.74543,-2.3287,Fixgut,-19.9322,Fixgut,-19.9322,True,Fixgut,-19.9322,Fixgut
+P0775,Folzin,False,0,Naproiin,0.91261,-0.6928,Napryn,-14.3433,Napryn,-14.3433,True,Napryn,-14.3433,Napryn
+P0776,Plus,False,0,Plls,0.72105,-1.7375,PG,-10.9305,PG,-10.9305,True,Plus,-2.5868,Plus
+P0777,Dekalin,True,2,Dekalin,0.89216,-0.1637,Dekalin,-0.1637,Dekalin,-0.1637,False,Dekalin,-0.1637,Dekalin
+P0778,Zimax,True,5,Bsprazo,0.82328,-1.3828,Esprazo,-1.7291,Esprazo,-1.7291,True,Esprazo,-1.7291,Esprazo
+P0779,Neuro,False,0,Neuuro,0.91296,-0.5447,Neso,-19.0674,Neso,-19.0674,True,Neuro,-0.9245,Neuro
+P0780,Calboral,True,6,Calborl,0.99371,-0.32,Calboral,-1.8398,Calboral,-1.8398,True,Calboral,-1.8398,Calboral
+P0781,Flugal,True,13,Flugal,0.99243,-0.1301,Flugal,-0.1301,Flugal,-0.1301,False,Flugal,-0.1301,Flugal
+P0782,lecor,True,1,Lecor,0.89268,-0.5981,Lecor,-0.5981,Lecor,-0.5981,False,Lecor,-0.5981,Lecor
+P0783,A-fun,False,0,Afin,0.77374,-1.641,Afrin,-11.34,Afrin,-11.34,True,A-fun,-6.7544,A-fun
+P0784,Neuro,False,0,Eitre,0.85214,-1.1781,E-vit,-22.0922,E-vit,-22.0922,True,Epitra,-12.741,Epitra
+P0785,Amlip,False,0,Amilip,0.91256,-0.6324,Amitip,-7.1907,Amitip,-7.1907,True,Amitip,-7.1907,Amitip
+P0786,calboral,True,5,Calborel,0.8441,-1.2715,Calboral,-2.8948,Calboral,-2.8948,True,Calboral,-2.8948,Calboral
+P0787,Folzin,False,0,Folzin,0.93719,-0.1704,Biltin,-22.2872,Biltin,-22.2872,True,Folzin,-0.1704,Folzin
+P0788,Nexum,True,33,Esprizo,0.97382,-0.283,Esprazo,-2.8178,Esprazo,-2.8178,True,Esprazo,-2.8178,Esprazo
+P0789,visel,False,0,viset,0.78541,-1.2284,viset,-1.2284,viset,-1.2284,False,viset,-1.2284,viset
+P0790,Neuro,False,0,Neuro,0.91926,-0.1305,Nexum,-17.9847,Nexum,-17.9847,True,Neuro,-0.1305,Neuro
+P0791,Calboral,True,6,Geroon,0.82171,-1.8185,Gerlon,-5.1481,Gerlon,-5.1481,True,Gerlon,-5.1481,Gerlon
+P0792,Folzin,False,0,Folzin,0.93289,-0.0689,Algin,-21.4786,Algin,-21.4786,True,Folzin,-0.0689,Folzin
+P0793,epitra,False,0,Nexum Mups,0.92159,-0.8364,Nexum Mups,-0.8364,Nexum Mups,-0.8364,False,Nexum Mups,-0.8364,Nexum Mups
+P0794,Neuro,False,0,Neuro,0.97743,-0.0279,Nexum,-23.5549,Nexum,-23.5549,True,Neuro,-0.0279,Neuro
+P0795,Calboral,True,6,Limax,0.94657,-0.5646,Zimax,-3.9596,Zimax,-3.9596,True,Zimax,-3.9596,Zimax
+P0796,Montene,True,12,Nontene,0.7942,-2.0111,Montene,-2.0361,Montene,-2.0361,True,Montene,-2.0361,Montene
+P0797,Neuro,False,0,Ceoron,0.88343,-1.1074,corox,-12.8269,corox,-12.8269,True,corox,-12.8269,corox
+P0798,Ambroy,False,0,Ambrax,0.95301,-0.5393,Ambrox,-3.4249,Ambrox,-3.4249,True,Ambrox,-3.4249,Ambrox
+P0799,Desolon,True,5,Derolon,0.94914,-0.0306,Derolon,-0.0306,Derolon,-0.0306,False,Derolon,-0.0306,Derolon
+P0800,pel. Desolan,False,0,Pei. Derolon,0.86116,-2.1345,Peli. Derolon,-2.8923,Peli. Derolon,-2.8923,True,Peli. Derolon,-2.8923,Peli. Derolon
+P0801,Barbit,True,7,Napranzdf,0.59919,-5.8062,Napronex,-21.1141,Napronex,-21.1141,True,Napronex,-21.1141,Napronex
+P0802,Flugal,True,13,Flugal,0.79253,-1.439,Flugal,-1.439,Flugal,-1.439,False,Flugal,-1.439,Flugal
+P0803,Naprox,True,9,Esprazo,0.93967,-0.4628,Esprazo,-0.4628,Esprazo,-0.4628,False,Esprazo,-0.4628,Esprazo
+P0804,Neuro,False,0,Neuro,0.97141,-0.5121,Nexum,-16.6958,Nexum,-16.6958,True,Neuro,-0.5121,Neuro
+P0805,calboral,True,5,Calboral,0.87108,-0.9361,Calboral,-0.9361,Calboral,-0.9361,False,Calboral,-0.9361,Calboral
+P0806,Arnitip,False,0,Aifip,0.98228,-0.7125,Anitip,-6.6731,Anitip,-6.6731,True,Anitip,-6.6731,Anitip
+P0807,epitra,False,0,Epotia,0.72468,-2.951,Esotid,-17.6359,Esotid,-17.6359,True,Epitra,-9.7806,Epitra
+P0808,Folzin,False,0,Folzin,0.97716,-0.1813,Bilozin,-25.5559,Bilozin,-25.5559,True,Folzin,-0.1813,Folzin
+P0809,Calboral,True,6,Calboral,0.86126,-0.7915,Calboral,-0.7915,Calboral,-0.7915,False,Calboral,-0.7915,Calboral
+P0810,Nexum,True,33,Nexum,0.98652,-0.0071,Nexum,-0.0071,Nexum,-0.0071,False,Nexum,-0.0071,Nexum
+P0811,Neuro,False,0,Neuro,0.98625,-0.0163,Neso,-25.7469,Neso,-25.7469,True,Neuro,-0.0163,Neuro
+P0812,Linax,False,0,Zimaao,0.7449,-1.2997,Zimax,-3.2962,Zimax,-3.2962,True,Zimax,-3.2962,Zimax
+P0813,Montene,True,12,Montene,0.92322,-0.1196,Montene,-0.1196,Montene,-0.1196,False,Montene,-0.1196,Montene
+P0814,Microgest,True,2,Microgcer,0.6942,-3.0819,Microgurt,-6.814,Microgurt,-6.814,True,Microgurt,-6.814,Microgurt
+P0815,Revatol,False,0,Revcatol,0.95082,-0.9264,Reto,-24.7032,Reto,-24.7032,True,Revatol,-3.037,Revatol
+P0816,Calboral,True,6,Calboral,0.90809,-0.5218,Calboral,-0.5218,Calboral,-0.5218,False,Calboral,-0.5218,Calboral
+P0817,Folzin,False,0,Folzin,0.84841,-0.1799,Arlin,-22.0104,Arlin,-22.0104,True,Folzin,-0.1799,Folzin
+P0818,Norium,True,2,Neum,0.95332,-0.9006,Nexum,-2.6448,Nexum,-2.6448,True,Nexum,-2.6448,Nexum
+P0819,viset,True,1,viscet,0.92143,-0.2982,viset,-4.5935,viset,-4.5935,True,viset,-4.5935,viset
+P0820,Neuro,False,0,Neuro,0.98901,-0.1568,Neuro-B,-20.4956,Neuro-B,-20.4956,True,Neuro,-0.1568,Neuro
+P0821,Barbit,True,7,Barbit,0.86529,-0.21,Barbit,-0.21,Barbit,-0.21,False,Barbit,-0.21,Barbit
+P0822,geolan,False,0,Geoon,0.98423,-1.0809,Geoton,-2.8797,Geoton,-2.8797,True,Geoton,-2.8797,Geoton
+P0823,Novelon lite,False,0,Novelon lote,0.84855,-2.3166,Novelon Lite,-6.2367,Novelon Lite,-6.2367,True,Novelon lite,-4.9662,Novelon lite
+P0824,Seclo,True,5,Sello,0.94351,-0.2698,Seclo,-5.4928,Seclo,-5.4928,True,Seclo,-5.4928,Seclo
+P0825,Neuro,False,0,neiro,0.8425,-0.7732,Neso,-17.8818,Neso,-17.8818,True,Neuro,-3.4386,Neuro
+P0826,Calbo,False,0,Cal bo,0.89461,-1.0065,Calnor,-27.5899,Calnor,-27.5899,True,Calbo,-10.3662,Calbo
+P0827,Naprox,True,9,Naprox,0.99721,-0.0246,Naprox,-0.0246,Naprox,-0.0246,False,Naprox,-0.0246,Naprox
+P0828,Flugal,True,13,Flugl,0.93578,-1.0433,Flugal,-4.2856,Flugal,-4.2856,True,Flugal,-4.2856,Flugal
+P0829,Lecor,True,3,Lecor,0.88294,-0.6763,Lecor,-0.6763,Lecor,-0.6763,False,Lecor,-0.6763,Lecor
+P0830,Amitip,True,10,Aitip,0.88859,-0.3502,Anitip,-2.7255,Anitip,-2.7255,True,Anitip,-2.7255,Anitip
+P0831,epitra,False,0,Eitra,0.90446,-0.6108,Nitr,-23.7686,Nitr,-23.7686,True,Epitra,-2.3182,Epitra
+P0832,Folzin,False,0,Folzin,0.96948,-0.1797,Biltin,-23.4899,Biltin,-23.4899,True,Folzin,-0.1797,Folzin
+P0833,Calboral,True,6,Calboral,0.9925,-0.0639,Calboral,-0.0639,Calboral,-0.0639,False,Calboral,-0.0639,Calboral
+P0834,Nexum,True,33,Nexuum,0.91217,-0.5069,Nexum,-1.067,Nexum,-1.067,True,Nexum,-1.067,Nexum
+P0835,Neuro,False,0,neuro,0.89805,-0.0503,meur,-23.0055,meur,-23.0055,True,Neuro,-3.2681,Neuro
+P0836,Acliz Plus,True,1,AlliyPlus,0.71462,-3.0464,Acliz Plus,-8.2562,Acliz Plus,-8.2562,True,Acliz Plus,-8.2562,Acliz Plus
+P0837,geolan,False,0,Gerton,0.84172,-1.099,Geston,-3.1164,Geston,-3.1164,True,Geston,-3.1164,Geston
+P0838,Fenix-v,False,0,Fenix-V,0.8811,-0.9192,Fenix-V,-0.9192,Fenix-V,-0.9192,False,Fenix-V,-0.9192,Fenix-V
+P0839,Calboral-DX,True,1,Calboral-Dx,0.95264,-0.0891,Calboral-Dx,-0.0891,Calboral-Dx,-0.0891,False,Calboral-Dx,-0.0891,Calboral-Dx
+P0840,Nexum,True,33,Nexum,0.98762,-0.118,Nexum,-0.118,Nexum,-0.118,False,Nexum,-0.118,Nexum
+P0841,Neuro,False,0,Neuro,0.98607,-0.0842,meur,-19.6634,meur,-19.6634,True,Neuro,-0.0842,Neuro
+P0842,Combicid,False,0,Combics,0.74104,-2.4083,Comficid,-16.429,Comficid,-16.429,True,Combicid,-7.7567,Combicid
+P0843,Ointment,False,0,ointment,0.75142,-2.6131,ointment,-2.6131,ointment,-2.6131,False,ointment,-2.6131,ointment
+P0844,Rupa,True,2,Rupa,0.70085,-1.3995,Rupa,-1.3995,Rupa,-1.3995,False,Rupa,-1.3995,Rupa
+P0845,Fungidal,False,0,Furgidal,0.81564,-1.5347,Flugal,-10.0581,Flugal,-10.0581,True,Fungidal,-1.5808,Fungidal
+P0846,demelon,False,0,Derolon,0.90329,-0.0554,Derolon,-0.0554,Derolon,-0.0554,False,Derolon,-0.0554,Derolon
+P0847,Nexum,True,33,Nexum,0.87469,-0.0066,Nexum,-0.0066,Nexum,-0.0066,False,Nexum,-0.0066,Nexum
+P0848,Flugal,True,13,Flugal,0.93105,-0.3916,Flugal,-0.3916,Flugal,-0.3916,False,Flugal,-0.3916,Flugal
+P0849,Dekalin,True,2,Dekalin,0.98873,-0.0643,Dekalin,-0.0643,Dekalin,-0.0643,False,Dekalin,-0.0643,Dekalin
+P0850,Lecor,True,3,Lelr,0.68961,-2.3046,Lelox,-4.085,Lelox,-4.085,True,Lelox,-4.085,Lelox
+P0851,Amitip,True,10,Amitip,0.93716,-0.3363,Amitip,-0.3363,Amitip,-0.3363,False,Amitip,-0.3363,Amitip
+P0852,Neuro,False,0,Neuro,0.72916,-0.101,Neso,-22.8308,Neso,-22.8308,True,Neuro,-0.101,Neuro
+P0853,calcor,False,0,Calcor,0.89095,-0.7524,Callin,-9.9287,Callin,-9.9287,True,calcor,-5.4522,calcor
+P0854,Calboral,True,6,Calboral,0.96887,-0.2313,Calboral,-0.2313,Calboral,-0.2313,False,Calboral,-0.2313,Calboral
+P0855,Folzin,False,0,Folzin,0.91566,-0.2744,Bilozin,-22.4156,Bilozin,-22.4156,True,Folzin,-0.2744,Folzin
+P0856,Esprazo,True,16,Esprazo,0.98795,-0.0133,Esprazo,-0.0133,Esprazo,-0.0133,False,Esprazo,-0.0133,Esprazo
+P0857,Algin,True,57,Algin,0.95377,-0.0066,Algin,-0.0066,Algin,-0.0066,False,Algin,-0.0066,Algin
+P0858,Neuro,False,0,Neiro,0.96102,-0.459,Neso,-13.9171,Neso,-13.9171,True,Neuro,-7.1431,Neuro
+P0859,Algin Plus,False,0,Aliz Plus,0.91522,-1.3029,Acliz Plus,-1.4589,Acliz Plus,-1.4589,True,Acliz Plus,-1.4589,Acliz Plus
+P0860,Gestrenol,False,0,Geotrenol,0.87672,-1.3461,Geotrenol,-1.3461,Geotrenol,-1.3461,False,Geotrenol,-1.3461,Geotrenol
+P0861,Calboral,True,6,Calborl,0.89107,-0.4326,Calboral,-2.9663,Calboral,-2.9663,True,Calboral,-2.9663,Calboral
+P0862,Folzin,False,0,Folzin,0.98279,-0.0863,Bilozin,-26.5551,Bilozin,-26.5551,True,Folzin,-0.0863,Folzin
+P0863,Nexum,True,33,Nexum,0.97704,-0.005,Nexum,-0.005,Nexum,-0.005,False,Nexum,-0.005,Nexum
+P0864,Algin,True,57,Algin,0.99442,-0.2566,Algin,-0.2566,Algin,-0.2566,False,Algin,-0.2566,Algin
+P0865,zimax,True,2,Zimax,0.95975,-0.2338,Zimax,-0.2338,Zimax,-0.2338,False,Zimax,-0.2338,Zimax
+P0866,Montene,True,12,Montena,0.94659,-0.3015,Montene,-2.0771,Montene,-2.0771,True,Montene,-2.0771,Montene
+P0867,Neuro,False,0,Neuro,0.98191,-0.0057,Neuro-B,-29.1252,Neuro-B,-29.1252,True,Neuro,-0.0057,Neuro
+P0868,Gestrenol,False,0,Gestrenol,0.8278,-1.5446,Geotrenol,-1.5518,Geotrenol,-1.5518,True,Gestrenol,-1.5446,Gestrenol
+P0869,Flugal,True,13,Flugal,0.99572,-0.0271,Flugal,-0.0271,Flugal,-0.0271,False,Flugal,-0.0271,Flugal
+P0870,Dekalin,True,2,Debalin,0.97189,-0.5602,Dekalin,-2.6784,Dekalin,-2.6784,True,Dekalin,-2.6784,Dekalin
+P0871,Naprox,True,9,Naprox,0.99167,-0.7449,Naprox,-0.7449,Naprox,-0.7449,False,Naprox,-0.7449,Naprox
+P0872,Lecor,True,3,Lekor,0.70729,-1.7844,Lecor,-4.9632,Lecor,-4.9632,True,Lecor,-4.9632,Lecor
+P0873,Seclo,True,5,Seclo,0.8033,-1.0018,Seclo,-1.0018,Seclo,-1.0018,False,Seclo,-1.0018,Seclo
+P0874,Neuro,False,0,Neuro,0.96501,-0.0874,Neso,-18.9171,Neso,-18.9171,True,Neuro,-0.0874,Neuro
+P0875,Calboral,True,6,Calboral,0.97059,-0.0516,Calboral,-0.0516,Calboral,-0.0516,False,Calboral,-0.0516,Calboral
+P0876,Amitip,True,10,Amitip,0.97033,-0.6513,Amitip,-0.6513,Amitip,-0.6513,False,Amitip,-0.6513,Amitip
+P0877,fenix-v,False,0,Ferix-V,0.93926,-0.2214,Ferix-V,-0.2214,Ferix-V,-0.2214,False,Ferix-V,-0.2214,Ferix-V
+P0878,Calboral-DX,True,1,Calboral-Dx,0.94335,-0.2382,Calboral-Dx,-0.2382,Calboral-Dx,-0.2382,False,Calboral-Dx,-0.2382,Calboral-Dx
+P0879,Nexum,True,33,Nexum,0.77016,-0.9217,Nexum,-0.9217,Nexum,-0.9217,False,Nexum,-0.9217,Nexum
+P0880,Mups,False,0,Maps,0.63523,-1.5526,Napa,-8.3142,Napa,-8.3142,True,Mups,-2.2859,Mups
+P0881,Neuro B,True,1,Neuro-B,0.91601,-0.0399,Neuro-B,-0.0399,Neuro-B,-0.0399,False,Neuro-B,-0.0399,Neuro-B
+P0882,zimax,True,2,Zimax,0.9418,-0.1654,Zimax,-0.1654,Zimax,-0.1654,False,Zimax,-0.1654,Zimax
+P0883,Montene,True,12,Montene,0.88468,-0.9936,Montene,-0.9936,Montene,-0.9936,False,Montene,-0.9936,Montene
+P0884,Gestrenol,False,0,Getrenol,0.93453,-0.5631,Geotrenol,-6.0511,Geotrenol,-6.0511,True,Gestrenol,-4.3647,Gestrenol
+P0885,gascon,True,1,Gascoa,0.68332,-2.1207,Garcon,-3.7446,Garcon,-3.7446,True,Garcon,-3.7446,Garcon
+P0886,demelon,False,0,Derolon,0.98577,-0.0971,Derolon,-0.0971,Derolon,-0.0971,False,Derolon,-0.0971,Derolon
+P0887,Naprox,True,9,Naprox,0.9635,-0.3784,Naprox,-0.3784,Naprox,-0.3784,False,Naprox,-0.3784,Naprox
+P0888,Esprazo,True,16,Esprazo,0.95275,-0.0973,Esprazo,-0.0973,Esprazo,-0.0973,False,Esprazo,-0.0973,Esprazo
+P0889,Neuro,False,0,Neer-D,0.82706,-1.1465,Neuro-B,-18.6369,Neuro-B,-18.6369,True,Neuro,-6.7913,Neuro
+P0890,Calboral,True,6,Calboral,0.89621,-0.016,Calboral,-0.016,Calboral,-0.016,False,Calboral,-0.016,Calboral
+P0891,Amitip,True,10,Ardtip,0.83336,-1.8056,Anitip,-5.8278,Anitip,-5.8278,True,Arnitip,-5.8206,Arnitip
+P0892,epitra,False,0,Epitora,0.88149,-0.8555,Reto,-23.1617,Reto,-23.1617,True,Epitra,-3.4649,Epitra
+P0893,D Cap,False,0,D-cup,0.93339,-0.3956,D-cap,-3.4046,D-cap,-3.4046,True,D-cap,-3.4046,D-cap
+P0894,Calboral,True,6,Calboral,0.93364,-0.312,Calboral,-0.312,Calboral,-0.312,False,Calboral,-0.312,Calboral
+P0895,Folzin,False,0,Flzin,0.8444,-1.438,Biltin,-21.2848,Biltin,-21.2848,True,Folzin,-2.0653,Folzin
+P0896,Nexe mups,True,6,Nexum Mups,0.96229,-0.6588,Nexum Mups,-0.6588,Nexum Mups,-0.6588,False,Nexum Mups,-0.6588,Nexum Mups
+P0897,Algin,True,57,Algin,0.9859,-0.0069,Algin,-0.0069,Algin,-0.0069,False,Algin,-0.0069,Algin
+P0898,Neuro B,True,1,Neuro-B,0.99657,-0.0254,Neuro-B,-0.0254,Neuro-B,-0.0254,False,Neuro-B,-0.0254,Neuro-B
+P0899,Barbit,True,7,Brbit,0.82286,-1.6588,Barbit,-2.847,Barbit,-2.847,True,Barbit,-2.847,Barbit
+P0900,gascon,True,1,Gaocon,0.79462,-1.0591,Garcon,-4.5129,Garcon,-4.5129,True,Garcon,-4.5129,Garcon
+P0901,Gestrenol,False,0,Gestrenol,0.90234,-0.9272,Geotrenol,-5.4996,Geotrenol,-5.4996,True,Gestrenol,-0.9272,Gestrenol
+P0902,Normen,False,0,Normens,0.92667,-0.7373,Normens,-0.7373,Normens,-0.7373,False,Normens,-0.7373,Normens
+P0903,AC PR,False,0,ApR,0.87975,-0.8179,Ace,-11.3987,Ace,-11.3987,True,Ace,-11.3987,Ace
+P0904,Seclo,True,5,Sllo,0.70095,-1.6946,Seclo,-11.0953,Seclo,-11.0953,True,Seclo,-11.0953,Seclo
+P0905,Neuro B,True,1,Nulro-B,0.98163,-0.1304,Neuro-B,-11.6999,Neuro-B,-11.6999,True,Neuro-B,-11.6999,Neuro-B
+P0906,Calboral,True,6,Calboral,0.9585,-0.0997,Calboral,-0.0997,Calboral,-0.0997,False,Calboral,-0.0997,Calboral
+P0907,Amitip,True,10,Amitip,0.89333,-0.5674,Amitip,-0.5674,Amitip,-0.5674,False,Amitip,-0.5674,Amitip
+P0908,epitra,False,0,Epetra,0.84327,-0.9663,Reto,-21.1477,Reto,-21.1477,True,Epitra,-2.7128,Epitra
+P0909,Folzin,False,0,Folzin,0.97681,-0.0463,Zolfin,-22.9258,Zolfin,-22.9258,True,Folzin,-0.0463,Folzin
+P0910,Calboral,True,6,Calbboral,0.91518,-0.2852,Calboral,-2.7082,Calboral,-2.7082,True,Calboral,-2.7082,Calboral
+P0911,Esprazo,True,16,Esprazo,0.92899,-0.4684,Esprazo,-0.4684,Esprazo,-0.4684,False,Esprazo,-0.4684,Esprazo
+P0912,Algin,True,57,Algin,0.98824,-0.0113,Algin,-0.0113,Algin,-0.0113,False,Algin,-0.0113,Algin
+P0913,Neuro B,True,1,Neuro-B,0.99348,-0.0196,Neuro-B,-0.0196,Neuro-B,-0.0196,False,Neuro-B,-0.0196,Neuro-B
+P0914,Gestrenol,False,0,Geotren-l,0.83722,-1.4642,Geotrenol,-2.0939,Geotrenol,-2.0939,True,Geotrenol,-2.0939,Geotrenol
+P0915,Desolon,True,5,Derolon,0.95053,-0.0494,Derolon,-0.0494,Derolon,-0.0494,False,Derolon,-0.0494,Derolon
+P0916,Seclo,True,5,Seclo,0.78697,-1.2717,Seclo,-1.2717,Seclo,-1.2717,False,Seclo,-1.2717,Seclo
+P0917,Naprox,True,9,Naprax,0.9219,-0.4868,Naprox,-0.982,Naprox,-0.982,True,Naprox,-0.982,Naprox
+P0918,Neuro,False,0,Neuro,0.89572,-0.2936,Neso,-15.2249,Neso,-15.2249,True,Neuro,-0.2936,Neuro
+P0919,Calboral,True,6,Calborl,0.98764,-0.3903,Calboral,-2.8719,Calboral,-2.8719,True,Calboral,-2.8719,Calboral
+P0920,Amitip,True,10,Imitip,0.61803,-1.9684,Amitip,-3.2807,Amitip,-3.2807,True,Amitip,-3.2807,Amitip
+P0921,Epitra,False,0,Epefra,0.75902,-1.7082,Sefra,-15.7591,Sefra,-15.7591,True,Epitra,-4.9193,Epitra
+P0922,Flugal,True,13,Flugal,0.92513,-0.0431,Flugal,-0.0431,Flugal,-0.0431,False,Flugal,-0.0431,Flugal
+P0923,Lecor,True,3,Lecor,0.91061,-0.4534,Lecor,-0.4534,Lecor,-0.4534,False,Lecor,-0.4534,Lecor
+P0924,Folzin,False,0,Folzin,0.94173,-0.2966,Zolfin,-20.9313,Zolfin,-20.9313,True,Folzin,-0.2966,Folzin
+P0925,Calboral,True,6,Calborel,0.99593,-0.0396,Calboral,-5.3276,Calboral,-5.3276,True,Calboral,-5.3276,Calboral
+P0926,Nexum,True,33,Nexum,0.87116,-0.8154,Nexum,-0.8154,Nexum,-0.8154,False,Nexum,-0.8154,Nexum
+P0927,Algin,True,57,Algin,0.94707,-0.2586,Algin,-0.2586,Algin,-0.2586,False,Algin,-0.2586,Algin
+P0928,Neuro,False,0,Neuro,0.98452,-0.2652,Neso,-18.823,Neso,-18.823,True,Neuro,-0.2652,Neuro
+P0929,Gestrenol,False,0,Gotr ol,0.87716,-1.2736,Geotrenol,-13.1536,Geotrenol,-13.1536,True,Geotrenol,-13.1536,Geotrenol
+P0930,Fenix-v,False,0,Ferix-V,0.90904,-0.485,Ferix-V,-0.485,Ferix-V,-0.485,False,Ferix-V,-0.485,Ferix-V
+P0931,Calboral DX,False,0,Calborxl-Dx,0.86576,-1.7724,Calboral-Dx,-8.4846,Calboral-Dx,-8.4846,True,Calboral-Dx,-8.4846,Calboral-Dx
+P0932,Nexum,True,33,Nexum,0.91674,-0.0087,Nexum,-0.0087,Nexum,-0.0087,False,Nexum,-0.0087,Nexum
+P0933,Neuro B,True,1,Neuro-B,0.97999,-0.012,Neuro-B,-0.012,Neuro-B,-0.012,False,Neuro-B,-0.012,Neuro-B
+P0934,Bukof,False,0,Barbit,0.92441,-0.1382,Barbit,-0.1382,Barbit,-0.1382,False,Barbit,-0.1382,Barbit
+P0935,Microgest,True,2,Microgust,0.76397,-2.324,Microgurt,-3.4663,Microgurt,-3.4663,True,Microgurt,-3.4663,Microgurt
+P0936,Folzin,False,0,Folin,0.96848,-0.7139,Arlin,-15.9529,Arlin,-15.9529,True,Folzin,-1.3799,Folzin
+P0937,calboral,True,5,Calboral,0.89516,-0.1671,Calboral,-0.1671,Calboral,-0.1671,False,Calboral,-0.1671,Calboral
+P0938,Nexum,True,33,Nexum,0.9751,-0.0145,Nexum,-0.0145,Nexum,-0.0145,False,Nexum,-0.0145,Nexum
+P0939,Algin,True,57,Algin,0.85117,-0.4077,Algin,-0.4077,Algin,-0.4077,False,Algin,-0.4077,Algin
+P0940,Neuro,False,0,Neero,0.85235,-0.885,Nexe,-11.927,Nexe,-11.927,True,Neuro,-8.6841,Neuro
+P0941,Acliz Plus,True,1,Acliz plus,0.87896,-1.712,Acliz Plus,-2.143,Acliz Plus,-2.143,True,Acliz Plus,-2.143,Acliz Plus
+P0942,geolan,False,0,Geoton,0.8953,-1.2316,Geoton,-1.2316,Geoton,-1.2316,False,Geoton,-1.2316,Geoton
+P0943,demelon,False,0,Derolon,0.96814,-0.0238,Derolon,-0.0238,Derolon,-0.0238,False,Derolon,-0.0238,Derolon
+P0944,Flugal,True,13,Flugal,0.88917,-0.061,Flugal,-0.061,Flugal,-0.061,False,Flugal,-0.061,Flugal
+P0945,Nexum,True,33,Neuum,0.94377,-0.6015,Nexum,-2.8976,Nexum,-2.8976,True,Nexum,-2.8976,Nexum
+P0946,Naprox,True,9,Naprox,0.97634,-0.2674,Naprox,-0.2674,Naprox,-0.2674,False,Naprox,-0.2674,Naprox
+P0947,Neuro B,True,1,Neuro-B,0.92297,-0.3599,Neuro-B,-0.3599,Neuro-B,-0.3599,False,Neuro-B,-0.3599,Neuro-B
+P0948,calboral,True,5,Calborel,0.95335,-0.269,Calboral,-3.1749,Calboral,-3.1749,True,Calboral,-3.1749,Calboral
+P0949,Epitra,False,0,Bpeitra,0.71417,-2.468,Sefra,-19.4673,Sefra,-19.4673,True,Epitra,-8.1624,Epitra
+P0950,Amitip,True,10,Anitip,0.87886,-0.8335,Anitip,-0.8335,Anitip,-0.8335,False,Anitip,-0.8335,Anitip
+P0951,Fenix,False,0,Ferix,0.96211,-0.1951,Feryx,-9.3555,Feryx,-9.3555,True,Fenix,-6.8804,Fenix
+P0952,Calboral-DX,True,1,Calboral Dx,0.81979,-1.8345,Calboral Dx,-1.8345,Calboral Dx,-1.8345,False,Calboral Dx,-1.8345,Calboral Dx
+P0953,Esprazo,True,16,Esprazo,0.99585,-0.0433,Esprazo,-0.0433,Esprazo,-0.0433,False,Esprazo,-0.0433,Esprazo
+P0954,Algin,True,57,Algin,0.99559,-0.7626,Algin,-0.7626,Algin,-0.7626,False,Algin,-0.7626,Algin
+P0955,Neuro-B,True,66,Neuro-B,0.98983,-0.0109,Neuro-B,-0.0109,Neuro-B,-0.0109,False,Neuro-B,-0.0109,Neuro-B
+P0956,?icrogent,False,0,Micropeer,0.79053,-2.4012,Microgurt,-15.2139,Microgurt,-15.2139,True,Microgurt,-15.2139,Microgurt
+P0957,Nystat,False,0,Notat,0.63429,-2.5747,Nitr,-8.9856,Nitr,-8.9856,True,Nystat,-6.9904,Nystat
+P0958,ESCilex,False,0,Sefa,0.80992,-1.3862,Sefra,-2.6512,Sefra,-2.6512,True,Sefra,-2.6512,Sefra
+P0959,Escilex,True,2,Eslilex,0.9586,-0.2895,Eslilex,-0.2895,Eslilex,-0.2895,False,Eslilex,-0.2895,Eslilex
+P0960,Tryptin,True,6,Tyyptin,0.78338,-1.4865,Tryptin,-2.7007,Tryptin,-2.7007,True,Tryptin,-2.7007,Tryptin
+P0961,Nexum,True,33,Neum,0.99801,-0.4567,Nexum,-1.1903,Nexum,-1.1903,True,Nexum,-1.1903,Nexum
+P0962,Xyril,True,1,xyril,0.91244,-0.1003,xyril,-0.1003,xyril,-0.1003,False,xyril,-0.1003,xyril
+P0963,Cantilid,False,0,Catilid,0.8946,-1.3071,Caficid,-5.6349,Caficid,-5.6349,True,Cantilid,-2.4508,Cantilid
+P0964,calboral,True,5,Laligoflam,0.65248,-5.1644,halcorl,-29.4998,halcorl,-29.4998,True,halcorl,-29.4998,halcorl
+P0965,Farofew,False,0,Farofpen,0.88221,-1.0023,Faropew,-2.7401,Faropew,-2.7401,True,Faropew,-2.7401,Faropew
+P0966,Malucan,False,0,m-lucas,0.93619,-0.0882,m-lucas,-0.0882,m-lucas,-0.0882,False,m-lucas,-0.0882,m-lucas
+P0967,Esprazo,True,16,Proframaf,0.72784,-3.7211,Profrauof,-14.5655,Profrauof,-14.5655,True,Profrauof,-14.5655,Profrauof
+P0968,reelife,False,0,nexlife,0.81637,-1.0775,Rexlife,-1.9123,Rexlife,-1.9123,True,Rexlife,-1.9123,Rexlife
+P0969,lufilox,False,0,ltilex,0.74481,-1.6922,lutilax,-6.7162,lutilax,-6.7162,True,lutilax,-6.7162,lutilax
+P0970,Avolac,True,7,Avolac,0.91646,-0.4112,Avolac,-0.4112,Avolac,-0.4112,False,Avolac,-0.4112,Avolac
+P0971,Dexter,True,62,Dextar,0.89513,-0.6692,Dexter,-0.8107,Dexter,-0.8107,True,Dexter,-0.8107,Dexter
+P0972,Deuxil,False,0,Devixil,0.95095,-0.0286,Devixil,-0.0286,Devixil,-0.0286,False,Devixil,-0.0286,Devixil
+P0973,Nystat,False,0,Noftaf,0.69418,-2.513,Nasal,-10.739,Nasal,-10.739,True,Nystat,-9.2815,Nystat
+P0974,Setra,False,0,Sefar,0.7778,-1.6831,Sefr,-4.8157,Sefr,-4.8157,True,Sefr,-4.8157,Sefr
+P0975,Escilex,True,2,Eslilex,0.88503,-0.0693,Eslilex,-0.0693,Eslilex,-0.0693,False,Eslilex,-0.0693,Eslilex
+P0976,Tryptin,True,6,Tyyptin,0.89303,-0.926,Tryptin,-2.1493,Tryptin,-2.1493,True,Tryptin,-2.1493,Tryptin
+P0977,Nexum,True,33,Nexum,0.94622,-0.1791,Nexum,-0.1791,Nexum,-0.1791,False,Nexum,-0.1791,Nexum
+P0978,Don A,True,16,Don d,0.68801,-2.4469,Don A,-2.6692,Don A,-2.6692,True,Don A,-2.6692,Don A
+P0979,Xinc,True,4,xinnc,0.79193,-1.0941,xinc,-1.177,xinc,-1.177,True,xinc,-1.177,xinc
+P0980,Zovia,False,0,Zona,0.86235,-0.8484,Zox,-8.4344,Zox,-8.4344,True,Zox,-8.4344,Zox
+P0981,Zymet Pro,True,2,Zymeffro,0.90126,-0.6262,Zymef Pro,-7.9808,Zymef Pro,-7.9808,True,Zymef Pro,-7.9808,Zymef Pro
+P0982,algin,True,5,Alllin,0.77798,-1.5578,Algin,-6.9575,Algin,-6.9575,True,Algin,-6.9575,Algin
+P0983,Paloxi,True,9,Paloix,0.77074,-2.3834,Paloxi,-4.2846,Paloxi,-4.2846,True,Paloxi,-4.2846,Paloxi
+P0984,finix,True,2,Finix,0.95901,-0.2506,Finix,-0.2506,Finix,-0.2506,False,Finix,-0.2506,Finix
+P0985,cefotil,True,1,Cefotil,0.89626,-0.8483,cefotil,-4.5516,cefotil,-4.5516,True,Cefotil,-0.8483,Cefotil
+P0986,FLAMEX,False,0,Flamex,0.87423,-0.8721,Flamex,-0.8721,Flamex,-0.8721,False,Flamex,-0.8721,Flamex
+P0987,Bilon,False,0,Bilra,0.68306,-1.6206,Bilan,-8.4696,Bilan,-8.4696,True,Bilan,-8.4696,Bilan
+P0988,sergel,False,0,Sexge,0.80585,-1.581,Sergel,-6.4146,Sergel,-6.4146,True,Sergel,-6.4146,Sergel
+P0989,Bartrocin,False,0,Bactrocin,0.96241,-0.379,bactrocin,-7.8166,bactrocin,-7.8166,True,bactrocin,-7.8166,bactrocin
+P0990,ointment,True,5,Ointwment,0.65276,-4.1422,ointment,-7.4211,ointment,-7.4211,True,Ointment,-4.1376,Ointment
+P0991,viodin,False,0,Viodin,0.93867,-0.3798,Merdin,-27.9037,Merdin,-27.9037,True,viodin,-1.5389,viodin
+P0992,mouthwash,False,0,Monthwoa,0.64127,-4.8045,Montene,-22.9783,Montene,-22.9783,True,Methox,-20.9928,Methox
+P0993,Bislol,True,8,Biscol,0.92948,-0.389,Biscor,-4.6891,Biscor,-4.6891,True,Biscor,-4.6891,Biscor
+P0994,Ecosprin,True,6,Ecosil,0.65718,-2.8871,Esotil,-7.7778,Esotil,-7.7778,True,Esohil,-6.7182,Esohil
+P0995,zithrox,False,0,Zilarax,0.90656,-0.9579,Zimax,-16.328,Zimax,-16.328,True,Bilax,-12.8094,Bilax
+P0996,m-lucas,True,14,m-lucas,0.87848,-0.3407,m-lucas,-0.3407,m-lucas,-0.3407,False,m-lucas,-0.3407,m-lucas
+P0997,Dophylin,False,0,Dopylline,0.86491,-1.8673,Dophyllin,-3.5068,Dophyllin,-3.5068,True,Dophyllin,-3.5068,Dophyllin
+P0998,Neuroxen,True,29,Neuoxew,0.85321,-0.767,Neuvoxew,-3.6373,Neuvoxew,-3.6373,True,Neuvoxew,-3.6373,Neuvoxew
+P0999,sergel,False,0,Pepaofe,0.78901,-2.3406,Profen,-23.7611,Profen,-23.7611,True,Profen,-23.7611,Profen
+P1000,celebrex,False,0,Calbon ex,0.80341,-2.7986,Calboral Dx,-14.9315,Calboral Dx,-14.9315,True,Calboral Dx,-14.9315,Calboral Dx
+P1001,Fusid,False,0,Fsid,0.9556,-1.2029,Feusiv,-14.0138,Feusiv,-14.0138,True,Fusid,-5.0456,Fusid
+P1002,Vildamet,False,0,vildavef,0.86456,-1.7867,vildamef,-2.372,vildamef,-2.372,True,vildamef,-2.372,vildamef
+P1003,Emazid,False,0,Emnazid,0.80912,-1.8852,Tazid,-21.2946,Tazid,-21.2946,True,Emazid,-5.0197,Emazid
+P1004,Dexter,True,62,Dexter,0.99445,-0.0297,Dexter,-0.0297,Dexter,-0.0297,False,Dexter,-0.0297,Dexter
+P1005,algin,True,5,Baxot,0.79484,-1.6776,axon,-17.2245,axon,-17.2245,True,Bukof,-14.9187,Bukof
+P1006,gaviflux,False,0,Gaindlef,0.56937,-5.0372,Gintex,-8.9981,Gintex,-8.9981,True,Gintex,-8.9981,Gintex
+P1007,uliv,True,2,ulin,0.90628,-0.3588,uliv,-5.2306,uliv,-5.2306,True,uliv,-5.2306,uliv
+P1008,prolix,False,0,Prolo,0.85462,-1.1982,Protio,-7.8868,Protio,-7.8868,True,Protio,-7.8868,Protio
+P1009,Zymet,False,0,Zymef,0.98578,-0.0779,Zymef,-0.0779,Zymef,-0.0779,False,Zymef,-0.0779,Zymef
+P1010,Dexter,True,62,Dexter,0.90499,-0.0555,Dexter,-0.0555,Dexter,-0.0555,False,Dexter,-0.0555,Dexter
+P1011,Denixil,False,0,Devixil,0.93021,-0.4161,Devixil,-0.4161,Devixil,-0.4161,False,Devixil,-0.4161,Devixil
+P1012,gaviflux,False,0,Cavitffex,0.76996,-2.5634,Gavitfx,-5.4929,Gavitfx,-5.4929,True,Gavitfx,-5.4929,Gavitfx
+P1013,Bislol 5,False,0,Bisco 5,0.91408,-1.4212,Biscor 5,-4.6203,Biscor 5,-4.6203,True,Biscor 5,-4.6203,Biscor 5
+P1014,M-lucas,False,0,m-lucas,0.95054,-0.1659,m-lucas,-0.1659,m-lucas,-0.1659,False,m-lucas,-0.1659,m-lucas
+P1015,ginoba,False,0,Gnobix,0.82616,-2.1339,Linatin,-12.7983,Linatin,-12.7983,True,Linatin,-12.7983,Linatin
+P1016,moxilin,False,0,Moxilin,0.96459,-0.1517,amilin,-33.9512,amilin,-33.9512,True,moxilin,-2.1499,moxilin
+P1017,vergon,True,1,vergon,0.80549,-1.2952,vergon,-1.2952,vergon,-1.2952,False,vergon,-1.2952,vergon
+P1018,Denixil,False,0,Devixil,0.92755,-0.1809,Devixil,-0.1809,Devixil,-0.1809,False,Devixil,-0.1809,Devixil
+P1019,m-lucas,True,14,Aodic,0.89848,-0.9079,Efodio,-21.5831,Efodio,-21.5831,True,Efodio,-21.5831,Efodio
+P1020,viglimet,False,0,vigfimef,0.92977,-0.2592,vigfimef,-0.2592,vigfimef,-0.2592,False,vigfimef,-0.2592,vigfimef
+P1021,Emlidus,True,2,Emlids,0.93763,-1.5204,Emlidus,-3.38,Emlidus,-3.38,True,Emlidus,-3.38,Emlidus
+P1022,nutrifil,False,0,Xufifil,0.84581,-1.2129,Xyril,-18.7871,Xyril,-18.7871,True,nutrifil,-15.3209,nutrifil
+P1023,Dexter,True,62,Dexte,0.9582,-0.2345,Dexter,-2.7988,Dexter,-2.7988,True,Dexter,-2.7988,Dexter
+P1024,Escolex,False,0,Eslilex,0.96498,-0.39,Eslilex,-0.39,Eslilex,-0.39,False,Eslilex,-0.39,Eslilex
+P1025,Revocit,True,2,Revocit,0.85539,-0.5774,Revocit,-0.5774,Revocit,-0.5774,False,Revocit,-0.5774,Revocit
+P1026,Coralcal,False,0,Conalcal,0.89735,-0.8862,coral cal,-14.4357,coral cal,-14.4357,True,Coralcal,-2.092,Coralcal
+P1027,maxpro,True,1,Maxpio,0.81602,-0.9499,Maxpro,-1.8992,Maxpro,-1.8992,True,Maxpro,-1.8992,Maxpro
+P1028,Neuroxen,True,29,Neuroxen,0.85852,-0.8932,Neuroxen,-0.8932,Neuroxen,-0.8932,False,Neuroxen,-0.8932,Neuroxen
+P1029,drise,False,0,Drise,0.53655,-3.2403,D-Rise,-14.7131,D-Rise,-14.7131,True,drise,-12.3679,drise
+P1030,m-lucas,True,14,m-lucas,0.95835,-0.2266,m-lucas,-0.2266,m-lucas,-0.2266,False,m-lucas,-0.2266,m-lucas
+P1031,doxoven,False,0,Doxoven,0.94708,-0.0648,Doxoven,-0.0648,Doxoven,-0.0648,False,Doxoven,-0.0648,Doxoven
+P1032,don A,False,0,Don A,0.9915,-0.0502,Don A,-0.0502,Don A,-0.0502,False,Don A,-0.0502,Don A
+P1033,Xinc,True,4,xinc,0.9423,-0.2288,xinc,-0.2288,xinc,-0.2288,False,xinc,-0.2288,xinc
+P1034,Xyril,True,1,xyril,0.9766,-0.1037,xyril,-0.1037,xyril,-0.1037,False,xyril,-0.1037,xyril
+P1035,Dexter,True,62,Dexter,0.93302,-0.0362,Dexter,-0.0362,Dexter,-0.0362,False,Dexter,-0.0362,Dexter
+P1036,Revocit,True,2,Revocit,0.96077,-0.1122,Revocit,-0.1122,Revocit,-0.1122,False,Revocit,-0.1122,Revocit
+P1037,ostocal,True,2,Dorocal,0.78995,-1.7929,ostocal,-9.6689,ostocal,-9.6689,True,ostocal,-9.6689,ostocal
+P1038,maxpro,True,1,Maxrzo,0.93878,-0.5846,Maxpro,-5.2976,Maxpro,-5.2976,True,Maxpro,-5.2976,Maxpro
+P1039,Algin,True,57,Alsin,0.80283,-1.1407,Algin,-4.0442,Algin,-4.0442,True,Algin,-4.0442,Algin
+P1040,uliv,True,2,ulin,0.94132,-0.6198,uliv,-3.2242,uliv,-3.2242,True,uliv,-3.2242,uliv
+P1041,prolix,False,0,Prolir,0.83041,-1.1045,Proliv,-10.8547,Proliv,-10.8547,True,Proliv,-10.8547,Proliv
+P1042,Zymet,False,0,Zymef,0.92406,-0.3139,Zymef,-0.3139,Zymef,-0.3139,False,Zymef,-0.3139,Zymef
+P1043,Dexter,True,62,Dexter,0.9354,-0.0142,Dexter,-0.0142,Dexter,-0.0142,False,Dexter,-0.0142,Dexter
+P1044,Denixil,False,0,Devixil,0.99479,-0.022,Devixil,-0.022,Devixil,-0.022,False,Devixil,-0.022,Devixil
+P1045,gaviflux,False,0,Cavitfex,0.80836,-1.7899,Gavitfx,-7.7433,Gavitfx,-7.7433,True,Gavitfx,-7.7433,Gavitfx
+P1046,nameton,False,0,Namefon,0.88374,-0.958,Namefon,-0.958,Namefon,-0.958,False,Namefon,-0.958,Namefon
+P1047,don A,False,0,Rastlax,0.73137,-2.2743,Rasiflex,-13.0225,Rasiflex,-13.0225,True,Rasiflex,-13.0225,Rasiflex
+P1048,neuroxen,False,0,Neuroxeen,0.90488,-0.5979,Neuroxen,-1.3177,Neuroxen,-1.3177,True,Neuroxen,-1.3177,Neuroxen
+P1049,doxoven,False,0,hallal,0.81722,-1.3192,Velcal,-12.3975,Velcal,-12.3975,True,Velcal,-12.3975,Velcal
+P1050,Bislol,True,8,Biscor,0.92851,-0.1828,Biscor,-0.1828,Biscor,-0.1828,False,Biscor,-0.1828,Biscor
+P1051,Dexter,True,62,Dexter,0.86689,-0.0068,Dexter,-0.0068,Dexter,-0.0068,False,Dexter,-0.0068,Dexter
+P1052,Escilex,True,2,Eslilex,0.93626,-0.0766,Eslilex,-0.0766,Eslilex,-0.0766,False,Eslilex,-0.0766,Eslilex
+P1053,Denixil,False,0,Devixil,0.98005,-0.1422,Devixil,-0.1422,Devixil,-0.1422,False,Devixil,-0.1422,Devixil
+P1054,Folita 5,False,0,Folida s,0.8247,-1.5418,Rolac,-25.4224,Rolac,-25.4224,True,Folita 5,-7.7188,Folita 5
+P1055,Barbit,True,7,Tarfot,0.74679,-1.7761,Mecol,-17.3897,Mecol,-17.3897,True,Mecol,-17.3897,Mecol
+P1056,Pregmos,False,0,Preezms,0.60564,-3.3735,pregmo,-8.9518,pregmo,-8.9518,True,pregmo,-8.9518,pregmo
+P1057,progest,False,0,Proset,0.90481,-1.1792,prosesf,-11.7809,prosesf,-11.7809,True,progest,-10.1179,progest
+P1058,algin,True,5,Alssn,0.74852,-1.4945,Algin,-8.6219,Algin,-8.6219,True,Algin,-8.6219,Algin
+P1059,nexum,False,0,Mormlons,0.66527,-3.2793,Normens,-14.577,Normens,-14.577,True,Normens,-14.577,Normens
+P1060,algin,True,5,Algin,0.90544,-0.0106,Algin,-0.0106,Algin,-0.0106,False,Algin,-0.0106,Algin
+P1061,Asynta,True,1,Asyota,0.73118,-1.1914,Asynta,-4.8105,Asynta,-4.8105,True,Asynta,-4.8105,Asynta
+P1062,napro,False,0,Nafro,0.83276,-0.8215,Naprox,-15.8779,Naprox,-15.8779,True,napro,-8.7566,napro
+P1063,neuroxen,False,0,Neuroxew,0.88328,-0.5688,Neuroxen,-1.0058,Neuroxen,-1.0058,True,Neuroxen,-1.0058,Neuroxen
+P1064,mig,True,5,miig,0.76461,-0.8509,mig,-5.87,mig,-5.87,True,mig,-5.87,mig
+P1065,arth,False,0,Alrh,0.63732,-2.2595,Alrin,-14.7211,Alrin,-14.7211,True,arth,-11.6471,arth
+P1066,Denixil,False,0,Deixil,0.99692,-0.3866,Deixil,-0.3866,Deixil,-0.3866,False,Deixil,-0.3866,Deixil
+P1067,zithrox,False,0,Zoarox,0.75861,-2.4938,Barmax,-11.9037,Barmax,-11.9037,True,zithrox,-11.6366,zithrox
+P1068,m-lucas,True,14,m-luca ,0.8606,-1.4696,m-lucas,-3.1638,m-lucas,-3.1638,True,m-lucas,-3.1638,m-lucas
+P1069,Cortan,True,2,Cotan,0.857,-1.4297,Cortan,-6.6544,Cortan,-6.6544,True,Costan,-2.8646,Costan
+P1070,Fenadin,True,3,Fenmv,0.80947,-1.4063,Fensiv,-9.5831,Fensiv,-9.5831,True,Fensiv,-9.5831,Fensiv
+P1071,combicid,False,0,Cowutd,0.53923,-5.3545,Cortan,-10.7607,Cortan,-10.7607,True,Cortan,-10.7607,Cortan
+P1072,nexum,False,0,Nexum,0.86452,-0.6316,Nexum,-0.6316,Nexum,-0.6316,False,Nexum,-0.6316,Nexum
+P1073,Fusid,False,0,Fisid,0.73768,-1.6321,Es,-14.6541,Es,-14.6541,True,Fusid,-6.0397,Fusid
+P1074,neuroxen,False,0,Neuroxen,0.87765,-0.2585,Neuroxen,-0.2585,Neuroxen,-0.2585,False,Neuroxen,-0.2585,Neuroxen
+P1075,Calboral,True,6,Calbomal,0.96628,-0.4954,Calboral,-5.3467,Calboral,-5.3467,True,Calboral,-5.3467,Calboral
+P1076,mig,True,5,miig,0.7611,-1.1938,mig,-3.6277,mig,-3.6277,True,mig,-3.6277,mig
+P1077,methomol,False,0,Mefhormuf,0.78491,-3.1186,mefhomof,-9.3122,mefhomof,-9.3122,True,mefhomof,-9.3122,mefhomof
+P1078,Neugalin,False,0,Neygclin,0.65251,-3.3853,Neurolin,-14.4165,Neurolin,-14.4165,True,Neugalin,-12.6582,Neugalin
+P1079,Dexter,True,62,Dexter,0.97978,-0.1334,Dexter,-0.1334,Dexter,-0.1334,False,Dexter,-0.1334,Dexter
+P1080,Flexi,False,0,Fllexi,0.77875,-1.3619,Fexit,-10.1526,Fexit,-10.1526,True,Flexi,-1.3259,Flexi
+P1081,m-lucas,True,14,Relnfn,0.86298,-1.5773,Relenfn,-2.6657,Relenfn,-2.6657,True,Relenfn,-2.6657,Relenfn
+P1082,arth,False,0,Ar h,0.87318,-2.0816,Arth  ,-13.4587,Arth  ,-13.4587,True,Arth  ,-13.4587,Arth  
+P1083,neuroxen,False,0,Neuroxen,0.90924,-0.7508,Neuroxen,-0.7508,Neuroxen,-0.7508,False,Neuroxen,-0.7508,Neuroxen
+P1084,nabumet,False,0,Netomef,0.96687,-0.2148,Natumef,-10.4692,Natumef,-10.4692,True,Natumef,-10.4692,Natumef
+P1085,Dexter,True,62,Dexter,0.9194,-0.1599,Dexter,-0.1599,Dexter,-0.1599,False,Dexter,-0.1599,Dexter
+P1086,Denixil,False,0,Devixil,0.90493,-1.3374,Devixil,-1.3374,Devixil,-1.3374,False,Devixil,-1.3374,Devixil
+P1087,Dexter,True,62,Immscle,0.69054,-2.6623,Indo,-19.5842,Indo,-19.5842,True,Indo,-19.5842,Indo
+P1088,folive,False,0,Folive,0.88832,-0.2766,Flv,-21.6718,Flv,-21.6718,True,folive,-7.5279,folive
+P1089,nystat,False,0,Nustt,0.85564,-1.133,Nitr,-9.572,Nitr,-9.572,True,Nystat,-7.1766,Nystat
+P1090,Zymef,True,1,Zymef Pro,0.77439,-2.1867,Zymef Pro,-2.1867,Zymef Pro,-2.1867,False,Zymef Pro,-2.1867,Zymef Pro
+P1091,Dexter,True,62,Dexter,0.97369,-0.0101,Dexter,-0.0101,Dexter,-0.0101,False,Dexter,-0.0101,Dexter
+P1092,Escilex,True,2,Eslilex,0.92287,-0.3041,Eslilex,-0.3041,Eslilex,-0.3041,False,Eslilex,-0.3041,Eslilex
+P1093,Asynta,True,1,Asymta,0.95562,-0.3292,Asynta,-5.2392,Asynta,-5.2392,True,Asynta,-5.2392,Asynta
+P1094,Beklo,True,3,Bek o0,0.70334,-2.2319,Beklo,-4.8976,Beklo,-4.8976,True,Beklo,-4.8976,Beklo
+P1095,neuroxen,False,0,Neuroxen,0.94647,-0.0904,Neuroxen,-0.0904,Neuroxen,-0.0904,False,Neuroxen,-0.0904,Neuroxen
+P1096,Napa,True,97,haloml Dx,0.69649,-3.2402,halconl Dx,-8.512,halconl Dx,-8.512,True,halconl Dx,-8.512,halconl Dx
+P1097,Zimax,True,5,Relenten,0.81473,-1.3988,Relenten,-1.3988,Relenten,-1.3988,False,Relenten,-1.3988,Relenten
+P1098,Dexter,True,62,Dexter,0.99205,-0.7927,Dexter,-0.7927,Dexter,-0.7927,False,Dexter,-0.7927,Dexter
+P1099,Denixil,False,0,Devixil,0.98833,-0.0692,Devixil,-0.0692,Devixil,-0.0692,False,Devixil,-0.0692,Devixil
+P1100,mig,True,5,mig,0.94257,-1.0358,mig,-1.0358,mig,-1.0358,False,mig,-1.0358,mig
+P1101,Folzin,False,0,Cap.fFolzin,0.84986,-2.1277,cap. Folzin,-5.2006,cap. Folzin,-5.2006,True,cap. Folzin,-5.2006,cap. Folzin
+P1102,Calboral,True,6,Calboral,0.96559,-0.0694,Calboral,-0.0694,Calboral,-0.0694,False,Calboral,-0.0694,Calboral
+P1103,Nexe Mups,True,2,Nexuum Mups,0.819,-1.4219,Nexum Mups,-4.1894,Nexum Mups,-4.1894,True,Nexum Mups,-4.1894,Nexum Mups
+P1104,Neuro B,True,1,Neuro-B,0.99253,-0.019,Neuro-B,-0.019,Neuro-B,-0.019,False,Neuro-B,-0.019,Neuro-B
+P1105,Napa,True,97,Nap a,0.72758,-2.2211,Napa,-10.0092,Napa,-10.0092,True,Napa,-10.0092,Napa
+P1106,Zimax,True,5,Zimao,0.76415,-0.8578,Zimax,-11.1307,Zimax,-11.1307,True,Zimax,-11.1307,Zimax
+P1107,Montelon,False,0,Montenelo5,0.83705,-2.3768,Montene,-15.8428,Montene,-15.8428,True,Montene,-15.8428,Montene
+P1108,Revital,False,0,Revotol,0.92273,-0.662,Rivotril,-22.8632,Rivotril,-22.8632,True,Revatol,-2.4597,Revatol
+P1109,gestrenol,False,0,Cestrenol,0.83734,-0.9918,Geotrenol,-4.533,Geotrenol,-4.533,True,Gestrenol,-3.8975,Gestrenol
+P1110,maxrin,True,2,Maxrin 24,0.77735,-4.2181,Maxrin D,-8.9522,Maxrin D,-8.9522,True,Maxrin D,-8.9522,Maxrin D
+P1111,Bislol 5,False,0,Biscor 5,0.91988,-0.136,Biscor 5,-0.136,Biscor 5,-0.136,False,Biscor 5,-0.136,Biscor 5
+P1112,neurolin,False,0,Neurolin 50,0.91018,-0.8718,Neurolin 10,-1.9707,Neurolin 10,-1.9707,True,Neurolin 10,-1.9707,Neurolin 10
+P1113,neuroxen,False,0,Neuroxen,0.94358,-0.1457,Neuroxen,-0.1457,Neuroxen,-0.1457,False,Neuroxen,-0.1457,Neuroxen
+P1114,Denixil,False,0,Deixl 0.5,0.90528,-1.5043,Devixil 0.5,-5.3638,Devixil 0.5,-5.3638,True,Devixil 0.5,-5.3638,Devixil 0.5
+P1115,Lubilax,False,0,Lubilex 24,0.72665,-3.575,Lutilax 24,-9.268,Lutilax 24,-9.268,True,Lutilax 24,-9.268,Lutilax 24

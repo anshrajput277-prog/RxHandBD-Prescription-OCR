@@ -1,0 +1,689 @@
+{
+  "runs_completed": [
+    "id_block_seed0",
+    "random_aug_seed0",
+    "random_seed0",
+    "random_seed1",
+    "random_seed2"
+  ],
+  "table3_random_val": {
+    "val_cer": {
+      "mean": 16.33,
+      "std": 0.31,
+      "n": 3
+    },
+    "val_cer_ci": {
+      "mean": 14.73,
+      "std": 0.3,
+      "n": 3
+    },
+    "val_wer": {
+      "mean": 51.27,
+      "std": 0.4,
+      "n": 3
+    },
+    "val_wer_ci": {
+      "mean": 48.68,
+      "std": 0.23,
+      "n": 3
+    },
+    "test_cer": {
+      "mean": 32.52,
+      "std": 0.6,
+      "n": 3
+    },
+    "test_cer_ci": {
+      "mean": 29.58,
+      "std": 0.74,
+      "n": 3
+    },
+    "test_wer": {
+      "mean": 71.21,
+      "std": 2.02,
+      "n": 3
+    },
+    "test_wer_ci": {
+      "mean": 65.35,
+      "std": 2.06,
+      "n": 3
+    }
+  },
+  "table4_decoders": {
+    "greedy": {
+      "all_cer": {
+        "mean": 32.52,
+        "std": 0.6,
+        "n": 3
+      },
+      "all_wer": {
+        "mean": 71.21,
+        "std": 2.02,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 58.6,
+        "std": 1.86,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 83.84,
+        "std": 2.18,
+        "n": 3
+      },
+      "seen_cer": {
+        "mean": 26.71,
+        "std": 0.55,
+        "n": 3
+      },
+      "unseen_cer": {
+        "mean": 37.77,
+        "std": 0.84,
+        "n": 3
+      }
+    },
+    "forced_training": {
+      "all_cer": {
+        "mean": 33.16,
+        "std": 0.51,
+        "n": 3
+      },
+      "all_wer": {
+        "mean": 65.92,
+        "std": 0.47,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 31.9,
+        "std": 0.95,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "seen_cer": {
+        "mean": 18.35,
+        "std": 0.39,
+        "n": 3
+      },
+      "unseen_cer": {
+        "mean": 46.54,
+        "std": 0.62,
+        "n": 3
+      }
+    },
+    "hybrid_training": {
+      "all_cer": {
+        "mean": 33.16,
+        "std": 0.51,
+        "n": 3
+      },
+      "all_wer": {
+        "mean": 65.92,
+        "std": 0.47,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 31.9,
+        "std": 0.95,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "seen_cer": {
+        "mean": 18.35,
+        "std": 0.39,
+        "n": 3
+      },
+      "unseen_cer": {
+        "mean": 46.54,
+        "std": 0.62,
+        "n": 3
+      }
+    },
+    "forced_formulary": {
+      "all_cer": {
+        "mean": 23.23,
+        "std": 0.31,
+        "n": 3
+      },
+      "all_wer": {
+        "mean": 44.51,
+        "std": 0.67,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 33.81,
+        "std": 0.75,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 55.24,
+        "std": 0.68,
+        "n": 3
+      },
+      "seen_cer": {
+        "mean": 18.92,
+        "std": 0.45,
+        "n": 3
+      },
+      "unseen_cer": {
+        "mean": 27.13,
+        "std": 0.26,
+        "n": 3
+      }
+    },
+    "hybrid_formulary": {
+      "all_cer": {
+        "mean": 23.23,
+        "std": 0.31,
+        "n": 3
+      },
+      "all_wer": {
+        "mean": 44.51,
+        "std": 0.67,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 33.81,
+        "std": 0.75,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 55.24,
+        "std": 0.68,
+        "n": 3
+      },
+      "seen_cer": {
+        "mean": 18.92,
+        "std": 0.45,
+        "n": 3
+      },
+      "unseen_cer": {
+        "mean": 27.13,
+        "std": 0.26,
+        "n": 3
+      }
+    }
+  },
+  "table4_tau_selected": [
+    "inf",
+    "inf",
+    "inf"
+  ],
+  "table4_tau_balanced": [
+    "inf",
+    "inf",
+    "inf"
+  ],
+  "table5_threshold_transfer": [
+    {
+      "target_error": 10.0,
+      "val_coverage": {
+        "mean": 4.48,
+        "std": 0.98,
+        "n": 3
+      },
+      "test_coverage": {
+        "mean": 3.23,
+        "std": 1.88,
+        "n": 3
+      },
+      "test_error_accepted": {
+        "mean": 31.3,
+        "std": 8.25,
+        "n": 3
+      },
+      "test_errors_flagged": {
+        "mean": 98.51,
+        "std": 1.14,
+        "n": 3
+      }
+    },
+    {
+      "target_error": 20.0,
+      "val_coverage": {
+        "mean": 20.23,
+        "std": 0.09,
+        "n": 3
+      },
+      "test_coverage": {
+        "mean": 14.38,
+        "std": 0.6,
+        "n": 3
+      },
+      "test_error_accepted": {
+        "mean": 37.71,
+        "std": 4.81,
+        "n": 3
+      },
+      "test_errors_flagged": {
+        "mean": 92.38,
+        "std": 1.07,
+        "n": 3
+      }
+    },
+    {
+      "target_error": 30.0,
+      "val_coverage": {
+        "mean": 48.43,
+        "std": 4.86,
+        "n": 3
+      },
+      "test_coverage": {
+        "mean": 42.48,
+        "std": 6.78,
+        "n": 3
+      },
+      "test_error_accepted": {
+        "mean": 52.81,
+        "std": 4.82,
+        "n": 3
+      },
+      "test_errors_flagged": {
+        "mean": 68.32,
+        "std": 6.85,
+        "n": 3
+      }
+    }
+  ],
+  "auroc_greedy": {
+    "mean": 76.43,
+    "std": 0.41,
+    "n": 3
+  },
+  "auroc_hybrid": {
+    "mean": 82.35,
+    "std": 0.5,
+    "n": 3
+  },
+  "table6_frequency_buckets": [
+    {
+      "bucket": "0 (unseen)",
+      "n": 557,
+      "greedy_wer": {
+        "mean": 83.84,
+        "std": 2.18,
+        "n": 3
+      },
+      "hybrid_wer": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 3
+      }
+    },
+    {
+      "bucket": "1\u20132",
+      "n": 198,
+      "greedy_wer": {
+        "mean": 68.35,
+        "std": 4.67,
+        "n": 3
+      },
+      "hybrid_wer": {
+        "mean": 37.21,
+        "std": 1.54,
+        "n": 3
+      }
+    },
+    {
+      "bucket": "3\u20139",
+      "n": 175,
+      "greedy_wer": {
+        "mean": 69.9,
+        "std": 1.65,
+        "n": 3
+      },
+      "hybrid_wer": {
+        "mean": 38.86,
+        "std": 0.57,
+        "n": 3
+      }
+    },
+    {
+      "bucket": "\u226510",
+      "n": 185,
+      "greedy_wer": {
+        "mean": 37.48,
+        "std": 1.36,
+        "n": 3
+      },
+      "hybrid_wer": {
+        "mean": 19.64,
+        "std": 1.9,
+        "n": 3
+      }
+    }
+  ],
+  "table7_length_content": [
+    {
+      "subset": "Length 2\u20134 chars",
+      "n": 93,
+      "cer": {
+        "mean": 45.48,
+        "std": 1.42,
+        "n": 3
+      },
+      "wer": {
+        "mean": 59.5,
+        "std": 2.71,
+        "n": 3
+      }
+    },
+    {
+      "subset": "Length 5\u20137 chars",
+      "n": 749,
+      "cer": {
+        "mean": 31.34,
+        "std": 0.67,
+        "n": 3
+      },
+      "wer": {
+        "mean": 69.16,
+        "std": 2.5,
+        "n": 3
+      }
+    },
+    {
+      "subset": "Length 8\u201310 chars",
+      "n": 239,
+      "cer": {
+        "mean": 30.62,
+        "std": 0.54,
+        "n": 3
+      },
+      "wer": {
+        "mean": 78.38,
+        "std": 1.58,
+        "n": 3
+      }
+    },
+    {
+      "subset": "Length 11+ chars",
+      "n": 34,
+      "cer": {
+        "mean": 43.51,
+        "std": 0.71,
+        "n": 3
+      },
+      "wer": {
+        "mean": 98.04,
+        "std": 1.7,
+        "n": 3
+      }
+    },
+    {
+      "subset": "Labels containing digits",
+      "n": 48,
+      "cer": {
+        "mean": 43.32,
+        "std": 0.73,
+        "n": 3
+      },
+      "wer": {
+        "mean": 84.72,
+        "std": 3.18,
+        "n": 3
+      }
+    },
+    {
+      "subset": "Multi-token labels",
+      "n": 112,
+      "cer": {
+        "mean": 42.08,
+        "std": 0.76,
+        "n": 3
+      },
+      "wer": {
+        "mean": 90.77,
+        "std": 1.86,
+        "n": 3
+      }
+    }
+  ],
+  "tau_test_curve_mean": [
+    {
+      "tau": 0.0,
+      "all_wer": {
+        "mean": 70.88,
+        "std": 2.07,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 57.95,
+        "std": 1.97,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 83.84,
+        "std": 2.18,
+        "n": 3
+      }
+    },
+    {
+      "tau": 1.0,
+      "all_wer": {
+        "mean": 68.61,
+        "std": 1.62,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 53.11,
+        "std": 1.26,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 84.14,
+        "std": 2.08,
+        "n": 3
+      }
+    },
+    {
+      "tau": 2.0,
+      "all_wer": {
+        "mean": 66.49,
+        "std": 1.28,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 48.69,
+        "std": 0.88,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 84.32,
+        "std": 2.07,
+        "n": 3
+      }
+    },
+    {
+      "tau": 3.0,
+      "all_wer": {
+        "mean": 64.9,
+        "std": 0.96,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 45.1,
+        "std": 0.27,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 84.74,
+        "std": 1.73,
+        "n": 3
+      }
+    },
+    {
+      "tau": 4.0,
+      "all_wer": {
+        "mean": 64.13,
+        "std": 0.86,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 42.89,
+        "std": 0.27,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 85.4,
+        "std": 1.8,
+        "n": 3
+      }
+    },
+    {
+      "tau": 5.0,
+      "all_wer": {
+        "mean": 63.35,
+        "std": 0.99,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 40.62,
+        "std": 0.58,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 86.12,
+        "std": 1.8,
+        "n": 3
+      }
+    },
+    {
+      "tau": 6.0,
+      "all_wer": {
+        "mean": 62.75,
+        "std": 0.92,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 38.65,
+        "std": 0.9,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 86.89,
+        "std": 1.9,
+        "n": 3
+      }
+    },
+    {
+      "tau": 8.0,
+      "all_wer": {
+        "mean": 62.36,
+        "std": 0.94,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 36.5,
+        "std": 0.81,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 88.27,
+        "std": 1.61,
+        "n": 3
+      }
+    },
+    {
+      "tau": 10.0,
+      "all_wer": {
+        "mean": 61.76,
+        "std": 0.99,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 34.77,
+        "std": 0.82,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 88.81,
+        "std": 1.61,
+        "n": 3
+      }
+    },
+    {
+      "tau": 15.0,
+      "all_wer": {
+        "mean": 61.64,
+        "std": 1.02,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 32.8,
+        "std": 0.54,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 90.54,
+        "std": 1.53,
+        "n": 3
+      }
+    },
+    {
+      "tau": 20.0,
+      "all_wer": {
+        "mean": 63.11,
+        "std": 0.9,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 32.2,
+        "std": 0.75,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 94.08,
+        "std": 1.12,
+        "n": 3
+      }
+    },
+    {
+      "tau": "inf",
+      "all_wer": {
+        "mean": 65.92,
+        "std": 0.47,
+        "n": 3
+      },
+      "seen_wer": {
+        "mean": 31.9,
+        "std": 0.95,
+        "n": 3
+      },
+      "unseen_wer": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 3
+      }
+    }
+  ],
+  "table3_aug_seed0": {
+    "val_cer": 18.612666953899183,
+    "val_cer_ci": 16.889271865575182,
+    "val_wer": 53.81165919282511,
+    "val_wer_ci": 50.52316890881914,
+    "test_cer": 34.66211604095563,
+    "test_cer_ci": 32.06825938566553,
+    "test_wer": 74.08071748878923,
+    "test_wer_ci": 70.04484304932735
+  },
+  "table3_id_block_seed0": {
+    "val_cer": 30.30085959885387,
+    "val_cer_ci": 21.70487106017192,
+    "val_wer": 85.79970104633782,
+    "val_wer_ci": 66.81614349775785,
+    "test_cer": 34.07508532423208,
+    "test_cer_ci": 31.686006825938566,
+    "test_wer": 74.61883408071749,
+    "test_wer_ci": 70.22421524663677,
+    "tau_selected": "inf",
+    "unseen_greedy_wer": 89.94614003590664,
+    "unseen_hybrid_wer": 100.0
+  }
+}
