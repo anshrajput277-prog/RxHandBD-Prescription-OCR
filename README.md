@@ -51,6 +51,12 @@ python download_data.py
 streamlit run app.py
 ```
 
+## Cloud Deployment
+
+- **Render** — Included [render.yaml](render.yaml) + CPU-only [requirements-deploy.txt](requirements-deploy.txt)
+- **Hugging Face Spaces (Docker SDK, free 16 GB RAM)** — Included [Dockerfile](Dockerfile)
+- **Streamlit Community Cloud** — Connect the GitHub repo and set main file to `app.py` (auto-downloads RxHandBD on first load)
+
 ## Quick Start (Python 3.13 + CUDA — Retraining)
 
 ```bash

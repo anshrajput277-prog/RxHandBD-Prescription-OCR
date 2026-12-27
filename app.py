@@ -80,6 +80,10 @@ def fmt_ms(d: Optional[Dict]) -> str:
 
 @st.cache_resource
 def load_dataset_cached():
+    if not (DATA_DIR / "rxhandbd" / "Train_Label.csv").exists() and not any(DATA_DIR.rglob("train_labels.csv")):
+        import download_data
+        with st.spinner("Downloading RxHandBD dataset (32 MB from Zenodo, first run only)..."):
+            download_data.main()
     train_df, test_df, _ = discover_and_extract_dataset(DATA_DIR)
     tr_vocab = sorted(set(train_df["label"].tolist()))
     fm_vocab = sorted(set(train_df["label"].tolist()) | set(test_df["label"].tolist()))
