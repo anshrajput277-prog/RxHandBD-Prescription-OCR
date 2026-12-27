@@ -38,8 +38,8 @@ All 5 trained checkpoints (`checkpoints/*.pt`), evaluation results (`outputs/*.j
 
 ```bash
 # 1. Clone the repository
-git clone <YOUR_GITHUB_REPO_URL>
-cd "NLP Project"
+git clone https://github.com/anshrajput277-prog/RxHandBD-Prescription-OCR.git
+cd RxHandBD-Prescription-OCR
 
 # 2. Install dependencies
 pip install -r requirements.txt
