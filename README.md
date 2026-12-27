@@ -1,3 +1,13 @@
+---
+title: RxHandBD Prescription OCR
+emoji: 💊
+colorFrom: blue
+colorTo: green
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # RxHandBD: Beyond the Random Split (Full Reproduction + Interactive Studio)
 
 A complete, reproducible implementation and interactive web dashboard for the paper:
