@@ -180,3 +180,58 @@ def generate_all_figures(data_dir: Path = Path("data"), out_dir: Path = Path("ou
 
 if __name__ == "__main__":
     generate_all_figures()
+
+
+    # Fig 7: Generalization gap between seen and unseen words
+    if "table4_decoders" in summary:
+        t4 = summary["table4_decoders"]
+
+        labels = [
+            "Greedy",
+            "Forced Lexicon",
+            "Hybrid Lexicon",
+            "Forced Formulary",
+            "Hybrid Formulary"
+        ]
+
+        keys = [
+            "greedy",
+            "forced_training",
+            "hybrid_training",
+            "forced_formulary",
+            "hybrid_formulary"
+        ]
+
+        seen_wer = [t4[k]["seen_wer"]["mean"] for k in keys]
+        unseen_wer = [t4[k]["unseen_wer"]["mean"] for k in keys]
+
+        gaps = [
+            unseen - seen
+            for seen, unseen in zip(seen_wer, unseen_wer)
+        ]
+
+        fig, ax = plt.subplots(figsize=(9, 4.8))
+
+        bars = ax.barh(labels, gaps, color="#E6862E")
+
+        ax.axvline(0, color="black", linewidth=0.8)
+        ax.set_xlabel("Unseen Word Error Penalty (percentage points)")
+        ax.set_title("Generalization Gap: Seen vs Unseen Medicine Names")
+        ax.grid(axis="x", alpha=0.3)
+
+        for bar, gap in zip(bars, gaps):
+            ax.text(
+                gap + (0.5 if gap >= 0 else -0.5),
+                bar.get_y() + bar.get_height() / 2,
+                f"{gap:+.2f}",
+                va="center",
+                ha="left" if gap >= 0 else "right"
+            )
+
+        fig.tight_layout()
+
+        p7 = fig_dir / "fig7_generalization_gap.png"
+        fig.savefig(p7, bbox_inches="tight")
+        plt.close(fig)
+
+        saved.append(p7)
